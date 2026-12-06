@@ -59,7 +59,7 @@ Akrel 700-22 120x160;WXK-45251;2000000032436;1740000;;;0;;2000-01-01;🖼 Rasm v
 Akrel kartina 60x60 700-3;AKK-50770;2000000032245;480000;400000;;5;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
 Akrel kartina 60x90 700-4;LNL-46802;2000000032252;720000;600000;;6;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
 Akrel kartina 60x140 700-2;BEH-19581;2000000032238;960000;800000;;8;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
-Akrel kartina 80x80 700-1;MED-10094;2000000032221;720000;600000;;7;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
+Akrel kartina 80x80 700-1;MED-10094;2000000032221;720000;600000;;6;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
 Akrel kartina 100x120 700-5;CAL-57367;2000000032269;3240000;2700000;;2;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
 Akrel kartina 120x80 700-27;GYO-56132;2000000032511;1800000;1500000;;1;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
 Akrel kartina 0173 70/70;KCI-79058;2000000030227;600000;500000;;1;;2000-01-01;🖼 Rasm va ramkalar|Akril kartina
@@ -117,7 +117,7 @@ Al fajr Mujskoy soat 0141;XIA-56378;2000000029771;1234200;;;0;;2000-01-01;🕰 S
 Al fajr orginal wr-02 0146 wf-14;CXO-26269;6281106030205;1000000;900000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/767eafb1-48ca-49be-815c-57f98527bd3f.jpg;5;;2000-01-01;🕰 Soatlar|Azon soat
 Al fajr wr-02 orginal 0147;SBH-97546;2000000029832;1161600;968000;;1;;2000-01-01;🕰 Soatlar|Azon soat
 Al haramen soat 6-1;IOH-56419;2000000056289;437000;380000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9f744c54-add5-404e-857e-fddad27918d6.jpg;0;;2000-01-01;🕰 Soatlar|Boshqalar
-Al haramen soat 0164;PER-15671;2000000030104;456000;380000;;12;;2000-01-01;🕰 Soatlar|Boshqalar
+Al haramen soat 0164;PER-15671;2000000030104;456000;380000;;11;;2000-01-01;🕰 Soatlar|Boshqalar
 Al salah soat 0143;OXU-78074;2000000029795;464400;387000;;2;;2000-01-01;🕰 Soatlar|Azon soat
 Al zuhr 0144;DLG-27197;2000000029801;576000;480000;;2;;2000-01-01;🕰 Soatlar|Azon soat
 Al zuhr 0145;PHN-98789;2000000029818;576000;480000;;3;;2000-01-01;🕰 Soatlar|Azon soat
@@ -226,7 +226,7 @@ Atirgul 40;XCX-55958;2000000047195;44000;40000;;7;;2000-01-01;💐 Gullar|Boshqa
 Atirgul 43-3;JID-78603;2000000047553;40700;37000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/df51ada2-17bf-4443-8bfe-07eee3698b92.jpg;30;;2000-01-01;💐 Gullar|Boshqalar
 ATIRGUL 43-33;QTA-98559;2000000062952;50000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a44b30dc-edfa-4e38-81d2-843ee13b27a4.jpg;37;https://fra1.digitaloceanspaces.com/billz2-minio-billz/deb699d5-3a25-4dfa-98e0-45558574d347.jpg;2000-01-01;💐 Gullar|Boshqalar
 Atirgul 43-70;SCT-32202;2000000057682;23000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/78f9b92f-74eb-4751-84a6-d013107d15c9.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
-Atirgul 55-8;XQL-31394;2000000032597;33000;30000;;74;;2000-01-01;💐 Gullar|Boshqalar
+Atirgul 55-8;XQL-31394;2000000032597;33000;30000;;64;;2000-01-01;💐 Gullar|Boshqalar
 Atirgul 55-9;CCE-39300;2000000032610;38500;35000;;32;;2000-01-01;💐 Gullar|Boshqalar
 Atirgul 55-10;TUV-54629;2000000032627;33000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Atirgul 55-11;RWH-79711;2000000032634;33000;30000;;2;;2000-01-01;💐 Gullar|Boshqalar
@@ -313,7 +313,7 @@ bakal 25-7-22-3 22-4 22-5 22-6 22-7;JNT-63274;2000000019819;55000;50000;;28;;200
 bakal 25-7-22-4;WVI-44196;2000000019789;55000;50000;;37;;2000-01-01;🥂 Bakal va idishlar|Bakal
 bakal 25-7-22-5;VVB-10892;2000000019772;55000;50000;;36;;2000-01-01;🥂 Bakal va idishlar|Bakal
 bakal 25-7-22-7;TJK-60220;2000000019796;55000;50000;;29;;2000-01-01;🥂 Bakal va idishlar|Bakal
-bakal 25-7-22-8;PAW-33058;2000000019802;55000;50000;;45;;2000-01-01;🥂 Bakal va idishlar|Bakal
+bakal 25-7-22-8;PAW-33058;2000000019802;55000;50000;;44;;2000-01-01;🥂 Bakal va idishlar|Bakal
 bakal 25-7-22-9;KZS-55442;2000000005645;50000;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/92693153-bb0a-4180-9c43-044abd715805.jpg;11;;2000-01-01;🥂 Bakal va idishlar|Bakal
 bakal 25-7-22-10;NSP-98448;2000000005638;49500;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d3a31b6b-fee9-4a10-9b08-eb67da8025a6.jpg;22;;2000-01-01;🥂 Bakal va idishlar|Bakal
 Bakal 25-7-28-1;IAC-12206;2000000050096;24200;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cad73e27-ba6e-4dfa-bb4c-bc54b27a9368.jpg;0;;2000-01-01;🥂 Bakal va idishlar|Bakal
@@ -538,7 +538,7 @@ Bakal chashka 25-11-28-74;UKI-61857;2000000046204;77000;70000;https://fra1.digit
 Bakal chashka 25-11-28-75;LVQ-67935;2000000046303;82500;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/55716ab9-7123-414d-90b8-9f3abdb3a7ec.jpg;16;;2000-01-01;🥂 Bakal va idishlar|Bakal
 Bakal disney;BVX-37610;2000000052809;143800;;;0;;2000-01-01;🥂 Bakal va idishlar|Bakal
 Bakal granat 2-16;YXJ-34242;2000000075662;30000;30000;;0;;2026-12-03;🥂 Bakal va idishlar|Bakal
-bakal juft 26-4-18-48;UBL-77884;2000000018300;66000;60000;;37;;2000-01-01;🥂 Bakal va idishlar|Bakal
+bakal juft 26-4-18-48;UBL-77884;2000000018300;66000;60000;;36;;2000-01-01;🥂 Bakal va idishlar|Bakal
 BAKAL KAROBKA;PYN-31528;2000000049625;16100;;;0;;2000-01-01;🥂 Bakal va idishlar|Bakal
 Bakal N2-3;TIV-43724;2000000021430;38000;33000;;47;;2000-01-01;🥂 Bakal va idishlar|Bakal
 bakal Nabor 26-4-1-1;FPA-73513;2000000017617;63800;58000;;9;;2000-01-01;🥂 Bakal va idishlar|Bakal
@@ -568,18 +568,18 @@ ballons;ZAD-78312;2000000050461;32200;;;0;;2000-01-01;🎈 Folga va sharlar
 Ballons folga;TOT-85976;2020112090070;7000;7000;;11;;2000-01-01;🎈 Folga va sharlar
 Ballons kichik folga;BBP-87637;697198980082;9900;9000;;4;;2000-01-01;🎈 Folga va sharlar
 ballons retro 9 feng ye;JGA-60023;2000000006666;30000;27000;;251;;2000-01-01;🎈 Folga va sharlar
-Ballons shar 9 6649;BJC-76517;2000000006406;25000;25000;;3167;;2000-01-01;🎈 Folga va sharlar
+Ballons shar 9 6649;BJC-76517;2000000006406;25000;25000;;3163;;2000-01-01;🎈 Folga va sharlar
 Ballons shar 12 xin 5331;TOA-85097;2000000006413;30000;25000;;1272;;2000-01-01;🎈 Folga va sharlar
 Banan idish 26-7-38-14;MJH-61159;2000000073606;75000;65000;;48;;2026-11-11;🥂 Bakal va idishlar|Boshqalar
 Bansay 22-14;WXB-34255;2000000062099;40300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a263d42b-7705-48a7-8ed5-b0b20f514fce.jpg;0;;2000-01-01;💐 Gullar|Gul daraxt
-bansay 26-3-7-1;ZFD-39241;2000000002606;29700;27000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/affedc8e-861b-4f3f-95b7-8e5c54c843e0.jpg;24;;2000-01-01;💐 Gullar|Gul daraxt
-bansay 26-3-7-2;FOY-64090;2000000002620;28600;26000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4bea2c4d-8c4a-4fe2-b874-3d8374378fd6.jpg;5;;2000-01-01;💐 Gullar|Gul daraxt
-Bansay 26-3-7-4;QWZ-27418;2000000062075;35700;31000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ea7ad234-2599-414a-b9f3-c502895fc70a.jpg;33;;2000-01-01;💐 Gullar|Gul daraxt
+bansay 26-3-7-1;ZFD-39241;2000000002606;29700;27000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/affedc8e-861b-4f3f-95b7-8e5c54c843e0.jpg;19;;2000-01-01;💐 Gullar|Gul daraxt
+bansay 26-3-7-2;FOY-64090;2000000002620;28600;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4bea2c4d-8c4a-4fe2-b874-3d8374378fd6.jpg;0;;2000-01-01;💐 Gullar|Gul daraxt
+Bansay 26-3-7-4;QWZ-27418;2000000062075;35700;31000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ea7ad234-2599-414a-b9f3-c502895fc70a.jpg;29;;2000-01-01;💐 Gullar|Gul daraxt
 bansay 26-3-7-6;MDG-13368;2000000002545;33000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b7a50a6e-0790-4510-8fd2-abdb3df9dcb0.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bb21b475-5df0-4cb5-b50c-ffcfe0881725.jpg;2000-01-01;💐 Gullar|Gul daraxt
-bansay 26-3-7-7;PLU-91356;2000000002569;23100;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5bce520e-b848-4d1f-8849-a90829e785e8.jpg;24;;2000-01-01;💐 Gullar|Gul daraxt
+bansay 26-3-7-7;PLU-91356;2000000002569;23100;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5bce520e-b848-4d1f-8849-a90829e785e8.jpg;12;;2000-01-01;💐 Gullar|Gul daraxt
 bansay 26-3-7-9;NIJ-75111;2000000002552;22000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d77a7430-b508-48f1-a16a-bdb024a6892c.jpg;2;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay 6666;NLB-52570;2000000077390;25000;22000;;0;;2026-12-05;💐 Gullar|Gul daraxt
-bansay barg 25-4-19-13;JYJ-22204;2000000003634;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b571530-37a2-4097-b3e9-93d8f76bf29c.jpg;33;https://fra1.digitaloceanspaces.com/billz2-minio-billz/be1b6807-1660-4d30-bb29-7a4fcfed1f63.jpg;2000-01-01;💐 Gullar|Gul daraxt
+bansay barg 25-4-19-13;JYJ-22204;2000000003634;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b571530-37a2-4097-b3e9-93d8f76bf29c.jpg;32;https://fra1.digitaloceanspaces.com/billz2-minio-billz/be1b6807-1660-4d30-bb29-7a4fcfed1f63.jpg;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt;LPJ-20209;2000000057071;34500;;;0;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt 22-1;CKX-87873;2000000061856;43700;38000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/29fa73bc-92aa-4f04-a2a5-932980eaeb51.jpg;46;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a1b2952f-fd92-4326-b654-172187118e67.jpg;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt 22-2;LEJ-66514;2000000062105;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e24260ee-738d-43dd-84f3-3ff7c685c8a4.jpg;2;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3ee2b027-6f18-447a-a524-7e39a7644e09.jpg;2000-01-01;💐 Gullar|Gul daraxt
@@ -591,12 +591,12 @@ Bansay daraxt 22-8;GGY-24138;2000000061818;34500;30000;https://fra1.digitalocean
 Bansay daraxt 22-8;WPS-32016;2000000057064;34500;30000;;0;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt 22-9;IUV-34149;2000000061849;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5838cc44-2538-44bf-819c-08e11e47ce7e.jpg;80;https://fra1.digitaloceanspaces.com/billz2-minio-billz/773bec20-c593-41bf-9519-ded701a9a14b.jpg;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt 22-10;AXZ-79820;2000000061887;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ef77101a-bc06-4937-8e90-5103293f1c7a.jpg;69;;2000-01-01;💐 Gullar|Gul daraxt
-Bansay daraxt 22-14;PPX-76283;2000000061917;40300;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/49f71523-d9a4-466b-bc83-f15e7d7fba54.jpg;68;;2000-01-01;💐 Gullar|Gul daraxt
+Bansay daraxt 22-14;PPX-76283;2000000061917;40300;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/49f71523-d9a4-466b-bc83-f15e7d7fba54.jpg;64;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt 22-18;AUA-98074;2000000057040;31100;;;0;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt gul tayyor 22-11;YRR-80440;2000000047799;33000;;;0;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay daraxt gul tayyor 26-3-7-3;XTW-85284;6900000010730;35000;31000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/28efa1ed-27f5-49a4-80e6-43d4fed6968d.jpg;1;;2000-01-01;💐 Gullar|Gul daraxt
 Bansay tayyor gul 22-3;OET-93718;2000000061726;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b888b7af-933b-4168-a9d0-07b082962aca.jpg;115;https://fra1.digitaloceanspaces.com/billz2-minio-billz/64da9c2b-6974-44bc-9109-2bca07a0c9c7.jpg;2000-01-01;💐 Gullar|Gul daraxt
-bansay yangi 25-4-19-11;JUA-81256;2000000043593;40000;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dbb6c0dc-2914-4bee-abfc-a63bedb1bf5f.jpg;24;;2000-01-01;💐 Gullar|Gul daraxt
+bansay yangi 25-4-19-11;JUA-81256;2000000043593;40000;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dbb6c0dc-2914-4bee-abfc-a63bedb1bf5f.jpg;20;;2000-01-01;💐 Gullar|Gul daraxt
 Baretka 2025;KZQ-80486;2000000068138;420000;400000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8bd357b3-9b31-40a3-8f4c-aea8fd332c10.jpg;1;;2000-01-01;📦 Boshqalar
 Barg 1-1;IWH-80020;2000000021416;19800;18000;;122;;2000-01-01;💐 Gullar|Barg va ko'kat
 barg 25-5;GXU-26951;2000000043944;35200;32000;;20;;2000-01-01;💐 Gullar|Barg va ko'kat
@@ -643,12 +643,12 @@ BATARE SHAM 23-28;XHP-40846;2000000010182;30800;;;0;;2000-01-01;🕯 Shamlar|LED
 BATARE SHAM 23-29;VFI-77502;2000000010175;33000;;;0;;2000-01-01;🕯 Shamlar|LED sham
 Batare sham 700-38;FAI-54091;2000000033044;71500;65000;;9;;2000-01-01;🕯 Shamlar|LED sham
 Baxt sevgi muhri 20x30;NDL-64323;2000000034638;65000;60000;;19;;2000-01-01;📦 Boshqalar
-Baxt sevgi muhri 25x30;WUC-32888;2000000034614;75000;65000;;14;;2000-01-01;📦 Boshqalar
+Baxt sevgi muhri 25x30;WUC-32888;2000000034614;75000;65000;;13;;2000-01-01;📦 Boshqalar
 Baxt sevgi muhri 30x40;AOE-79734;2000000034607;90000;75000;;24;;2000-01-01;📦 Boshqalar
-Baxt sevgi muhri yurak;ZIQ-72133;2000000034621;110000;95000;;21;;2000-01-01;📦 Boshqalar
+Baxt sevgi muhri yurak;ZIQ-72133;2000000034621;110000;95000;;20;;2000-01-01;📦 Boshqalar
 Baxtiyor Oila Kitob 1025;KFY-97553;2000000012872;60500;55000;;17;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
 Bayker nabor 1-9;NYR-83523;2000000031682;3240000;;;0;;2000-01-01;📦 Boshqalar
-Bayroq osvijitel 18-1;AYQ-56898;2000000071695;75000;63000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8ebd6e78-e80c-4feb-83ac-406cb0d49292.jpg;1;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
+Bayroq osvijitel 18-1;AYQ-56898;2000000071695;75000;63000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8ebd6e78-e80c-4feb-83ac-406cb0d49292.jpg;0;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
 BENGAL NOMER pp-606;TLJ-56263;2000000010304;2200;2000;;200;;2000-01-01;📦 Boshqalar
 Benjamin dollr kartina;RYO-41395;2000000031712;450000;380000;;3;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 Bino 8-6;RCK-56475;2000000050898;46000;40000;;0;;2000-01-01;🗿 Statuetkalar
@@ -686,23 +686,23 @@ Boyin Uchun 421-4;DGN-84073;2000000044125;55000;50000;https://fra1.digitaloceans
 Brilog 11-24;YAK-70803;2000000073620;18000;16000;;89;;2026-11-11;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-1;GBE-21724;2000000076737;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-2;BZJ-90762;2000000076492;30000;28000;;22;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-3;KMR-74918;2000000076775;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-4;PWS-55027;2000000076508;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-3;KMR-74918;2000000076775;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-4;PWS-55027;2000000076508;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-5;EKP-69857;2000000076836;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-6;NHN-35706;2000000076782;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-7;DES-35893;2000000076720;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-8;CGV-98636;2000000076713;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-7;DES-35893;2000000076720;30000;28000;;22;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-8;CGV-98636;2000000076713;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-9;XWZ-43638;2000000076799;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-10;HNN-35017;2000000076683;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-13;YCD-26061;2000000076768;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-14;LYI-65119;2000000076744;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-13;YCD-26061;2000000076768;30000;28000;;22;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-14;LYI-65119;2000000076744;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-15;ORN-42027;2000000076676;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-16;DKO-97005;2000000076690;30000;28000;;19;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-17;IIY-93823;2000000076706;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-19;WCA-17017;2000000076867;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-19;WCA-17017;2000000076867;30000;28000;;22;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-20;SXV-65473;2000000076829;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-21;OOJ-88320;2000000076805;30000;28000;;21;;2026-12-04;🎲 Suvenirlar|Brelok
-Brilog 26-9-35-22;JYW-72703;2000000076843;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
+Brilog 26-9-35-22;JYW-72703;2000000076843;30000;28000;;21;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-23;ACJ-44609;2000000076751;30000;28000;;23;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-25;RYH-14283;2000000076812;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
 Brilog 26-9-35-26;RCP-89883;2000000076850;30000;28000;;24;;2026-12-04;🎲 Suvenirlar|Brelok
@@ -717,7 +717,7 @@ brilog new 24-16;BMI-96527;2000000070025;33000;28000;;3;;2000-01-01;🎲 Suvenir
 brilog new 24-17;GIQ-70556;2000000069982;33000;28000;;7;;2000-01-01;🎲 Suvenirlar|Brelok
 brilog new 24-19;VEF-05230;2000000070032;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c908251a-122d-4515-bcc8-aff74f382162.jpg;5;;2000-01-01;🎲 Suvenirlar|Brelok
 brilog new 24-20;GUM-60018;2000000069975;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cac9a65c-9ea1-4efd-825d-d976bd080833.jpg;1;;2000-01-01;🎲 Suvenirlar|Brelok
-brilog new 24-21;LNS-33832;2000000070087;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4929abc6-845e-4747-b0d9-a8dfe9a90091.jpg;16;;2000-01-01;🎲 Suvenirlar|Brelok
+brilog new 24-21;LNS-33832;2000000070087;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4929abc6-845e-4747-b0d9-a8dfe9a90091.jpg;15;;2000-01-01;🎲 Suvenirlar|Brelok
 brilog new 24-22;JBS-74682;2000000070056;33000;28000;;6;;2000-01-01;🎲 Suvenirlar|Brelok
 brilog new 24-23;YZG-67082;2000000069951;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/733afb2b-2f21-43b6-b5a4-91f9553adc72.jpg;13;;2000-01-01;🎲 Suvenirlar|Brelok
 brilog new 24-24;BWL-60407;2000000070063;40000;35000;;2;;2000-01-01;🎲 Suvenirlar|Brelok
@@ -750,7 +750,7 @@ Budilnik 44-4;PDK-73254;2000000065182;75000;63000;https://github.com/maxmuda725-
 Budilnik 44-5;YSY-55952;2000000065175;70000;58000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVNZLTU1OTUy__1794563730517_8px4poxt.jpg;44;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVNZLTU1OTUy__1794563707434_8qekdr8t.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVNZLTU1OTUy__1794563702189_ko3wydsu.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVNZLTU1OTUy__1794563699318_itecrul7.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/ef471cdf-e9de-4837-bd3e-d364b52cb47e.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-6;POA-47202;2000000065045;70000;58000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UE9BLTQ3MjAy__1794564174303_7qbehfzl.jpg;49;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UE9BLTQ3MjAy__1794564147712_h14c3lzt.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UE9BLTQ3MjAy__1794564144577_4q77rlju.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UE9BLTQ3MjAy__1794564142849_rulp72bu.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UE9BLTQ3MjAy__1794564140413_mrq4fb23.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/03e67882-1dc8-48ed-b437-3572c78eaf86.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-7;BNK-92184;2000000064727;40000;32000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Qk5LLTkyMTg0__1794565813804_hlun7z34.jpg;69;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Qk5LLTkyMTg0__1794565800956_2mh4l6uo.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/bff055b0-d65e-45e8-8992-d2ca5e1cf97a.jpg;2000-01-01;🕰 Soatlar|Boshqalar
-Budilnik 44-8;JZD-31974;2000000065106;45000;37000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564046164_p6h33k94.jpg;56;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564044328_89v70kru.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564039647_fa5ma7k2.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564037555_b4fjdnkt.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564035151_h99n9xdk.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/6295f179-a63a-450d-8020-5cf529204ee7.jpg;2000-01-01;🕰 Soatlar|Boshqalar
+Budilnik 44-8;JZD-31974;2000000065106;45000;37000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564046164_p6h33k94.jpg;54;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564044328_89v70kru.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564039647_fa5ma7k2.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564037555_b4fjdnkt.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlpELTMxOTc0__1794564035151_h99n9xdk.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/6295f179-a63a-450d-8020-5cf529204ee7.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-9;ZTQ-31748;2000000065168;40000;32000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WlRRLTMxNzQ4__1794564554329_cfhmg7lk.jpg;41;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WlRRLTMxNzQ4__1794564551860_tgbxaanc.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WlRRLTMxNzQ4__1794564549609_7rtfkr39.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WlRRLTMxNzQ4__1794564547252_abpm96e2.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/4079bb11-97cc-4985-944b-c21cdddbad01.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-10;IXI-97004;2000000065120;40000;32000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SVhJLTk3MDA0__1794564479076_42fvqbsg.jpg;53;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SVhJLTk3MDA0__1794564476732_6x0uel51.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SVhJLTk3MDA0__1794564474436_x1s21cuh.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SVhJLTk3MDA0__1794564472337_1jfaoa7q.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SVhJLTk3MDA0__1794564424752_phgbyna5.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/c21ef812-b269-4c0f-9ca6-8327ca3b70e1.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-11;GFV-68636;2000000064710;40000;32000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9ac03190-9dc5-4778-828f-4d3ea84e2cdd.jpg;31;;2000-01-01;🕰 Soatlar|Boshqalar
@@ -761,10 +761,10 @@ Budilnik 44-15;QZG-68637;2000000065014;40000;30000;https://fra1.digitaloceanspac
 Budilnik 44-16;PYK-75729;2000000065137;50000;40000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UFlLLTc1NzI5__1794565368948_upcy4key.jpg;41;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UFlLLTc1NzI5__1794565366642_53mtr2om.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UFlLLTc1NzI5__1794565362972_elisqyee.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UFlLLTc1NzI5__1794565360783_xfpxqo12.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UFlLLTc1NzI5__1794565302005_vrzvyysh.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/d8d156be-cb5f-453d-9dea-aac82946ce5d.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-17;PGU-16421;2000000064734;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/13342ecd-b2e7-49f1-8998-0701a2eecd95.jpg;45;;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-18;YZN-18830;2000000065205;45000;38000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVpOLTE4ODMw__1794565247390_z4esewea.jpg;43;https://fra1.digitaloceanspaces.com/billz2-minio-billz/78d08c93-66f1-4caf-8cfa-759cfc53294a.jpg;2000-01-01;🕰 Soatlar|Boshqalar
-Budilnik 44-19;KUN-35329;2000000065038;50000;40000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/S1VOLTM1MzI5__1794564568814_htvtp9rb.jpg;33;https://fra1.digitaloceanspaces.com/billz2-minio-billz/034084c2-90f8-49c3-8a18-e9dd55257576.jpg;2000-01-01;🕰 Soatlar|Boshqalar
-Budilnik 44-20;CIO-10328;2000000065151;45000;38000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Q0lPLTEwMzI4__1794564341823_23tp9l8r.jpg;40;https://fra1.digitaloceanspaces.com/billz2-minio-billz/31e5d999-32a0-47a6-98ac-5567a0dba2ba.jpg;2000-01-01;🕰 Soatlar|Boshqalar
+Budilnik 44-19;KUN-35329;2000000065038;50000;40000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/S1VOLTM1MzI5__1794564568814_htvtp9rb.jpg;31;https://fra1.digitaloceanspaces.com/billz2-minio-billz/034084c2-90f8-49c3-8a18-e9dd55257576.jpg;2000-01-01;🕰 Soatlar|Boshqalar
+Budilnik 44-20;CIO-10328;2000000065151;45000;38000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Q0lPLTEwMzI4__1794564341823_23tp9l8r.jpg;38;https://fra1.digitaloceanspaces.com/billz2-minio-billz/31e5d999-32a0-47a6-98ac-5567a0dba2ba.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-21;PGY-15124;2000000064765;40000;33000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UEdZLTE1MTI0__1794565950035_vn3f8ib0.jpg;50;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UEdZLTE1MTI0__1794565948072_obnvo2vf.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UEdZLTE1MTI0__1794565945513_423smsje.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UEdZLTE1MTI0__1794565942522_b1fw5zcw.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/d984677d-6453-4db0-a74c-e8d855eeb2c2.jpg;2000-01-01;🕰 Soatlar|Boshqalar
-Budilnik 44-22;ZBE-49574;2000000065021;45000;34000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565736600_fretf3xb.jpg;53;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565734342_8kku3i88.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565732217_8fp8286t.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565729842_9enwz3pf.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565725642_vm7o7wnp.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/19897483-a826-4496-89bc-e33b20ff92ea.jpg;2000-01-01;🕰 Soatlar|Boshqalar
+Budilnik 44-22;ZBE-49574;2000000065021;45000;34000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565736600_fretf3xb.jpg;50;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565734342_8kku3i88.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565732217_8fp8286t.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565729842_9enwz3pf.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WkJFLTQ5NTc0__1794565725642_vm7o7wnp.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/19897483-a826-4496-89bc-e33b20ff92ea.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-23;JTN-91329;2000000064758;35000;28000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlROLTkxMzI5__1794565527831_9li2djpv.jpg;60;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SlROLTkxMzI5__1794565516363_cye203yh.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/95e4cfc9-696d-479f-8335-ea0cdd6e6420.jpg;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-24;FTF-39831;2000000065083;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7f733cce-1d91-45ce-ac4f-8fde26558774.jpg;49;;2000-01-01;🕰 Soatlar|Boshqalar
 Budilnik 44-25;SOI-78159;2000000065113;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/83e8bd0a-97ce-4ac7-8ff5-50b5973f50f0.jpg;60;;2000-01-01;🕰 Soatlar|Boshqalar
@@ -793,11 +793,11 @@ buket shar 26-7-26-4;MTQ-80403;2000000065502;20000;16000;https://fra1.digitaloce
 buket shar 26-7-26-5;ART-81789;2000000065519;30000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dc9664cf-85e2-4e01-82e2-09d9586f654f.jpg;53;https://fra1.digitaloceanspaces.com/billz2-minio-billz/684329d7-e34c-4e75-8e34-a440dd3de368.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/7c38cf74-2dc9-4450-9e30-b9675e0f41d7.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/97e33ecf-3b3c-4a9c-93c8-84c3d915fe36.jpg;2000-01-01;🎈 Folga va sharlar
 Bukva Jannatim Onam 1001;UCU-64416;2000000043524;204000;170000;;1;;2000-01-01;📦 Boshqalar
 bukva shar 16 55555;OFQ-51502;2000000009605;2200;2000;;2787;;2000-01-01;🎈 Folga va sharlar
-bukva shar 26 44444;SJW-34309;2000000006154;4000;2500;;18359;;2000-01-01;🎈 Folga va sharlar
+bukva shar 26 44444;SJW-34309;2000000006154;4000;2500;;18357;;2000-01-01;🎈 Folga va sharlar
 Bulut;RBR-52042;2000000075556;150000;150000;;0;;2026-12-02;📦 Boshqalar
 Bulutusli blutusli mushuk 01-30;XSE-23597;2000000053165;184000;160000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3e6d9096-be85-41b4-b39b-0ad5654274b8.jpg;0;;2000-01-01;🗿 Statuetkalar
 Bulutuz kalonka 34-17;DEB-37513;2000000052052;97800;85000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ffc58c00-2b0b-4903-911f-e0cd0ebe3161.jpg;0;;2000-01-01;🎧 Gadjetlar
-Buqa osvijitel 18-3;GJM-70977;2000000071725;65000;55000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/672d4cad-8132-4957-b2ff-37ac4823e830.jpg;6;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
+Buqa osvijitel 18-3;GJM-70977;2000000071725;65000;55000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/672d4cad-8132-4957-b2ff-37ac4823e830.jpg;2;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
 Buqa statuetka 178yb;PSO-14958;2000000045634;300000;250000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8f41db01-c430-482d-8407-16630dff345a.jpg;1;;2000-01-01;🗿 Statuetkalar
 burama shagam 26-6-27-1;HYI-33893;6971414031253;8000;5000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1c22f9c0-f7e4-4c52-9862-69c5f41bbdfc.jpg;89;;2000-01-01;🕯 Shamlar|Hidli sham
 Burama shagam 26-6-27-2;KTC-13411;2000000065557;8000;5000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f0da7c17-e63c-4796-a506-609bc61acb49.jpg;38;;2000-01-01;🕯 Shamlar|Hidli sham
@@ -810,7 +810,7 @@ BZX-01 Tikon 65sm yaltiro;WNW-11947;2000000025377;25300;23000;;152;;2000-01-01;�
 c028 folga;FFQ-51646;2000000064123;5000;;;0;;2000-01-01;🎈 Folga va sharlar
 C-002 FOLGA;BYS-98209;2000000048581;3500;;;0;;2000-01-01;🎈 Folga va sharlar
 c-091;XLM-31305;2000000048888;6700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/767fc9f4-6ae9-4ad4-9a05-01ccf91c789f.jpg;0;;2000-01-01;🎈 Folga va sharlar
-c-138;BJM-26152;2000000066974;10000;8000;;9;;2000-01-01;🎈 Folga va sharlar
+c-138;BJM-26152;2000000066974;10000;8000;;4;;2000-01-01;🎈 Folga va sharlar
 candles Sham 83-1;QQX-43077;2000000033235;17600;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c26354ef-b50e-46a9-adf4-90421c3fe6db.jpg;-1;;2000-01-01;🕯 Shamlar|LED sham
 cartier fut;UOW-97512;2000000033280;27500;25000;;2;;2000-01-01;👜 Sumkalar
 cb-9007;MSS-42902;2000000061108;13800;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/691d2aa5-1ef3-4588-bed4-9a9172c5beff.jpg;0;;2000-01-01;📦 Boshqalar
@@ -825,7 +825,7 @@ Chachala idish 0173;JPZ-87994;2000000045535;9900;9000;https://fra1.digitaloceans
 Chachala idish a-27;OJL-69050;2000000029634;30800;28000;;3;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 chachala idish A-28;KKO-91796;2000000029115;14300;13000;;80;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 Chachala idish A-31;NBB-66396;2000000047812;9900;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/18dbfb51-7105-49e1-b001-79e501cb88d0.jpg;318;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
-chachala idish A-32;PDG-66121;2000000029108;9350;8500;;117;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
+chachala idish A-32;PDG-66121;2000000029108;9350;8500;;105;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 chachala idish A-37;WSG-88486;2000000029092;7700;7000;;155;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 Chachala idish A-330;XKS-18400;2000000047829;9900;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/83f7db98-bf71-460e-841a-8bebafdeac46.jpg;651;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 charxpalak;YZT-81582;2000000052168;103500;;;0;;2000-01-01;📦 Boshqalar
@@ -924,15 +924,15 @@ Dekor daraxt 25-4-54-6;DZP-70299;2000000028590;108000;90000;;67;;2000-01-01;💐
 Dekor daraxt 37-17;IAE-82005;2000000031927;960000;800000;;1;;2000-01-01;💐 Gullar|Gul daraxt
 Dekor daraxt gul 25-4-54-4;JWI-74774;2000000028613;108000;;;0;;2000-01-01;💐 Gullar|Gul daraxt
 Dekor dur 26-9-33-1;NOZ-52332;2000000076416;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/88b92a8b-a0ea-4f7b-8ffa-1d10321b4b4a.jpg;149;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-2;AEN-64497;2000000076423;30000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/059f9a71-94ca-4031-86e3-e30c80cec67c.jpg;150;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-3;FQD-32100;2000000076430;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/56afd9d0-ee50-4057-939e-2272c38e4754.jpg;146;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-4;SUK-42758;2000000076409;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a8f38123-89dc-4a00-84fb-eda052318c0c.jpg;146;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-5;IBA-63399;2000000076447;23000;19000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/58110929-75a5-44a7-87e1-b571ba19faea.jpg;143;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-6;WVS-71637;2000000076454;32000;27000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0514c5ea-ecb3-45db-8c64-2e5692292ceb.jpg;145;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-2;AEN-64497;2000000076423;30000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/059f9a71-94ca-4031-86e3-e30c80cec67c.jpg;148;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-3;FQD-32100;2000000076430;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/56afd9d0-ee50-4057-939e-2272c38e4754.jpg;144;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-4;SUK-42758;2000000076409;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a8f38123-89dc-4a00-84fb-eda052318c0c.jpg;144;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-5;IBA-63399;2000000076447;23000;19000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/58110929-75a5-44a7-87e1-b571ba19faea.jpg;141;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-6;WVS-71637;2000000076454;32000;27000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0514c5ea-ecb3-45db-8c64-2e5692292ceb.jpg;143;;2026-12-04;✨ Dekor|Boshqalar
 Dekor dur 26-9-33-7;BZY-64221;2000000076461;23000;19000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6517fe97-f9bc-433d-9d87-2f2fed5338f1.jpg;146;;2026-12-04;✨ Dekor|Boshqalar
 Dekor dur 26-9-33-8;QXS-25980;2000000076324;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/efafd345-ea53-4223-ad69-8dba997871a1.jpg;147;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-9;PQR-32712;2000000076331;30000;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/190ea1cd-a0bb-4c17-8021-d6734cfeb559.jpg;149;;2026-12-04;✨ Dekor|Boshqalar
-Dekor dur 26-9-33-10;NFB-79127;2000000076348;30000;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a5f081b-628f-459c-80a2-c6cd1b8261e7.jpg;147;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-9;PQR-32712;2000000076331;30000;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/190ea1cd-a0bb-4c17-8021-d6734cfeb559.jpg;147;;2026-12-04;✨ Dekor|Boshqalar
+Dekor dur 26-9-33-10;NFB-79127;2000000076348;30000;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a5f081b-628f-459c-80a2-c6cd1b8261e7.jpg;145;;2026-12-04;✨ Dekor|Boshqalar
 Dekor dur 26-9-33-11;IZR-32425;2000000076355;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7f877876-c2a7-48a6-9a59-9f437cc88f68.jpg;149;;2026-12-04;✨ Dekor|Boshqalar
 Dekor dur 26-9-33-12;EGO-50788;2000000076362;10200;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9b234edd-816c-49e0-8dfb-51ba00ae780d.jpg;148;;2026-12-04;✨ Dekor|Boshqalar
 Dekor dur 26-9-33-13;RAU-98423;2000000076379;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/23662743-5d7d-444a-b7a6-002b77a72fab.jpg;147;;2026-12-04;✨ Dekor|Boshqalar
@@ -948,12 +948,12 @@ dekor gul 5-16;QCL-35917;2000000009186;25300;23000;;220;;2000-01-01;💐 Gullar|
 dekor gul 5-17;UQU-23278;2000000009223;31350;28500;;1;;2000-01-01;💐 Gullar|Boshqalar
 dekor gul 5-18;ECY-77291;2000000009216;33550;30500;;51;;2000-01-01;💐 Gullar|Boshqalar
 dekor gul 5-19;ZEN-27166;2000000009209;23100;21000;;8;;2000-01-01;💐 Gullar|Boshqalar
-Dekor gul 26-7-14-1;BFY-76991;2000000073897;30000;24500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/51056b1e-b84f-4861-a922-0b976e571dfc.jpg;146;;2026-11-12;💐 Gullar|Boshqalar
+Dekor gul 26-7-14-1;BFY-76991;2000000073897;30000;24500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/51056b1e-b84f-4861-a922-0b976e571dfc.jpg;136;;2026-11-12;💐 Gullar|Boshqalar
 Dekor gul 26-7-14-2;LAD-19134;2000000073910;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/62eb16f5-9dd4-4671-80e1-e0b3619c5dd7.jpg;34;;2026-11-12;💐 Gullar|Boshqalar
-Dekor gul 26-7-14-3;LRG-96469;2000000073927;20000;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5c1d6238-a8ab-4cbb-b84b-ea2a0be9ccf7.jpg;114;;2026-11-12;💐 Gullar|Boshqalar
-Dekor gul 26-7-14-4;KQI-64339;2000000073934;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f20f591-bdda-4a1d-b6fb-22ea56aab209.jpg;499;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7e91b69c-3814-4b1d-af15-117fc21d4921.jpg;2026-11-12;💐 Gullar|Boshqalar
-Dekor gul 26-7-14-5;ERI-14934;2000000073941;10000;7500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c904d29d-91ad-42f4-b9cc-61217c174b70.jpg;502;;2026-11-12;💐 Gullar|Boshqalar
-Dekor gul 26-7-14-7;WPB-78208;2000000073958;32000;26000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b81b9faa-f53a-4653-b2f9-db1f40ba01fa.jpg;498;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f3d1818-506a-455d-ba0b-9b862fb24b27.jpg;2026-11-12;💐 Gullar|Boshqalar
+Dekor gul 26-7-14-3;LRG-96469;2000000073927;20000;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5c1d6238-a8ab-4cbb-b84b-ea2a0be9ccf7.jpg;104;;2026-11-12;💐 Gullar|Boshqalar
+Dekor gul 26-7-14-4;KQI-64339;2000000073934;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f20f591-bdda-4a1d-b6fb-22ea56aab209.jpg;489;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7e91b69c-3814-4b1d-af15-117fc21d4921.jpg;2026-11-12;💐 Gullar|Boshqalar
+Dekor gul 26-7-14-5;ERI-14934;2000000073941;10000;7500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c904d29d-91ad-42f4-b9cc-61217c174b70.jpg;492;;2026-11-12;💐 Gullar|Boshqalar
+Dekor gul 26-7-14-7;WPB-78208;2000000073958;32000;26000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b81b9faa-f53a-4653-b2f9-db1f40ba01fa.jpg;488;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f3d1818-506a-455d-ba0b-9b862fb24b27.jpg;2026-11-12;💐 Gullar|Boshqalar
 Dekor gul 26-7-14-8;TTZ-17734;2000000073965;30000;26000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/af3c4cb1-9871-4844-8667-b40d2e457bd8.jpg;36;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3df57ed2-1cb1-4ba0-ac19-4c26ec543320.jpg;2026-11-12;💐 Gullar|Boshqalar
 Dekor gul 26-7-14-10;ZAD-23081;2000000073972;10000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/013e3f16-918e-4e49-a946-bd7bd4290d94.jpg;2;;2026-11-12;💐 Gullar|Boshqalar
 Dekor Gul 64-2;VXG-69985;2000000023267;540000;;;0;;2000-01-01;💐 Gullar|Boshqalar
@@ -986,14 +986,14 @@ Dekor uchun Odamchalar 4-2;RGT-65684;2000000032764;68200;62000;;20;;2000-01-01;�
 Dekor uchun Odamchalar 4-3;VZR-95971;2000000037332;74800;68000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8bb78ece-9c64-4103-965a-882bdadf591f.jpg;31;;2000-01-01;✨ Dekor|Boshqalar
 Dekor uchun Odamchalar 4-4;FEZ-73092;2000000025636;77000;70000;;35;;2000-01-01;✨ Dekor|Boshqalar
 Dekor uchun Odamchalar 4-5;DLP-55571;2000000025629;77000;70000;;28;;2000-01-01;✨ Dekor|Boshqalar
-Dekor uchun Odamchalar 4-6;QHN-59853;2000000025612;55000;50000;;28;;2000-01-01;✨ Dekor|Boshqalar
+Dekor uchun Odamchalar 4-6;QHN-59853;2000000025612;55000;50000;;27;;2000-01-01;✨ Dekor|Boshqalar
 Dekor uchun Odamchalar 4-7;XLJ-43651;2000000025605;60500;55000;;35;;2000-01-01;✨ Dekor|Boshqalar
 Dekor vaza 37-42;FVE-20354;2000000046778;276000;230000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1f76d338-1399-4f8b-a3eb-e12a81a697cb.jpg;1;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d0fd232e-6a28-487d-a065-7bd09e8e67ee.jpg;2000-01-01;🏺 Vazalar|Shisha vaza
 Dekorativ guldon 26-9-17-4;ATQ-98249;2000000076072;35000;32000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ea45299c-c13c-4093-8364-d2a69f4d85ad.jpg;63;;2026-12-04;🏺 Vazalar|Boshqalar
-Dekorativ guldon 26-9-17-5;AXQ-35843;2000000076089;50000;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/43e04785-e617-4b0d-a070-9c3f98aa4e8d.jpg;47;;2026-12-04;🏺 Vazalar|Boshqalar
-Dekorativ guldon 26-9-17-7;IXL-80719;2000000076164;55000;46000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a563042b-a852-4dbf-977a-75c97c8c7d11.jpg;72;;2026-12-04;🏺 Vazalar|Boshqalar
-Dekorativ guldon 26-9-17-8;ZCI-69369;2000000076171;65000;58000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6ff8f6fc-48a0-4a83-86ef-35f58260528f.jpg;46;;2026-12-04;🏺 Vazalar|Boshqalar
-Dekorativ guldon 26-9-17-9;XOG-66607;2000000076195;38000;32000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/629ecc4c-5b54-4ce6-8a8b-ce3a109f3876.jpg;96;;2026-12-04;🏺 Vazalar|Boshqalar
+Dekorativ guldon 26-9-17-5;AXQ-35843;2000000076089;50000;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/43e04785-e617-4b0d-a070-9c3f98aa4e8d.jpg;45;;2026-12-04;🏺 Vazalar|Boshqalar
+Dekorativ guldon 26-9-17-7;IXL-80719;2000000076164;55000;46000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a563042b-a852-4dbf-977a-75c97c8c7d11.jpg;70;;2026-12-04;🏺 Vazalar|Boshqalar
+Dekorativ guldon 26-9-17-8;ZCI-69369;2000000076171;65000;58000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6ff8f6fc-48a0-4a83-86ef-35f58260528f.jpg;44;;2026-12-04;🏺 Vazalar|Boshqalar
+Dekorativ guldon 26-9-17-9;XOG-66607;2000000076195;38000;32000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/629ecc4c-5b54-4ce6-8a8b-ce3a109f3876.jpg;94;;2026-12-04;🏺 Vazalar|Boshqalar
 Dekorativ led candles 25-4;ADG-84235;2000000061481;52900;46000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2a6e7466-3362-4160-b61c-8f921c38ce99.jpg;12;;2000-01-01;🕯 Shamlar|LED sham
 Dekorativ shagam 26-7-24-1;MQY-47983;2000000075761;60000;53000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a93b6826-0492-4c8b-aea1-17d15ffaef28.jpg;42;;2026-12-03;🕯 Shamlar|Hidli sham
 Dekorativ shagam 26-7-24-2;OHM-32744;2000000075778;35000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e0b17b6d-caf1-4676-a3f2-ee013259c864.jpg;0;;2026-12-03;🕯 Shamlar|Hidli sham
@@ -1008,12 +1008,12 @@ Dekorativ shamdon 26-9-18-1;YME-52384;2000000074931;55000;50000;https://fra1.dig
 Dekorativ shamdon 26-9-18-2;RNL-72189;2000000074948;55000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/572444a2-beaf-495f-aba8-eeac79bb6a0e.jpg;29;;2026-11-19;🕯 Shamlar|Shamdon
 Dekorativ shamdon 26-9-18-3;YEK-87461;2000000074955;55000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b595232a-5a8a-47ab-99c7-f5eb76cad09d.jpg;29;;2026-11-19;🕯 Shamlar|Shamdon
 Dekorativ shamdon 26-9-18-4;MTP-60494;2000000074962;100000;88000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8b89cbd7-47e1-421a-9192-51cca573e998.jpg;35;;2026-11-19;🕯 Shamlar|Shamdon
-Dekorativ shamdon 26-9-18-5;VNQ-24769;2000000074979;55000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fdc26d9b-fdc1-4b56-80dd-df78b1c072af.jpg;28;;2026-11-19;🕯 Shamlar|Shamdon
+Dekorativ shamdon 26-9-18-5;VNQ-24769;2000000074979;55000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fdc26d9b-fdc1-4b56-80dd-df78b1c072af.jpg;27;;2026-11-19;🕯 Shamlar|Shamdon
 Dekorativ shamdon 26-9-18-6;HHC-34485;2000000074986;105000;90000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ae2e3dae-a97d-4433-9862-3347068c3f7f.jpg;35;;2026-11-19;🕯 Shamlar|Shamdon
 Dekorative led candles 25-3;JSL-73415;2000000032979;41800;38000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a69d17a0-fbdb-4328-b33c-c66e94ef0dbe.jpg;15;;2000-01-01;🕯 Shamlar|LED sham
 Dekorative led candles 25-5 25-8;MAJ-86868;2000000032986;41800;38000;;50;;2000-01-01;🕯 Shamlar|LED sham
 Dekorative led candles 25-6;WYB-75974;2000000061474;55200;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6d5d0597-53fd-484d-994d-bdc96c926536.jpg;7;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a9e3a536-ab5e-42b5-bc68-d42b9e6b9031.jpg;2000-01-01;🕯 Shamlar|LED sham
-Dekorative led sham 25-7 33333;GUG-78992;2000000032962;35000;32000;;2189;;2000-01-01;🕯 Shamlar|LED sham
+Dekorative led sham 25-7 33333;GUG-78992;2000000032962;35000;32000;;2188;;2000-01-01;🕯 Shamlar|LED sham
 Dekorative led sham 25-11;RBO-79582;2000000032955;51700;47000;;1;;2000-01-01;🕯 Shamlar|LED sham
 dekorativni barg 26-3-8-2;BDU-77427;2000000047980;22000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c5fb3db0-2759-4c91-9d3b-717f7237bb12.jpg;171;;2000-01-01;💐 Gullar|Barg va ko'kat
 delete;PRE-49790;2000000019031;330000;;;0;;2000-01-01;📦 Boshqalar
@@ -1049,14 +1049,14 @@ Detski svt 26-9-26-5;VSJ-85699;2000000075884;80000;72000;https://fra1.digitaloce
 Detski svt 26-9-26-6;ORO-97083;2000000075891;80000;72000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3af660de-c021-4f76-bb63-e49b63538cc9.jpg;46;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-7;KBR-78544;2000000075907;38000;33000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f11a05fb-bd56-40de-a82e-9807c903df67.jpg;32;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-8;DAB-22063;2000000075914;38000;33000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a1e80a0b-1738-41e0-b458-9c36037f0194.jpg;47;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
-Detski svt 26-9-26-9;RTJ-71133;2000000075921;55000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a20cb580-05c7-47d5-aeaa-5f2aa8a26075.jpg;62;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
-Detski svt 26-9-26-10;LRS-12155;2000000075938;58000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/af69836e-0b81-4d9f-9247-70a82c52e917.jpg;65;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
+Detski svt 26-9-26-9;RTJ-71133;2000000075921;55000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a20cb580-05c7-47d5-aeaa-5f2aa8a26075.jpg;58;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
+Detski svt 26-9-26-10;LRS-12155;2000000075938;58000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/af69836e-0b81-4d9f-9247-70a82c52e917.jpg;63;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-11;LKC-78818;2000000075945;80000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5eeccb64-1a78-4d4c-8919-fe3b0324c33d.jpg;60;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-12;NYQ-80203;2000000075952;80000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/23ccd037-40fd-4736-9866-d7aabea23484.jpg;60;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-13;OGY-50765;2000000075969;55000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9444fa1e-d71f-4c83-a08f-c84ab0d53454.jpg;56;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-14;INX-65811;2000000075976;45000;42000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4b9c7469-d242-495a-80b8-3970a9b89473.jpg;49;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
-Detski svt 26-9-26-15;SMV-14704;2000000075983;55000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/566b6477-5fb9-409d-b0e3-60cb0bb93882.jpg;44;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
-Detski svt 26-9-26-16;SPE-38298;2000000075990;55000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0403f027-99a3-4a5e-9b1d-ffe1f8fd3a0a.jpg;46;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
+Detski svt 26-9-26-15;SMV-14704;2000000075983;55000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/566b6477-5fb9-409d-b0e3-60cb0bb93882.jpg;42;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
+Detski svt 26-9-26-16;SPE-38298;2000000075990;55000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0403f027-99a3-4a5e-9b1d-ffe1f8fd3a0a.jpg;44;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-18;WJI-41601;2000000076003;38000;33000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/72ed6de6-f5a2-4009-a90a-ec65f96688d5.jpg;48;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-19;SGB-98846;2000000076010;58000;53000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/08c63675-5632-4a98-8293-97d1a3f433eb.jpg;47;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Detski svt 26-9-26-24;OHH-76072;2000000076034;40000;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f51a86c6-7132-42c2-b0b1-084c0b872dea.jpg;58;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
@@ -1095,23 +1095,23 @@ Devor soat 26-4-31-14;FJJ-27578;2000000075419;830000;770000;https://fra1.digital
 Diffuzor osvijitel 26-4-7-1;CMX-82342;2000000015989;114000;95000;;2;;2000-01-01;💨 Uvlajnitel va diffuzorlar|Diffuzor
 dinazavr;ZUD-95517;2000000049793;17300;;;0;;2000-01-01;🧸 O'yinchoqlar
 Dinazavr yakkashox;PVO-32985;2000000077420;20000;15000;;0;;2026-12-05;🧸 O'yinchoqlar
-diot 3/3 /6 B480;FZE-59937;2000000073811;100000;85000;;12;;2026-11-11;📦 Boshqalar
-diot 26-9-24-17;EUM-28355;2106171020316;25000;22000;;37;;2026-11-17;💡 Svetilniklar|Boshqalar
+diot 3/3 /6 B480;FZE-59937;2000000073811;100000;85000;;10;;2026-11-11;📦 Boshqalar
+diot 26-9-24-17;EUM-28355;2106171020316;25000;22000;;33;;2026-11-17;💡 Svetilniklar|Boshqalar
 diot 50 m 1000 lampali 14 chiroq-14;TZS-35391;2000000073828;170000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ab7e399e-c59a-437f-9fe9-ae6d77f7cc4f.jpg;30;;2026-11-11;💡 Svetilniklar|Stol lampa
 diot 50 m chiroq-1;LOK-46699;2000000073804;100000;85000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e278eaa8-ea31-42a2-bb2a-6bed23b29944.jpg;4;;2026-11-11;💡 Svetilniklar|Stol lampa
 diot 50 m chiroq-2;EON-01325;2000000073781;100000;85000;;0;;2026-11-11;💡 Svetilniklar|Stol lampa
 diot 50 m chiroq-3;GRZ-70378;2000000073774;100000;85000;;15;;2026-11-11;💡 Svetilniklar|Stol lampa
-Diot 50m 26-9-24-16;UMA-89338;2106171020309;85000;70000;;217;;2026-11-17;💡 Svetilniklar|Boshqalar
-diot 200m 2000 lampa chiroq-16;COX-09084;2000000073835;300000;285000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7123080b-aba8-4d3d-9a3f-75962e1d3e56.jpg;23;;2026-11-11;💡 Svetilniklar|Stol lampa
+Diot 50m 26-9-24-16;UMA-89338;2106171020309;85000;70000;;216;;2026-11-17;💡 Svetilniklar|Boshqalar
+diot 200m 2000 lampa chiroq-16;COX-09084;2000000073835;300000;285000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7123080b-aba8-4d3d-9a3f-75962e1d3e56.jpg;22;;2026-11-11;💡 Svetilniklar|Stol lampa
 Diot svetilnik 25-11-1-11;JEI-75311;2000000061368;48300;42000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/58f95d50-f9ec-42d0-980d-a6cc3eca5097.jpg;144;;2000-01-01;💡 Svetilniklar|Boshqalar
 Disco kotta;VBH-80904;2000000011530;2760000;2300000;;1;;2000-01-01;💡 Svetilniklar|Boshqalar
 disko;EAE-96355;2000000063263;40000;;;0;;2000-01-01;💡 Svetilniklar|Boshqalar
-Disko 00000;YJJ-94523;2000000030043;55000;45000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556615204_0a4tc581.jpg;163;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556582326_2vkbaqtw.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556557587_dwdx3zly.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/b1f54c49-b51e-4035-be1d-521148eb1593.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
+Disko 00000;YJJ-94523;2000000030043;55000;45000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556615204_0a4tc581.jpg;159;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556582326_2vkbaqtw.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WUpKLTk0NTIz__1794556557587_dwdx3zly.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/b1f54c49-b51e-4035-be1d-521148eb1593.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
 Disko 26-3-1-13;YPP-27108;2000000044606;46200;;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WVBQLTI3MTA4__1794556520864_jlg72la8.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c9c95326-66e6-4c61-842e-d315f950de2b.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
-Disko 26-9-24-9;RPE-19022;2000000074245;58000;50000;;90;;2026-11-17;💡 Svetilniklar|Boshqalar
-Disko 26-9-24-11;GYF-13792;2000000074252;35000;30000;;90;;2026-11-17;💡 Svetilniklar|Boshqalar
-Disko 26-9-24-12;MUK-59817;2000000074269;25000;18000;;40;;2026-11-17;💡 Svetilniklar|Boshqalar
-Disko 26-9-25-10;OAA-58087;2000000075204;85000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4314866f-c457-4237-96b4-1092c1018187.jpg;15;;2026-11-19;💡 Svetilniklar|Boshqalar
+Disko 26-9-24-9;RPE-19022;2000000074245;58000;50000;;88;;2026-11-17;💡 Svetilniklar|Boshqalar
+Disko 26-9-24-11;GYF-13792;2000000074252;35000;30000;;80;;2026-11-17;💡 Svetilniklar|Boshqalar
+Disko 26-9-24-12;MUK-59817;2000000074269;25000;18000;;30;;2026-11-17;💡 Svetilniklar|Boshqalar
+Disko 26-9-25-10;OAA-58087;2000000075204;85000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4314866f-c457-4237-96b4-1092c1018187.jpg;13;;2026-11-19;💡 Svetilniklar|Boshqalar
 Disko tuxumcha svt 26-3-1-9;WXX-24976;2000000027135;132000;110000;;2;;2000-01-01;💡 Svetilniklar|Boshqalar
 Disney bakal 12-1;XIH-13431;2000000052281;109300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/548f6576-f381-45d0-a088-65d0b624e3f8.jpg;0;;2000-01-01;🥂 Bakal va idishlar|Bakal
 Disney bokal 26-4-28-56;BAT-10866;2000000062068;66700;58000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5cfb2c51-ea85-4bfc-97c2-df9c9e05bfe6.jpg;34;;2000-01-01;🥂 Bakal va idishlar|Bakal
@@ -1201,7 +1201,7 @@ Dubai minora 120 katta;VUD-11683;2000000063294;120000;110000;;0;;2000-01-01;🗿
 DUMALOQ 14;DEI-30968;2000000049946;20700;;;0;;2000-01-01;📦 Boshqalar
 DUMALOQ ORGANAYZER 211;XQL-89715;2000000053752;299000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f794c487-a48d-4b94-8d1a-e21e8b88e38e.jpg;0;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Duolar;FOH-86057;2000000051833;10000;;;0;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
-Duolar 0201;YUW-12511;2000000015422;10000;7000;;498;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
+Duolar 0201;YUW-12511;2000000015422;10000;7000;;477;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
 duolar to'plami;OQT-30677;2000000063980;90000;75000;;3;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
 Dur 19-1;DKP-97030;2000000072098;65000;60000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d14f94f3-979f-4992-b7f7-ea08daac85c5.jpg;22;;2026-11-06;📦 Boshqalar
 Dur 19-2;WHD-46122;2000000072111;65000;60000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7c9ec561-21f2-4d25-bd0e-6eb2123d5513.jpg;13;;2026-11-06;📦 Boshqalar
@@ -1253,11 +1253,11 @@ Elektron sham 26-9-9-18;JWI-20557;2000000075129;22000;17000;https://fra1.digital
 Elektron sham 26-9-9-20;GJU-42391;2000000074610;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a63f4553-fa5e-4c2e-9e08-5aedfe419412.jpg;109;;2026-11-18;🕯 Shamlar|LED sham
 Elektron sham 26-9-9-21;QXO-60104;2000000074627;20000;18000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/00a50f53-ae82-4439-9112-2ee9a0faffc6.jpg;108;;2026-11-18;🕯 Shamlar|LED sham
 Elektron sham 26-9-9-22;HVI-31634;2000000074634;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/26ad8106-ae4e-4089-b75f-104127f2c65c.jpg;114;;2026-11-18;🕯 Shamlar|LED sham
-Elektron sham 26-9-9-23;LIV-69804;2000000074641;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/59c95cd6-7517-4f30-a6fa-e7cd2bd40d32.jpg;119;;2026-11-18;🕯 Shamlar|LED sham
-Elektron sham 26-9-9-24;VZK-34707;2000000074603;15000;15000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e7c5ebdc-0e7c-4113-9338-062a244fda8d.jpg;119;;2026-11-18;🕯 Shamlar|LED sham
-Elektron sham 26-9-9-25;STQ-10613;2000000074580;20000;18000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/50e3d195-f825-4409-ade6-c96f5dca159c.jpg;89;;2026-11-18;🕯 Shamlar|LED sham
+Elektron sham 26-9-9-23;LIV-69804;2000000074641;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/59c95cd6-7517-4f30-a6fa-e7cd2bd40d32.jpg;107;;2026-11-18;🕯 Shamlar|LED sham
+Elektron sham 26-9-9-24;VZK-34707;2000000074603;15000;15000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e7c5ebdc-0e7c-4113-9338-062a244fda8d.jpg;107;;2026-11-18;🕯 Shamlar|LED sham
+Elektron sham 26-9-9-25;STQ-10613;2000000074580;20000;18000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/50e3d195-f825-4409-ade6-c96f5dca159c.jpg;77;;2026-11-18;🕯 Shamlar|LED sham
 Elektron sham 26-9-9-30;WYU-71195;2000000074696;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a7fee889-c592-4381-b426-bc41b34df055.jpg;113;;2026-11-18;🕯 Shamlar|LED sham
-Elektron sham 26-9-9-31;GJL-88788;2000000074702;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c0b6d16f-089c-432d-96c5-28cb1e083fde.jpg;145;;2026-11-18;🕯 Shamlar|LED sham
+Elektron sham 26-9-9-31;GJL-88788;2000000074702;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c0b6d16f-089c-432d-96c5-28cb1e083fde.jpg;137;;2026-11-18;🕯 Shamlar|LED sham
 Elektron sham 26-9-9-31;VOH-67714;2000000074597;22000;;;0;;2026-11-18;🕯 Shamlar|LED sham
 Elektron Sham 66-23;EJG-38057;2000000021638;7700;;;0;;2000-01-01;🕯 Shamlar|LED sham
 Elektron Shar Nasos HS-501;OWT-14646;2000000026343;204000;170000;;3;;2000-01-01;🎈 Folga va sharlar
@@ -1306,7 +1306,7 @@ falga 39-19;XGA-93800;2000000068060;43000;38000;;12;;2000-01-01;🎈 Folga va sh
 falga 39-20;BBQ-60910;2000000068268;32000;27000;;2;;2000-01-01;🎈 Folga va sharlar
 Falga 54-21 butilka;AHJ-37003;2000000075617;13000;13000;;0;;2026-12-03;🎈 Folga va sharlar
 falga 315 new 5-5;BQS-53524;2000000070810;30000;26000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/235e062c-2c92-4184-81b2-28e2da839ef7.jpg;3;;2026-10-22;🎈 Folga va sharlar
-Falga A-164;TOY-70366;2000000072876;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/789fcc16-023b-4377-adae-49af22b92367.jpg;42;;2026-11-06;🎈 Folga va sharlar
+Falga A-164;TOY-70366;2000000072876;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/789fcc16-023b-4377-adae-49af22b92367.jpg;37;;2026-11-06;🎈 Folga va sharlar
 Falga A-256;JVN-43706;2000000072517;8000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/38fc013a-5b08-4d17-9875-ebf721e7e0d7.jpg;30;;2026-11-06;🎈 Folga va sharlar
 falga A-290;MKV-39974;2000000072463;8000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9fa2a516-f4ca-4669-bcdb-6f64635d2972.jpg;37;;2026-11-06;🎈 Folga va sharlar
 falga A-291;IEU-73949;2000000067391;10000;8000;;5;;2000-01-01;🎈 Folga va sharlar
@@ -1317,7 +1317,7 @@ Falga A-325;KQV-22517;2000000072883;8000;6000;https://fra1.digitaloceanspaces.co
 falga aa-08;HKW-42311;2000000067094;20000;17000;;25;;2000-01-01;🎈 Folga va sharlar
 falga AA-08;ZHR-16293;2000000067070;20000;17000;;50;;2000-01-01;🎈 Folga va sharlar
 Falga archa;GSK-37875;2000000063782;69000;60000;;101;;2000-01-01;🎈 Folga va sharlar
-Falga archa 74x96sm ';LIM-83229;2000000063836;23000;20000;;12;;2000-01-01;🎈 Folga va sharlar
+Falga archa 74x96sm ';LIM-83229;2000000063836;23000;20000;;11;;2000-01-01;🎈 Folga va sharlar
 falga archa 92x36;JJP-74769;2000000063812;40300;35000;;8;;2000-01-01;🎈 Folga va sharlar
 Falga archa 92x36;IEK-28589;2000000063805;40300;35000;;106;;2000-01-01;🎈 Folga va sharlar
 falga B-039;XXQ-58799;2000000066998;12000;9000;;4;;2000-01-01;🎈 Folga va sharlar
@@ -1326,7 +1326,7 @@ Falga b-131;KWZ-74821;2000000072548;13000;10000;https://fra1.digitaloceanspaces.
 Falga B-146;KDN-32371;2000000072821;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b418959b-20bc-4b3a-9392-c3f6e6387969.jpg;56;;2026-11-06;🎈 Folga va sharlar
 falga c-118;AEK-36886;2000000067308;10000;8000;;56;;2000-01-01;🎈 Folga va sharlar
 falga c-145;PFZ-18534;2000000066929;9000;7000;;9;;2000-01-01;🎈 Folga va sharlar
-falga c-176;CEK-54239;2000000067001;12000;10000;;15;;2000-01-01;🎈 Folga va sharlar
+falga c-176;CEK-54239;2000000067001;12000;10000;;13;;2000-01-01;🎈 Folga va sharlar
 falga c-186;PTP-51076;2000000067025;8000;;;0;;2000-01-01;🎈 Folga va sharlar
 Falga C-201;GIU-76414;2000000072906;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/633a9129-83de-45f9-b908-e5831f7c8ef2.jpg;18;;2026-11-06;🎈 Folga va sharlar
 falga F-150;XFE-48659;2000000066950;18000;15000;;24;;2000-01-01;🎈 Folga va sharlar
@@ -1358,7 +1358,7 @@ falga nabor new 13-4;FUV-85826;2000000059211;32000;27000;https://fra1.digitaloce
 falga nabor new 13-9;QQN-95415;2000000059013;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d5eb6fcb-6671-49f8-ba9d-9fad3a37fd49.jpg;7;;2000-01-01;🎈 Folga va sharlar
 falga nabor new 13-10;AED-51650;2000000059167;33000;28000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/QUVELTUxNjUw__1794918031688_im5vrjwt.jpg;100;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3ed2ae0f-1676-4e0b-8594-1287a532cb41.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/a19e0cfe-70d4-40f8-8779-2a9dbed51c98.jpg;2000-01-01;🎈 Folga va sharlar
 falga nabor new 13-13;OBJ-58279;2000000059129;30000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7efc0e63-323a-42b6-9907-485aeeb89164.jpg;46;;2000-01-01;🎈 Folga va sharlar
-falga nabor new 13-14;WKD-67710;2000000059099;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b3691c96-add9-4a9c-9455-53f69a55e05d.jpg;32;;2000-01-01;🎈 Folga va sharlar
+falga nabor new 13-14;WKD-67710;2000000059099;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b3691c96-add9-4a9c-9455-53f69a55e05d.jpg;31;;2000-01-01;🎈 Folga va sharlar
 falga nabor new 13-15;JKO-60912;2000000059037;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/395adb67-5d99-4cd9-9073-3d4d6d8042c2.jpg;21;;2000-01-01;🎈 Folga va sharlar
 falga nabor new 13-16;OTX-10949;2000000059150;25000;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/70f294e9-aade-4be3-81c4-bf87eb96e9a9.jpg;2;;2000-01-01;🎈 Folga va sharlar
 falga nabor new 13-17;ULD-34438;2000000059075;18000;15000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e15d506e-337f-431a-a5d1-00cf75e41fba.jpg;9;;2000-01-01;🎈 Folga va sharlar
@@ -1635,7 +1635,7 @@ Folga nabor 26-3-28-2;VZD-77675;2000000060576;31100;27000;https://fra1.digitaloc
 folga nabor 26-3-28-8;MZG-29041;2000000050478;32200;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a3d9b190-d8bb-48d5-bdf0-83c508213422.jpg;0;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor 54-26;FKJ-79418;2000000026275;6000;;;0;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor 54-36;EVO-41234;2000000026244;13200;12000;;5;;2000-01-01;🎈 Folga va sharlar
-Folga nabor ayiq 25-11-34-9;VIJ-15818;2000000033020;47300;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/801f7dc7-2e1a-468b-affd-bb85cc8758cd.jpg;56;;2000-01-01;🎈 Folga va sharlar
+Folga nabor ayiq 25-11-34-9;VIJ-15818;2000000033020;47300;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/801f7dc7-2e1a-468b-affd-bb85cc8758cd.jpg;55;;2000-01-01;🎈 Folga va sharlar
 Folga nabor F-202;ANC-93820;2000000033006;25300;23000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/aebae4f6-05ec-462c-ba96-ae7501f9ddaf.jpg;38;;2000-01-01;🎈 Folga va sharlar
 Folga nabor F-239;SNT-94927;2000000049922;20700;18000;;0;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor Happy N-0101;MDZ-86212;2000000025773;11000;10000;;32;;2000-01-01;🎈 Folga va sharlar
@@ -1644,7 +1644,7 @@ Folga Nabor Happy T-116;RZU-73797;2000000026282;11000;10000;;10;;2000-01-01;🎈
 Folga Nabor S dnyom yulduz;BEA-52894;2000000033877;25300;23000;;73;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor T-156;PQA-87771;2000000025698;14300;;;0;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor T-214;WBE-21078;2000000026251;16500;;;0;;2000-01-01;🎈 Folga va sharlar
-Folga Nabor T-276;GSO-14862;2000000001548;11000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/182fdce4-9543-44b7-881e-175e5d167d5f.jpg;1;;2000-01-01;🎈 Folga va sharlar
+Folga Nabor T-276;GSO-14862;2000000001548;11000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/182fdce4-9543-44b7-881e-175e5d167d5f.jpg;0;;2000-01-01;🎈 Folga va sharlar
 Folga Nabor T-353;JYD-39418;2000000001531;31900;29000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d1ce761f-7702-46c7-a350-c43807bac6e8.jpg;28;;2000-01-01;🎈 Folga va sharlar
 Folga nabor Tx -239;GFC-52811;2000000033013;19800;18000;;31;;2000-01-01;🎈 Folga va sharlar
 Folga nabor tx-239;APQ-49327;2000000057750;20700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9e28f06a-a99b-4e28-923d-48704ae0aec0.jpg;0;;2000-01-01;🎈 Folga va sharlar
@@ -1709,7 +1709,7 @@ Folga TX-488;TSD-33432;2000000000091;15400;14000;https://fra1.digitaloceanspaces
 Folga TX-506 TX-504;EHA-15106;2000000000084;14300;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/582802d3-5584-4035-9816-cfb8563dd04d.jpg;9;;2000-01-01;🎈 Folga va sharlar
 folga umra ST-017;FFI-77764;2000000009360;11000;10000;;12;;2000-01-01;🎈 Folga va sharlar
 Folga Uzuk 10-20;JRR-95391;2000000025025;15000;15000;;12;;2000-01-01;🎈 Folga va sharlar
-folga V-019-B;DUG-40267;2000000006024;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/40577c6c-79dd-4dbb-b546-f6662edd7189.jpg;17;https://fra1.digitaloceanspaces.com/billz2-minio-billz/473e145c-6417-47b3-aa25-8adc09e6a7f3.jpg;2000-01-01;🎈 Folga va sharlar
+folga V-019-B;DUG-40267;2000000006024;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/40577c6c-79dd-4dbb-b546-f6662edd7189.jpg;11;https://fra1.digitaloceanspaces.com/billz2-minio-billz/473e145c-6417-47b3-aa25-8adc09e6a7f3.jpg;2000-01-01;🎈 Folga va sharlar
 FOLGA V-043;UOQ-10508;2000000010373;11000;10000;;12;;2000-01-01;🎈 Folga va sharlar
 FOLGA V-069 m-069;VVF-40687;2000000009940;5000;5000;;3;;2000-01-01;🎈 Folga va sharlar
 FOLGA V-081;OPH-11277;2000000010359;4000;4000;;9;;2000-01-01;🎈 Folga va sharlar
@@ -1732,7 +1732,7 @@ Folgalove you 40-5 (ST-1975);BJB-59153;2000000008165;11000;10000;;89;;2000-01-01
 fonus 10-20;CJK-45282;2000000052205;103500;;;0;;2000-01-01;🕯 Shamlar|Hidli sham
 fonus 10-21;VEZ-79711;2000000052311;109300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d3e94c12-9d34-48fc-b827-c5ee8f6c6032.jpg;0;;2000-01-01;🕯 Shamlar|Hidli sham
 fonus 10-22;QVZ-23456;2000000052328;109300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c4fb0c59-30bf-44ac-96aa-ba52b9a70a4c.jpg;0;;2000-01-01;🕯 Shamlar|Hidli sham
-Fonus AA-2 10-1;HLG-49219;2000000034270;5000;3000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/26393f3e-95fa-4e5c-a95b-9a84625521ff.jpg;2544;;2000-01-01;🕯 Shamlar|Hidli sham
+Fonus AA-2 10-1;HLG-49219;2000000034270;5000;3000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/26393f3e-95fa-4e5c-a95b-9a84625521ff.jpg;2524;;2000-01-01;🕯 Shamlar|Hidli sham
 fonus ramazon 16-3;MUJ-67298;2000000037479;47300;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/57388592-14bd-442b-ab5f-24cdd95cf412.jpg;14;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2c37bda0-e31d-4ff1-aa63-0f9c5b7b3bbd.jpg;2000-01-01;🕯 Shamlar|Hidli sham
 fonus ramazon 16-4;RNL-23950;2000000037486;48400;44000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dcd377b3-c490-4400-9855-7afbc1785905.jpg;7;https://fra1.digitaloceanspaces.com/billz2-minio-billz/df804c32-5310-4b26-9eaa-82dc78232033.jpg;2000-01-01;🕯 Shamlar|Hidli sham
 fonus sham;WLR-82880;2000000051284;57500;;;0;;2000-01-01;🕯 Shamlar|Boshqalar
@@ -1764,6 +1764,7 @@ Futbol sham 1-7;KCG-47535;2000000060873;15000;;https://fra1.digitaloceanspaces.c
 futbol statuetka 36-23;EJT-52700;2000000053158;178300;155000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8bdc1a81-e1e8-4226-b5c0-250b04769900.jpg;0;;2000-01-01;🗿 Statuetkalar
 Futlar 10-8;XQX-49771;2000000029344;204000;170000;;2;;2000-01-01;👜 Sumkalar
 Futlar 28-2;MUF-14086;2000000028781;79200;72000;;4;;2000-01-01;👜 Sumkalar
+futlyar 10-11;QRT-89881;2000000029399;240000;200000;;2;;2000-01-01;👜 Sumkalar
 FUTLYAR 28-3;SWZ-21852;2000000058429;145000;138000;;0;;2000-01-01;👜 Sumkalar
 futlyar 28-6;NAF-79390;2000000051987;92000;80000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d45599d2-575c-405c-b4c6-da99b154b775.jpg;0;;2000-01-01;👜 Sumkalar
 Futlyar Baxmal 0129;PWM-75234;2000000029658;13200;12000;;40;;2000-01-01;👜 Sumkalar
@@ -1812,13 +1813,13 @@ Gazon 194-11;DTB-13889;2000000021690;55000;50000;;96;;2000-01-01;💐 Gullar|Bar
 Gazon 194-13;CEZ-63052;2000000021706;49500;45000;;14;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gazon 194-16;QNF-28570;2000000021713;102000;85000;;5;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gazon katta 25-11-CB024-1;MWP-46585;2000000062945;442800;385000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2ebc6836-6cd1-4fc6-ad6b-c58c19dc7e6a.jpg;4;;2000-01-01;💐 Gullar|Barg va ko'kat
-gazon yerga;QUU-04110;2000000059600;80000;80000;;194;;2000-01-01;💐 Gullar|Barg va ko'kat
+gazon yerga;QUU-04110;2000000059600;80000;80000;;193;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gazon zabor;QPG-23222;2000000071053;150000;;;0;;2026-10-31;💐 Gullar|Barg va ko'kat
 Geli Balon Qizil 7440-59-7;TOW-44293;2000000035574;840000;700000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/125104a8-47d1-4672-ab20-691a7043e6e3.jpg;1;;2000-01-01;🎈 Folga va sharlar
 Geli Balon Rozoviy;NDA-90911;2000000024820;780000;;;0;;2000-01-01;🎈 Folga va sharlar
 geliy ballon;JUG-43242;2000000054049;700000;650000;;4;;2000-01-01;🎈 Folga va sharlar
-geliy raqam;DCK-24848;2000000064185;80000;80000;;185;;2000-01-01;🎈 Folga va sharlar
-geliy shar;DMU-73529;2000000064161;15000;15000;;113;;2000-01-01;🎈 Folga va sharlar
+geliy raqam;DCK-24848;2000000064185;80000;80000;;184;;2000-01-01;🎈 Folga va sharlar
+geliy shar;DMU-73529;2000000064161;15000;15000;;110;;2000-01-01;🎈 Folga va sharlar
 geliy yurak;JMH-50835;2000000064178;25000;25000;;105;;2000-01-01;🎈 Folga va sharlar
 Gemar shar;DZK-32092;2000000071084;21000;;;0;;2026-10-31;🎈 Folga va sharlar
 gendr balon 25-7-52-14;SKR-46899;2000000005973;49500;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5cf1795e-6c11-48e1-8c10-294786c2ddea.jpg;17;;2000-01-01;🎈 Folga va sharlar
@@ -1899,7 +1900,7 @@ Grilyand Happy 10-4;DZF-85119;2000000025179;16500;15000;;1;;2000-01-01;🎉 Bayr
 Grilyand Happy 10-10;NVL-65706;2000000024912;17600;16000;;18;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
 Grilyand Karona 10-5;IEM-84660;2000000024882;22000;20000;;21;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
 grilyand led 25-9-8-12;KAB-70176;2000000013787;16500;;;0;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
-grilyand led 25-9-8-15;XBZ-58137;2000000013800;66000;60000;;139;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
+grilyand led 25-9-8-15;XBZ-58137;2000000013800;66000;60000;;137;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
 grilyand new 34-8;SCA-15567;2000000009599;19800;18000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/eca5f521-c67a-4500-993b-ac84ca54d9e5.jpg;11;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
 Grliyand Chiroq 8-13 50m;HUH-98887;2000000025315;120000;100000;;6;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
 Grliyand Chiroq 8-14 100m;ZMA-38230;2000000025308;210000;175000;;14;;2000-01-01;🎉 Bayram buyumlari|Girlyandlar
@@ -1925,7 +1926,7 @@ Gul 2-12 80sm;SYD-74132;2000000047393;44000;40000;;277;;2000-01-01;💐 Gullar|B
 Gul 2-13 72sm;FJZ-89299;2000000047430;27500;25000;;120;;2000-01-01;💐 Gullar|Boshqalar
 gul 2-15;UQO-45694;2000000050508;34500;;;0;;2000-01-01;💐 Gullar|Boshqalar
 gul 2-15;ODL-47794;2000000007793;27500;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e61eac2c-a3bf-4d52-9ec4-84a002e21410.jpg;152;;2000-01-01;💐 Gullar|Boshqalar
-gul 2-16;ZPW-30221;2000000014456;27500;25000;;8;;2000-01-01;💐 Gullar|Boshqalar
+gul 2-16;ZPW-30221;2000000014456;27500;25000;;5;;2000-01-01;💐 Gullar|Boshqalar
 Gul 2-19;RWA-29309;2000000077413;25000;23000;;0;;2026-12-05;💐 Gullar|Boshqalar
 gul 2-20;UTH-12003;2000000008592;36300;33000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/35eb8180-4f48-4b93-96e3-16eed5365c36.jpg;259;;2000-01-01;💐 Gullar|Boshqalar
 Gul 2-25 90sm;VFI-91481;2000000047379;20900;19000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/33907644-b39c-41b6-9f05-3fefb208fef5.jpg;113;;2000-01-01;💐 Gullar|Boshqalar
@@ -1982,7 +1983,7 @@ Gul 7-33;UHE-55596;2000000023687;16500;15000;https://fra1.digitaloceanspaces.com
 Gul 7-48;AGD-90874;2000000023762;24200;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/331f2481-c86f-47da-a364-2dd54cb15e6c.jpg;41;;2000-01-01;💐 Gullar|Boshqalar
 Gul 7-50;KKE-40035;2000000024301;22000;20000;;43;;2000-01-01;💐 Gullar|Boshqalar
 Gul 010;YHP-60800;2000000057545;115000;;;0;;2000-01-01;💐 Gullar|Boshqalar
-gul 10-2 lola;XRQ-26651;2000000006536;10000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/de47db14-3aaa-478d-98b0-69a9de10073e.jpg;2707;;2000-01-01;💐 Gullar|Boshqalar
+gul 10-2 lola;XRQ-26651;2000000006536;10000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/de47db14-3aaa-478d-98b0-69a9de10073e.jpg;2703;;2000-01-01;💐 Gullar|Boshqalar
 gul 10-4;KBG-87112;2000000009001;9900;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b9de29f5-0f20-4f4d-9d6c-d8227fc9b2e0.jpg;34;;2000-01-01;💐 Gullar|Boshqalar
 Gul 10-6;CJL-88905;2000000057354;11500;;;0;;2000-01-01;💐 Gullar|Boshqalar
 gul 10-7;MXE-13258;2000000008981;15400;14000;;95;;2000-01-01;💐 Gullar|Boshqalar
@@ -2056,7 +2057,7 @@ Gul 43-7;WTG-59773;2000000063003;25300;22000;https://fra1.digitaloceanspaces.com
 gul 43-8;SPY-31712;2000000008141;39600;36000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a1e30b8c-8f7c-42f9-9209-92d03378930f.jpg;42;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-9;ROG-11359;2000000007762;34100;31000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/587e8e4c-42f1-45c1-a255-152eaf6df152.jpg;90;;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-10;UTO-69096;2000000057569;31100;27000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6216c13c-0d6e-4fee-b040-8333ba2ae11f.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9546edf4-713a-441c-9ae0-593e7ccebcb5.jpg;2000-01-01;💐 Gullar|Boshqalar
-Gul 43-11;BNR-58447;2000000044644;12100;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d75bf079-7a2f-43c2-a92f-c1e827503001.jpg;201;;2000-01-01;💐 Gullar|Boshqalar
+Gul 43-11;BNR-58447;2000000044644;12100;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d75bf079-7a2f-43c2-a92f-c1e827503001.jpg;197;;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-12;BDK-39089;2000000056784;16100;14000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2886d51b-caab-453f-9084-456e81efac48.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b9fa540-d26b-48f8-b3ac-793ca88b5f65.jpg;2000-01-01;💐 Gullar|Boshqalar
 gul 43-14;HVL-27683;2000000020433;28600;26000;;279;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-15;KLS-67184;2000000008158;33000;30000;;124;;2000-01-01;💐 Gullar|Boshqalar
@@ -2070,7 +2071,7 @@ gul 43-22;FQN-12697;2000000008134;19800;18000;;1;;2000-01-01;💐 Gullar|Boshqal
 gul 43-24;TMS-45594;2000000020365;17000;15000;;293;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-25 new;ZVA-63124;2000000007502;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fb086a7f-ca18-41b8-9cec-0ba7612f8749.jpg;309;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-26;FIO-92261;2000000008127;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/eb9dbf5f-c830-46d7-b981-1af5c5c38739.jpg;337;;2000-01-01;💐 Gullar|Boshqalar
-Gul 43-27;HMZ-52186;2000000033297;11000;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bdd562f1-0229-4d2c-b47a-3abe19540e1c.jpg;542;https://fra1.digitaloceanspaces.com/billz2-minio-billz/675b0198-d46e-4120-b79d-c25f5aef10f0.jpg;2000-01-01;💐 Gullar|Boshqalar
+Gul 43-27;HMZ-52186;2000000033297;11000;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bdd562f1-0229-4d2c-b47a-3abe19540e1c.jpg;527;https://fra1.digitaloceanspaces.com/billz2-minio-billz/675b0198-d46e-4120-b79d-c25f5aef10f0.jpg;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-28;UJB-47250;2000000000633;20000;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/96cd0848-6d34-4bb1-b171-fd6f30840f38.jpg;88;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-31 new;YGC-28427;2000000006659;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bef919b2-dcae-49b2-8289-c4748f567359.jpg;598;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-32;DHA-85250;2000000020372;52800;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fa413eac-84ce-461a-ae5d-58ed6f41392d.jpg;164;;2000-01-01;💐 Gullar|Boshqalar
@@ -2087,13 +2088,13 @@ gul 43-41 new;LJG-19487;2000000020334;35000;32000;https://fra1.digitaloceanspace
 gul 43-42;FPX-84062;2000000007915;26400;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2c6f35ba-e4a9-4dd2-b5c6-dbb4205176fd.jpg;298;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-42 new;QRE-90899;2000000007533;35200;32000;;32;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-43 aksiya;CXB-53188;2000000007779;15400;15400;;364;;2000-01-01;💐 Gullar|Boshqalar
-Gul 43-44;UNA-57442;2000000062969;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fb74aad6-2b79-4711-92c4-258f1c05bde3.jpg;111;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dc2d09c4-0533-4e64-8611-21ea919b63b9.jpg;2000-01-01;💐 Gullar|Boshqalar
+Gul 43-44;UNA-57442;2000000062969;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fb74aad6-2b79-4711-92c4-258f1c05bde3.jpg;95;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dc2d09c4-0533-4e64-8611-21ea919b63b9.jpg;2000-01-01;💐 Gullar|Boshqalar
 gul 43-46;JYB-81136;2000000008066;26400;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e8610980-6f68-4592-a84b-ba72641cc13b.jpg;321;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-47;ABM-56471;2000000008110;40700;37000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f05ce51a-71e3-4c5f-8cb7-ddec5fbf811a.jpg;147;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-48;BKN-78037;2000000020396;17600;16000;;176;;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-49;BDS-88000;2000000056760;17300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d27b7727-80f7-43e2-96f2-2e9d67315aab.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-50 AKSIYA;KJZ-84972;2000000020402;14000;14000;;18;;2000-01-01;💐 Gullar|Boshqalar
-gul 43-51;VBQ-35862;2000000014210;4180;3800;;1082;;2000-01-01;💐 Gullar|Boshqalar
+gul 43-51;VBQ-35862;2000000014210;4180;3800;;1032;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-51 new;PAY-83468;2000000014012;10450;9500;;130;;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-56;ZVC-35682;2000000056906;16100;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f523c06c-2b1c-4660-abb3-b3b1f06dd95d.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul 43-58;EHK-42594;2000000049908;20700;18000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/77069098-481a-4fe6-b039-f174ad3d6e72.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
@@ -2133,10 +2134,10 @@ gul 43-135;JVN-55318;2000000013084;29700;27000;;144;;2000-01-01;💐 Gullar|Bosh
 gul 43-136;WUC-77063;2000000013022;16500;15000;;77;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-137;KVF-74275;2000000019321;16500;15000;;34;;2000-01-01;💐 Gullar|Boshqalar
 gul 43-139;EMX-64607;2000000061511;9000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fa2657d7-6d73-4842-a7b9-cff744cafc89.jpg;2785;;2000-01-01;💐 Gullar|Boshqalar
-Gul 43-140;YVI-19937;2000000074399;55000;47000;;190;;2026-11-18;💐 Gullar|Boshqalar
+Gul 43-140;YVI-19937;2000000074399;55000;47000;;188;;2026-11-18;💐 Gullar|Boshqalar
 Gul 43-148;KYM-36417;2000000074382;18000;15000;;595;;2026-11-18;💐 Gullar|Boshqalar
-Gul 43-151;UDY-28632;2000000074429;20000;18000;;576;;2026-11-18;💐 Gullar|Boshqalar
-Gul 43-153;QKE-51929;2000000074276;55000;48000;;111;;2026-11-17;💐 Gullar|Boshqalar
+Gul 43-151;UDY-28632;2000000074429;20000;18000;;566;;2026-11-18;💐 Gullar|Boshqalar
+Gul 43-153;QKE-51929;2000000074276;55000;48000;;106;;2026-11-17;💐 Gullar|Boshqalar
 Gul 43-154;STS-40763;2000000074412;44000;39000;;235;;2026-11-18;💐 Gullar|Boshqalar
 Gul 43-157;MRQ-68106;2000000074405;37000;34000;;231;;2026-11-18;💐 Gullar|Boshqalar
 Gul 55-7;DBO-55301;2000000032580;38500;35000;;30;;2000-01-01;💐 Gullar|Boshqalar
@@ -2200,7 +2201,7 @@ gul n29;ITD-93911;2000000057316;575000;;https://fra1.digitaloceanspaces.com/bill
 gul n30;QCI-71308;2000000057330;40300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9db00125-15f6-4758-9936-d967b39c241c.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 gul new43-126;FCT-35224;2000000059624;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/656931ef-1489-4615-9647-f6062804699e.jpg;556;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 1-3;CWF-16230;2000000021942;49500;;;0;;2000-01-01;💐 Gullar|Boshqalar
-gul new 2-1;ZTB-52378;2000000059631;35000;31000;;70;;2000-01-01;💐 Gullar|Boshqalar
+gul new 2-1;ZTB-52378;2000000059631;35000;31000;;67;;2000-01-01;💐 Gullar|Boshqalar
 gul new 2-16;ROZ-35386;2000000059617;28000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7bba5dd1-26c2-48c6-af67-ee243524c11a.jpg;553;;2000-01-01;💐 Gullar|Boshqalar
 gul new 2-56;RZX-58530;2000000008400;4400;4000;;19;;2000-01-01;💐 Gullar|Boshqalar
 gul new 4-8;IVR-20983;2000000009148;14850;13500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/934c6bb3-3adb-45bf-8aa3-0d8c80f8b7a3.jpg;127;;2000-01-01;💐 Gullar|Boshqalar
@@ -2248,12 +2249,12 @@ gul new 43-61;QWC-71652;2000000004198;12100;;https://fra1.digitaloceanspaces.com
 gul new 43-64;TMX-88019;2000000005942;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0d71257c-1420-4778-b6e3-82e7370e7dd3.jpg;67;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fb174e35-eedf-4038-b4f5-017d487bfd28.jpg;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-66 AKSIYA;IGW-33259;2000000006277;11900;11900;;66;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-74;ROS-59299;2000000006369;27500;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b7824f72-0fd5-467f-9e49-828cdef2abe8.jpg;19;;2000-01-01;💐 Gullar|Boshqalar
-gul new 43-75;YRD-28935;2000000019697;31350;28500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/778c6e1a-58b4-43a2-a41d-844ee30c894e.jpg;254;;2000-01-01;💐 Gullar|Boshqalar
+gul new 43-75;YRD-28935;2000000019697;31350;28500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/778c6e1a-58b4-43a2-a41d-844ee30c894e.jpg;244;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-77;YEO-14595;2000000020211;22000;20000;;263;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-78;DWT-10565;2000000019673;22000;20000;;332;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-78;JVX-81743;2000000013732;26600;;;0;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-79 AKSIYA;GEA-86567;2000000019451;23800;23800;;5;;2000-01-01;💐 Gullar|Boshqalar
-gul new 43-80;WVS-36100;2000000020150;25300;23000;;89;;2000-01-01;💐 Gullar|Boshqalar
+gul new 43-80;WVS-36100;2000000020150;25300;23000;;87;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-81;DGC-29006;2000000006338;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ff2a48a3-e5c6-4a8f-9dd2-8913320b5a4a.jpg;373;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-83;QPM-13370;2000000006239;19800;18000;;518;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-84;FNG-93575;2000000006321;23100;21000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d82d995c-173b-42d4-a72d-c8aacf120a06.jpg;275;;2000-01-01;💐 Gullar|Boshqalar
@@ -2275,13 +2276,13 @@ gul new 43-118;DEX-45582;2000000003627;18700;17000;https://fra1.digitaloceanspac
 Gul new 43-121;BUT-26921;2000000073156;40000;37000;;118;;2026-11-11;💐 Gullar|Boshqalar
 gul new 43-141;OIV-66388;2000000059495;32000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6d33a352-ecf1-491b-9e40-4d3f60282f29.jpg;219;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-142;UNK-10576;2000000059518;27000;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7b1b8367-d6a9-4edc-9f1f-4e054dc11454.jpg;36;;2000-01-01;💐 Gullar|Boshqalar
-gul new 43-144 atir gul;RCD-59942;2000000074184;56000;52000;;316;;2026-11-16;💐 Gullar|Boshqalar
+gul new 43-144 atir gul;RCD-59942;2000000074184;56000;52000;;311;;2026-11-16;💐 Gullar|Boshqalar
 gul new 43-152;KXC-44922;2000000059488;7700;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a661766b-73d9-4ccc-ad30-747a3e3e18f2.jpg;50;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-155;XNL-48648;2000000059525;55000;47000;;35;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-156;ESO-52044;2000000059501;35000;32000;;50;;2000-01-01;💐 Gullar|Boshqalar
 gul new 50;KOX-18671;2000000068886;50000;50000;;1;;2000-01-01;💐 Gullar|Boshqalar
 gul new 103-1;QFU-21677;2000000013534;10000;7000;;283;;2000-01-01;💐 Gullar|Sun'iy meva
-gul new 103-5;LMB-45691;2000000013480;16500;15000;;468;;2000-01-01;💐 Gullar|Sun'iy meva
+gul new 103-5;LMB-45691;2000000013480;16500;15000;;465;;2000-01-01;💐 Gullar|Sun'iy meva
 gul new 103-6;JCE-87059;2000000013671;13750;12500;;213;;2000-01-01;💐 Gullar|Sun'iy meva
 gul new 103-9;XQN-89702;2000000013497;16500;15000;;261;;2000-01-01;💐 Gullar|Sun'iy meva
 gul new 103-10;NDQ-88071;2000000019628;50000;45000;;89;;2000-01-01;💐 Gullar|Sun'iy meva
@@ -2322,9 +2323,9 @@ gul padstafka 31-13;XTH-53945;2000000058610;170000;150000;https://fra1.digitaloc
 gul padstafka 31-15;MGG-54836;2000000058627;170000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1b4dba84-e8da-4701-91e6-f66758118420.jpg;12;;2000-01-01;💐 Gullar|Boshqalar
 gul padstafka 31-16;LNQ-80069;2000000058634;115000;105000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2ddfde59-72a7-47ca-a80a-62ff11ef0929.jpg;23;;2000-01-01;💐 Gullar|Boshqalar
 gul padstafka 31-17;JBK-65220;2000000058641;480000;440000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/762f810a-f470-4bda-a818-abd1cb1d64fc.jpg;2;;2000-01-01;💐 Gullar|Boshqalar
-gul paket 53-1;XWQ-54521;2000000005966;6600;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3baa45ce-4130-4400-b62a-80407d5d10f2.jpg;1751;;2000-01-01;💐 Gullar|Boshqalar
+gul paket 53-1;XWQ-54521;2000000005966;6600;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3baa45ce-4130-4400-b62a-80407d5d10f2.jpg;1715;;2000-01-01;💐 Gullar|Boshqalar
 gul paket 53-2;TIN-26006;2000000008172;7700;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e50cc561-2db6-454c-bd8e-719f89ba8ee9.jpg;666;;2000-01-01;💐 Gullar|Boshqalar
-gul paket 53-3;SSB-44304;2000000007755;8800;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ec2a4e66-890b-4c81-8294-383df75014b6.jpg;553;;2000-01-01;💐 Gullar|Boshqalar
+gul paket 53-3;SSB-44304;2000000007755;8800;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ec2a4e66-890b-4c81-8294-383df75014b6.jpg;552;;2000-01-01;💐 Gullar|Boshqalar
 gul paket 53-4;HBJ-14869;2000000007748;9900;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3d3e4ba1-e7e4-4e91-8446-4ce5d0d506bb.jpg;841;;2000-01-01;💐 Gullar|Boshqalar
 Gul pasatfka 54-6;FVO-80381;2000000046273;444000;370000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/13321c5f-c993-43e1-9fbe-448e55844fd9.jpg;2;;2000-01-01;💐 Gullar|Boshqalar
 Gul pastafka 25-11-25-5;OZA-95216;2000000062716;281800;245000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/23edc74b-308e-4b75-b581-19b463b0f720.jpg;4;;2000-01-01;💐 Gullar|Boshqalar
@@ -2383,7 +2384,6 @@ Gul Tuvak 20-10;ZRO-13406;2000000023557;49500;;;0;;2000-01-01;💐 Gullar|Tuvakd
 Gul Tuvak 20-11;XRW-79765;2000000023564;55000;50000;;3;;2000-01-01;💐 Gullar|Tuvakdagi gul
 Gul Tuvak 20-12;ZRQ-10090;2000000023571;66000;60000;;1;;2000-01-01;💐 Gullar|Tuvakdagi gul
 gul tuvak 20-14;LSN-45549;2000000061153;11500;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b9ec3c58-2323-42b4-92e8-58630486a28f.jpg;0;;2000-01-01;💐 Gullar|Tuvakdagi gul
-Gul tuvak 20-16;SMB-33128;2000000056555;12700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/006a8f94-221e-491d-a155-199abe7505b6.jpg;0;;2000-01-01;💐 Gullar|Tuvakdagi gul
 gul tuvak 26-3-6-1;BVP-91646;2000000003009;12100;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/78514018-0e9c-4f41-8e83-aae663de92c2.jpg;1;;2000-01-01;💐 Gullar|Tuvakdagi gul
 gul tuvak 26-3-6-2;UZJ-71641;2000000002972;11000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b17f6f1-ea38-4e93-8ec8-397c054f0f96.jpg;3;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9fba561a-33fe-4ca5-aa83-f5a05619d2f3.jpg;2000-01-01;💐 Gullar|Tuvakdagi gul
 gul tuvak 26-3-6-4;KSL-70634;2000000003023;14300;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f2b91a2d-1143-4211-9403-756fb0157417.jpg;3;;2000-01-01;💐 Gullar|Tuvakdagi gul
@@ -2566,8 +2566,8 @@ hidli shagam 26-4-5-16;PZD-51396;2000000000572;63800;58000;https://fra1.digitalo
 Hidli shagam 26-9-19-1;OQJ-40916;2000000075709;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/01838223-5db4-4787-8442-39fab7c1fa76.jpg;48;;2026-12-03;🕯 Shamlar|Hidli sham
 Hidli shagam 26-9-19-2;QMT-19538;2000000075716;33000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/75cb461e-fef6-40bc-aa58-fd60190525ab.jpg;56;;2026-12-03;🕯 Shamlar|Hidli sham
 Hidli shagam 26-9-19-3;UHW-56401;2000000075723;30000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/05ae9226-d1b1-401e-9e41-f08560bef197.jpg;0;;2026-12-03;🕯 Shamlar|Hidli sham
-Hidli shagam 26-9-19-4;GSS-79788;2000000075730;85000;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3c7a1c56-8661-4855-a0de-8e066bea65db.jpg;17;;2026-12-03;🕯 Shamlar|Hidli sham
-Hidli shagam 26-9-19-5;SBW-16718;2000000075747;75000;65000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1786595a-d1c5-43a1-8fd8-d6ee6d090946.jpg;20;;2026-12-03;🕯 Shamlar|Hidli sham
+Hidli shagam 26-9-19-4;GSS-79788;2000000075730;85000;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3c7a1c56-8661-4855-a0de-8e066bea65db.jpg;14;;2026-12-03;🕯 Shamlar|Hidli sham
+Hidli shagam 26-9-19-5;SBW-16718;2000000075747;75000;65000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1786595a-d1c5-43a1-8fd8-d6ee6d090946.jpg;18;;2026-12-03;🕯 Shamlar|Hidli sham
 Hidli shagam 26-9-19-6;JFV-43387;2000000075754;65000;56000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a6eaac27-9f91-4667-aaf1-ce4e24e193e1.jpg;31;;2026-12-03;🕯 Shamlar|Hidli sham
 hidli shagam 26-12;ZQJ-43551;2000000008554;27500;25000;;9;;2000-01-01;🕯 Shamlar|Hidli sham
 hidli shagam 29-4;PWY-58802;2000000008936;49500;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f5245715-acd9-4104-9e5d-e5ef45d883da.jpg;2;;2000-01-01;🕯 Shamlar|Hidli sham
@@ -2699,7 +2699,7 @@ ilge 26-4-55-16;UFG-51532;6930662020532;10000;7000;https://fra1.digitaloceanspac
 ilge 26-4-55-17;UQN-48334;6930662077703;10000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a843acb-0799-4eb2-b074-86c7af9e1d7c.jpg;144;;2000-01-01;🥂 Bakal va idishlar|Lanch box
 ilge 26-4-55-18;YLL-18454;6930662009735;10000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2754fa80-3413-4cea-8166-7b9cc2b96932.jpg;132;;2000-01-01;🥂 Bakal va idishlar|Lanch box
 ILGE 55-7;HUN-39057;2000000061535;10000;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b275e663-140c-4ba3-acc7-e3099fb0f283.jpg;141;;2000-01-01;📦 Boshqalar
-ILGE 55-11;ZCP-24001;2000000061528;10000;5500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d11c8e01-9233-4faf-b943-00e887c13fd5.jpg;141;;2000-01-01;📦 Boshqalar
+ILGE 55-11;ZCP-24001;2000000061528;10000;5500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d11c8e01-9233-4faf-b943-00e887c13fd5.jpg;140;;2000-01-01;📦 Boshqalar
 Ilon 50-10;KUD-51948;2000000057491;109300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c5f69a51-f944-452e-a4cc-acb0a0d246bc.jpg;0;;2000-01-01;🗿 Statuetkalar
 Iplar 31-10;JKV-91953;2000000061337;16100;14000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9988dc4e-e939-4dad-9ace-4e8364679adf.jpg;1092;;2000-01-01;🎁 Karobka va paketlar
 Ipli yurak dayfg;WNN-46680;2000000060941;13800;;;0;;2000-01-01;📦 Boshqalar
@@ -2877,9 +2877,9 @@ Kartina 18-9 18-4 18-3 40X60;MZM-98800;2000000021744;101200;88000;;325;;2000-01-
 Kartina 18-16 50x70;QHM-93990;2000000021737;138000;115000;;63;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 Kartina 18-17 40X80;HTP-19346;2000000021768;150000;;;0;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 Kartina 18-18 40X80;TWL-78744;2000000021751;138000;115000;;290;;2000-01-01;🖼 Rasm va ramkalar|Kartina
-Kartina 18-21 50X100;PVT-81409;2000000021775;225600;188000;;135;;2000-01-01;🖼 Rasm va ramkalar|Kartina
+Kartina 18-21 50X100;PVT-81409;2000000021775;225600;188000;;133;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 Kartina 18-34 60X120;FWH-94915;2000000021805;288000;240000;;72;;2000-01-01;🖼 Rasm va ramkalar|Kartina
-Kartina 18-44 70X140;CFR-67572;2000000021799;420000;350000;;97;;2000-01-01;🖼 Rasm va ramkalar|Kartina
+Kartina 18-44 70X140;CFR-67572;2000000021799;420000;350000;;96;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 kartina 22-22;CEG-77886;2000000052472;115000;;;0;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 KARTINA 35X25;XSQ-90814;2000000051109;51800;;;0;;2000-01-01;🖼 Rasm va ramkalar|Kartina
 Kartina 40x20 oyat narx;PGM-20231;2000000060033;45000;;;0;;2000-01-01;🖼 Rasm va ramkalar|Kartina
@@ -2972,7 +2972,7 @@ Keramika vaza 3-1;KHC-44921;2000000071312;80000;73000;;6;;2026-10-31;🏺 Vazala
 Keramika vaza 3-3;MXN-85851;2000000046501;75000;65000;;1;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika vaza 3-4 17SM;QQJ-56744;2000000046655;85000;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e98c7922-c2ba-4cc6-8d4a-dac84cfd5e01.jpg;17;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika vaza 3-5;CJM-13992;2000000057712;112700;;;0;;2000-01-01;🏺 Vazalar|Keramika vaza
-Keramika vaza 3-5 20sm;SCS-44920;2000000046679;117600;98000;;3;;2000-01-01;🏺 Vazalar|Keramika vaza
+Keramika vaza 3-5 20sm;SCS-44920;2000000046679;117600;98000;;1;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika vaza 3-6;BVS-51599;2000000057705;92000;80000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/21164b7d-1a7a-4286-ab87-21b5dd517a5b.jpg;0;;2000-01-01;🏺 Vazalar|Keramika vaza
 keramika vaza 3-8;WSP-89722;2000000056494;124200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a9f3f07f-1b0e-464e-8a93-58336b874677.jpg;0;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika Vaza 3-9;POB-63394;2000000043968;80300;73000;;12;;2000-01-01;🏺 Vazalar|Keramika vaza
@@ -2982,7 +2982,7 @@ Keramika vaza 9-8;UZV-95441;2000000046471;125000;105000;https://fra1.digitalocea
 Keramika vaza 13-15;DLI-82395;2000000071602;155000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/61f1ae2f-9033-4086-863c-9c04f5fc8308.jpg;0;;2026-10-31;🏺 Vazalar|Keramika vaza
 keramika vaza 18-17;VOR-35501;2000000071305;55000;48000;;1;;2026-10-31;🏺 Vazalar|Keramika vaza
 Keramika Vaza 20-1;FLG-53009;2000000043753;132000;110000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a2c8bc38-e3cf-45da-851d-9efac59414a4.jpg;12;;2000-01-01;🏺 Vazalar|Keramika vaza
-Keramika Vaza 20-6;WZC-91675;2000000012650;49500;45000;;49;;2000-01-01;🏺 Vazalar|Keramika vaza
+Keramika Vaza 20-6;WZC-91675;2000000012650;49500;45000;;47;;2000-01-01;🏺 Vazalar|Keramika vaza
 keramika vaza 20-6 45;WCO-39042;2000000046846;49500;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4599dc22-94a1-4c4c-ac7c-523d34d58bc3.jpg;2;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika Vaza 20-7;BHG-83989;2000000012674;62000;54000;;13;;2000-01-01;🏺 Vazalar|Keramika vaza
 Keramika Vaza 20-8;BLW-27156;2000000012667;63800;58000;;29;;2000-01-01;🏺 Vazalar|Keramika vaza
@@ -3069,7 +3069,7 @@ kotta nabor 6-1;EWY-70308;2000000066981;55000;42000;;286;;2000-01-01;📦 Boshqa
 kotta nabor shar 40-52/68 Qrj-212;VPH-49061;2000000003665;55000;;;0;;2000-01-01;🎈 Folga va sharlar
 kotta seyf A3-30;SPX-32380;2000000047973;1700000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/214354d0-4082-4c0d-96de-44f33b8fc69b.jpg;0;;2000-01-01;🔐 Seyflar|Boshqalar
 Kpailka 25-9-10-2;PFG-51852;2000000049694;17300;;;0;;2000-01-01;🐷 Kapilkalar
-Kraf sumka 35-59;DQT-92128;2000000032870;2750;2500;;359;;2000-01-01;👜 Sumkalar
+Kraf sumka 35-59;DQT-92128;2000000032870;2750;2500;;349;;2000-01-01;👜 Sumkalar
 kubik new 35-21;FPE-29462;2000000014326;3850;3500;;40;;2000-01-01;🧸 O'yinchoqlar
 Kubok26-4-10-6;AQA-14496;2000000000107;151200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f7231357-ac91-4292-9933-d0abc4396424.jpg;0;;2000-01-01;🎲 Suvenirlar|Boshqalar
 kubok 25-7-27-4;HMM-29169;2000000005010;218400;182000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SE1NLTI5MTY5__1795664328548_7pzt06f7.jpg;1;https://fra1.digitaloceanspaces.com/billz2-minio-billz/48cc6b36-195c-45a4-bc7d-4eee129a62dd.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/4fde5198-8c99-416b-85d8-5b208ba925c3.jpg;2000-01-01;🎲 Suvenirlar|Boshqalar
@@ -3140,7 +3140,7 @@ lanj box 51-40;QJF-15826;2000000029191;35200;32000;https://fra1.digitaloceanspac
 lanj box 51-41;GMT-32443;2000000029207;38500;35000;;1;;2000-01-01;🥂 Bakal va idishlar|Lanch box
 Lavanda gul 43-82;AUK-87907;2000000049526;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/22f83925-c712-456b-b2a1-88bf575d2f90.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 Lavh 21-21;KGC-14592;2000000060385;300000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bc0aad11-5ac0-4424-8c0e-3d12bb0a3ba8.jpg;0;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
-Lavh Arzon;XUX-92940;2000000025582;60500;55000;;40;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
+Lavh Arzon;XUX-92940;2000000025582;60500;55000;;39;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
 Lavh g'aladon;GYH-24761;2000000025568;140000;120000;;1;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
 lavh hitoy;VMR-62005;2000000075266;160000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c78a0aeb-8a59-46da-ba4f-37931c582ad6.jpg;46;;2026-11-22;🕌 Islomiy buyumlar|Lavh va oyatlar
 LAVH QIMMAT;EYF-67163;2000000052502;120800;;;0;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
@@ -3155,7 +3155,7 @@ Led candles 25-11;TEI-74019;2000000061542;54100;47000;https://fra1.digitaloceans
 Led candles 25-12;OSZ-17506;2000000061559;71300;62000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7f90ae29-e833-4219-8658-ba259dace29d.jpg;7;;2000-01-01;🕯 Shamlar|LED sham
 Led candles 700-37;DXF-21576;2000000033037;33000;30000;;20;;2000-01-01;🕯 Shamlar|LED sham
 Led candless 25-10;HZS-59594;2000000061504;43700;38000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/29876171-42a3-43e7-8e99-df14bc27c355.jpg;4;;2000-01-01;🕯 Shamlar|LED sham
-Led Chiroq 8-9 50m;PHU-58486;2000000025322;102000;85000;;4;;2000-01-01;💡 Svetilniklar|Boshqalar
+Led Chiroq 8-9 50m;PHU-58486;2000000025322;102000;85000;;3;;2000-01-01;💡 Svetilniklar|Boshqalar
 Led Chiroq 13-2 50m;HVI-16650;2000000025339;120000;100000;;1;;2000-01-01;💡 Svetilniklar|Boshqalar
 Led daraxt 5-54;HEV-39856;2000000015859;240000;200000;;3;;2000-01-01;💐 Gullar|Gul daraxt
 Led daraxt 14-1;XHH-57074;2000000014319;108000;90000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c81cdd95-9b44-4353-8bde-213122c0deab.jpg;4;;2000-01-01;💐 Gullar|Gul daraxt
@@ -3170,7 +3170,7 @@ led oyna;LKH-77028;2000000052182;103500;90000;;0;;2000-01-01;🪞 Oynalar
 Led Oyna Soat T-2-11;RGC-59003;2000000011585;88000;80000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ca3aa56f-dbbb-4b7e-acc8-8b3032c9687f.jpg;12;;2000-01-01;🕰 Soatlar|Boshqalar
 Led pat décor Al-2-4;EGD-90146;2000000031422;660000;550000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0ddf3007-465f-4d0b-a990-07ceae72e5b9.jpg;4;;2000-01-01;✨ Dekor|Boshqalar
 led sham;CGB-46002;2000000034423;30800;;;0;;2000-01-01;🕯 Shamlar|LED sham
-led sham 4 talik;JAN-53403;2000000074023;90000;80000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a2211da5-a457-49b8-b5b9-b7f7f8a9ed84.jpg;1;;2026-11-12;🕯 Shamlar|LED sham
+led sham 4 talik;JAN-53403;2000000074023;90000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a2211da5-a457-49b8-b5b9-b7f7f8a9ed84.jpg;0;;2026-11-12;🕯 Shamlar|LED sham
 Led sham 6-17;UYH-71947;2000000072722;55000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d1987620-de45-4374-8c1a-915d0c029352.jpg;54;;2026-11-06;🕯 Shamlar|LED sham
 Led sham 6-18;EIQ-17822;2000000072746;60000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/075c6baa-bd34-4ecb-90d0-bea5c5d1971e.jpg;54;;2026-11-06;🕯 Shamlar|LED sham
 Led sham 6-19;JSX-36413;2000000072739;60000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/827384ba-e306-4101-a738-49c3e91ad1fe.jpg;73;;2026-11-06;🕯 Shamlar|LED sham
@@ -3183,9 +3183,9 @@ led svt 25-7-15-13;OIN-66548;2000000028491;57200;52000;;1;;2000-01-01;💡 Sveti
 led svt 25-7-15-16;YFK-90027;2000000043579;60500;55000;;0;;2000-01-01;💡 Svetilniklar|Boshqalar
 led svt 25-7-15-20;BDN-97899;2000000034966;102000;85000;;22;;2000-01-01;💡 Svetilniklar|Boshqalar
 Led Xitich kartina 03-01;SIA-27401;2000000032207;696000;580000;;7;;2000-01-01;🖼 Rasm va ramkalar|Laminat / Xi-tech
-Led yurak 777;ELV-76514;2000000073996;5000;4583;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7e832382-f561-451b-8029-278859e0100a.jpg;417;;2026-11-12;💡 Svetilniklar|Boshqalar
+Led yurak 777;ELV-76514;2000000073996;5000;4583;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7e832382-f561-451b-8029-278859e0100a.jpg;369;;2026-11-12;💡 Svetilniklar|Boshqalar
 lenta 6 ps 30-1;YCD-48964;2000000008417;5500;;;0;;2000-01-01;🎉 Bayram buyumlari|Lenta
-Lenta 6talik tuqum 18-1;WDT-90837;2000000044767;10000;5000;;3301;;2000-01-01;🎉 Bayram buyumlari|Lenta
+Lenta 6talik tuqum 18-1;WDT-90837;2000000044767;10000;5000;;3300;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lenta 10 m 25-9-18-2 25-9-18-1;NZF-26761;2000000005508;5000;2000;;7871;;2000-01-01;🎉 Bayram buyumlari|Lenta
 LENTA 31-4;EPJ-59638;2000000009902;4400;4000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a7bfa622-bce6-4240-bb89-54f6c745bc41.jpg;167;;2000-01-01;🎉 Bayram buyumlari|Lenta
 LENTA 31-6;EPX-52676;2000000009896;3300;3000;;10;;2000-01-01;🎉 Bayram buyumlari|Lenta
@@ -3194,10 +3194,10 @@ LENTA 31-9;OKY-74502;2000000009919;4400;4000;;8;;2000-01-01;🎉 Bayram buyumlar
 Lenta 31-10 77777;JXY-52444;2000000026039;7700;7000;;53;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lenta 31-12;VDY-22599;2000000010519;5500;5000;;74;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lenta 100 m 25-9-18-3;BGW-92413;2000000005492;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/91555ef4-35e7-4eda-8185-22d061505890.jpg;2180;;2000-01-01;🎉 Bayram buyumlari|Lenta
-lenta 250 m 18-4;NCU-79405;2000000006642;15000;12000;;635;;2000-01-01;🎉 Bayram buyumlari|Lenta
+lenta 250 m 18-4;NCU-79405;2000000006642;15000;12000;;630;;2000-01-01;🎉 Bayram buyumlari|Lenta
 Lenta Baby Boy Girl;DYP-22954;2000000026367;27500;25000;;42;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lenta rulon 25-1;FMH-98091;2000000059396;10000;8000;;111;;2000-01-01;🎉 Bayram buyumlari|Lenta
-lenta rulon 25-2;KDG-91037;2000000059402;15000;12000;;220;;2000-01-01;🎉 Bayram buyumlari|Lenta
+lenta rulon 25-2;KDG-91037;2000000059402;15000;12000;;215;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lenta rulon 25-3;XWH-64782;2000000059419;18000;16000;;179;;2000-01-01;🎉 Bayram buyumlari|Lenta
 lilya 3talik gul;JRL-84904;2000000056531;26500;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Lilya 11talik;YIC-50664;2000000061160;36800;;;0;;2000-01-01;💐 Gullar|Boshqalar
@@ -3216,7 +3216,7 @@ Limon meva 26-3-5-7;SXL-29029;2000000026909;49500;45000;;66;;2000-01-01;💐 Gul
 Limon vetka 101-7;NPV-46056;2000000047515;38500;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a064a002-e2fe-4448-9f93-f1a2e6ea17f8.jpg;79;;2000-01-01;💐 Gullar|Sun'iy meva
 lipistok 100sht;KBR-62809;2000000026329;8000;5500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/79c84715-92e4-4818-a381-256584b1eef9.jpg;675;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
 lipistok 144 ps 5-2;PHL-80562;2000000009612;3000;2000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bc684b3f-5750-4f86-b427-9e4ef83b52b5.jpg;1186;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
-lipistok 300 ps orginal;FZX-74536;2000000009643;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0c020b94-c28d-43ac-a980-73575ad6ac61.jpg;2230;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
+lipistok 300 ps orginal;FZX-74536;2000000009643;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0c020b94-c28d-43ac-a980-73575ad6ac61.jpg;2228;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
 Lipistok gold;TII-74959;2000000049847;19600;17000;;0;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
 LIPISTOK GOLD;PIJ-60120;2000000049885;19600;;;0;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
 lipistok sertsa 55-8;GON-17082;2000000026312;10000;8500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/404d2cde-8965-46b3-980d-90e5d00b3f94.jpg;1223;;2000-01-01;🎉 Bayram buyumlari|Boshqalar
@@ -3227,7 +3227,7 @@ Lola gul 10-1 aksiya;OGG-65693;2000000062846;10000;10000;https://fra1.digitaloce
 Lola gul vetkasi;LAI-86702;2000000056753;55200;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Loreva osvijitel KATTA 0101;AMT-32794;8682665341869;40000;35000;;27;;2000-01-01;💨 Uvlajnitel va diffuzorlar|Osvijitel
 Loreva Osvijitel kichik 0102;HSQ-75189;2000000017082;38500;;;0;;2000-01-01;💨 Uvlajnitel va diffuzorlar|Osvijitel
-Lotus svet 26-3-1-11;HZG-65392;2000000034850;46200;42000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SFpHLTY1Mzky__1794556904033_m1b70g4o.jpg;147;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SFpHLTY1Mzky__1794553170814_ts0sd8sw.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/9928882e-7a48-4d6d-86eb-88353a8022dc.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/4393622a-eb1e-4a72-8c3d-0b25afa6bbec.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
+Lotus svet 26-3-1-11;HZG-65392;2000000034850;46200;42000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SFpHLTY1Mzky__1794556904033_m1b70g4o.jpg;145;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SFpHLTY1Mzky__1794553170814_ts0sd8sw.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/9928882e-7a48-4d6d-86eb-88353a8022dc.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/4393622a-eb1e-4a72-8c3d-0b25afa6bbec.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
 LOVE 3D;YGK-52333;2000000035628;49500;45000;;14;;2000-01-01;📦 Boshqalar
 Love folga kumush tx-057;QKZ-82174;2000000034515;22000;20000;;7;;2000-01-01;🎈 Folga va sharlar
 Love forever V-043;SJG-55976;2000000033433;7700;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/76cdbb0e-cc07-4915-b6ac-9aa142abb74c.jpg;1;;2000-01-01;🎈 Folga va sharlar
@@ -3351,7 +3351,7 @@ Motosikl 61-5;DBH-13320;2000000011950;1380000;1150000;https://fra1.digitaloceans
 Moxito 0.5l;FLA-40252;4600068050786;12000;;;10;;2000-01-01;🥤 Ichimliklar
 Mramor soat 40-2;CDO-87971;2000000011615;1032000;;;0;;2000-01-01;🕰 Soatlar|Boshqalar
 mramr soat 19-5;TDL-57713;2000000007984;780000;650000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/89f7d36e-163f-47d3-bf40-20aefa7bb536.jpg;1;;2000-01-01;🕰 Soatlar|Stol soat
-mramr soat 19-17;HDW-30055;2000000008004;948000;790000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/655bdc5a-a8e0-411f-a789-ebd09edc2f37.jpg;1;;2000-01-01;🕰 Soatlar|Stol soat
+mramr soat 19-17;HDW-30055;2000000008004;948000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/655bdc5a-a8e0-411f-a789-ebd09edc2f37.jpg;0;;2000-01-01;🕰 Soatlar|Stol soat
 Mramr soat 19-25;AOG-29383;2000000008028;830000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a0ba1bcf-6de5-451f-a53c-8848efe3c8a3.jpg;0;;2000-01-01;🕰 Soatlar|Stol soat
 Mta322-10 folga;FPJ-70219;2000000060835;9200;8000;;0;;2000-01-01;🎈 Folga va sharlar
 Muallim Soniy Kitob;TUZ-89203;2000000012902;13200;12000;;2;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
@@ -3370,7 +3370,7 @@ murskoy nabor 42-3;KGV-82659;2000000069562;150000;132000;;15;;2000-01-01;📦 Bo
 murskoy nabor 42-4;NHC-49504;2000000069579;210000;;;0;;2000-01-01;📦 Boshqalar
 murskoy nabor 42-5;IAO-98138;2000000069586;170000;158000;;15;;2000-01-01;📦 Boshqalar
 murskoy nabor 42-6;INO-70996;2000000069593;165000;148000;;1;;2000-01-01;📦 Boshqalar
-murskoy nabor 42-7;LVF-04365;2000000069609;175000;158000;;18;;2000-01-01;📦 Boshqalar
+murskoy nabor 42-7;LVF-04365;2000000069609;175000;158000;;17;;2000-01-01;📦 Boshqalar
 murskoy nabor 42-8;WKD-21052;2000000069616;170000;150000;;19;;2000-01-01;📦 Boshqalar
 murskoy nabor 42-9;NBC-64989;2000000069623;170000;150000;;5;;2000-01-01;📦 Boshqalar
 Murskoy Pastavka 0293;KDB-40313;2000000037004;480000;400000;;3;;2000-01-01;📦 Boshqalar
@@ -3482,7 +3482,7 @@ Nabor vaza 37-30;SAL-55072;2000000014159;250000;230000;https://fra1.digitalocean
 Nabor vaza 37-36;JUC-13730;2000000015811;250000;230000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f6337dd-3520-4014-b99e-7db9adb623b0.jpg;1;;2000-01-01;🏺 Vazalar|Shisha vaza
 Nabor vaza 37-37;PBZ-52672;2000000015828;250000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5a882a80-4952-4525-85eb-4f7894dac7f9.jpg;0;;2000-01-01;🏺 Vazalar|Shisha vaza
 Nachnik kosmonavt a-12;GCO-56384;2000000058450;180000;165000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/127284f7-6a59-41c4-a138-7725ca540787.jpg;0;;2000-01-01;💡 Svetilniklar|Boshqalar
-namoz stul;QNX-93391;2000000035673;350000;350000;;31;;2000-01-01;🕌 Islomiy buyumlar|Joynamoz
+namoz stul;QNX-93391;2000000035673;350000;350000;;29;;2000-01-01;🕌 Islomiy buyumlar|Joynamoz
 Napalyon napaleon 3003;FWR-23499;2000000053707;281800;245000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c9eccde1-1c34-4d94-996c-93293ead1397.jpg;0;;2000-01-01;🗿 Statuetkalar
 napolni saot 25-9-1-17;LXD-85222;2000000027920;3500000;;;0;;2000-01-01;🕰 Soatlar|Boshqalar
 napolni soat 25-9-1-16;YRO-32060;2000000027913;2400000;2180000;;1;;2000-01-01;🕰 Soatlar|Devor soat
@@ -3694,7 +3694,7 @@ organayzer 51-3;HBI-22682;2000000053509;239200;;https://fra1.digitaloceanspaces.
 Organayzer 57-1;SGS-84493;2000000072203;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e82368d7-9c0d-41f2-8320-8161a230bac8.jpg;24;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9a13fd9a-db38-4b8b-81e3-b810a07df593.jpg;2026-11-06;🗄 Organayzerlar|Boshqalar
 Organayzer 57-2;OAU-33691;2000000072234;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/67a36464-25fa-4357-9853-5b6868218345.jpg;30;;2026-11-06;🗄 Organayzerlar|Boshqalar
 organayzer 57-2;OWE-59777;2000000036144;240000;200000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4b3f49f2-44d9-4c52-bd33-9bcfc518e1dd.jpg;2;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5d95510d-4683-4d49-a29c-f86f9f93f3dd.jpg;2000-01-01;🗄 Organayzerlar|Boshqalar
-Organayzer 57-3;HMQ-20695;2000000072258;65000;56000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SE1RLTIwNjk1__1794459068723_zd8mbhsa.jpg;16;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1209ab8e-0116-47b3-89e9-ab6e70c76646.jpg;2026-11-06;🗄 Organayzerlar|Boshqalar
+Organayzer 57-3;HMQ-20695;2000000072258;65000;56000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/SE1RLTIwNjk1__1794459068723_zd8mbhsa.jpg;15;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1209ab8e-0116-47b3-89e9-ab6e70c76646.jpg;2026-11-06;🗄 Organayzerlar|Boshqalar
 organayzer 57-3;EAR-82880;2000000036120;246000;205000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f35fe8f7-48fb-48ff-8392-e9b1c9f316e5.jpg;5;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 57-4;AZL-20495;2000000072227;40000;32000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/QVpMLTIwNDk1__1794459191178_owllt646.jpg;14;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cd059a1f-0cfd-4676-92dc-eed6b65740bf.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/a686b91a-b752-4935-b57b-be7e76b177c4.jpg;2026-11-06;🗄 Organayzerlar|Boshqalar
 Organayzer 57-5;ATA-49391;2000000072210;50000;42000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/QVRBLTQ5Mzkx__1794459356200_batsh9x2.jpg;25;https://fra1.digitaloceanspaces.com/billz2-minio-billz/abd2249c-af9b-427f-b57d-9cf433822d25.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/c75934f1-ac16-476f-a7e7-af3584063731.jpg;2026-11-06;🗄 Organayzerlar|Boshqalar
@@ -3819,7 +3819,7 @@ Osvijitel scent diffuser 0106;PRE-28631;2000000017129;82500;75000;;13;;2000-01-0
 Ot 50-25;UKA-59440;2000000069081;170000;;;0;;2000-01-01;🗿 Statuetkalar
 Ot gul kartina 40x30;JRQ-28107;2000000073125;60000;48000;;0;;2026-11-11;🖼 Rasm va ramkalar|Kartina
 Ot N-1001;QKP-24498;2000000024745;204000;;;0;;2000-01-01;🗿 Statuetkalar
-Ot osvijitel 18-2;NYN-19282;2000000071701;65000;55000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b574f8fd-fdf8-4eec-a774-94400b8d31d8.jpg;7;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
+Ot osvijitel 18-2;NYN-19282;2000000071701;65000;55000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b574f8fd-fdf8-4eec-a774-94400b8d31d8.jpg;3;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
 Ot Soat N-132;FKM-93742;2000000024738;600000;500000;;1;;2000-01-01;🕰 Soatlar|Boshqalar
 Ot Soat N-1004;SHK-98037;2000000024769;234000;195000;;1;;2000-01-01;🕰 Soatlar|Boshqalar
 Ot Soat N-5002;BPV-11878;2000000024776;168000;140000;;1;;2000-01-01;🕰 Soatlar|Boshqalar
@@ -3852,7 +3852,6 @@ Oyli durli tasbex;SBD-59405;2000000049373;15000;10000;;38;;2000-01-01;🕌 Islom
 oyna;NXZ-47701;2000000052175;103500;;;0;;2000-01-01;🪞 Oynalar
 oyna;DSB-92474;2000000051642;74800;65000;;0;;2000-01-01;🪞 Oynalar
 Oyna 01-33;KTZ-66552;2000000052335;110400;96000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b149d910-a8f3-4751-954e-70531144a121.jpg;0;;2000-01-01;🪞 Oynalar
-Oyna 8-10;KUZ-27272;2000000029283;108000;90000;;1;;2000-01-01;🪞 Oynalar
 Oyna 8-10;KUZ-27272;2000000029283;108000;90000;;1;;2000-01-01;🪞 Oynalar
 Oyna 10-1;HUM-13124;2000000051710;78200;68000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d5a365fc-c357-47cc-9ad8-24dcf91862c0.jpg;0;;2000-01-01;🪞 Oynalar
 oyna 10-10;WNO-53330;2000000035680;45100;41000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9c2ebdb7-bfa6-471a-adaf-d44009261315.jpg;1;;2000-01-01;🪞 Oynalar
@@ -3955,7 +3954,7 @@ oynacha 13-10;KMV-29849;2000000073286;15000;9000;;83;;2026-11-11;🪞 Oynalar
 oynacha 13-11;DFZ-73843;2000000073293;15000;9000;;70;;2026-11-11;🪞 Oynalar
 oynacha 13-12;VUJ-43358;2000000073309;15000;9000;;48;;2026-11-11;🪞 Oynalar
 oynacha 13-13;IAE-90099;2000000073316;15000;9000;;73;;2026-11-11;🪞 Oynalar
-oynacha 13-14;KFH-28033;2000000073323;15000;11000;;71;;2026-11-11;🪞 Oynalar
+oynacha 13-14;KFH-28033;2000000073323;15000;11000;;70;;2026-11-11;🪞 Oynalar
 oynacha 13-15;UBU-44387;2000000073347;15000;11000;;47;;2026-11-11;🪞 Oynalar
 oynacha 13-16;MTV-76110;2000000073354;15000;10000;;66;;2026-11-11;🪞 Oynalar
 oynacha 13-17;APP-98123;2000000073361;15000;10000;;60;;2026-11-11;🪞 Oynalar
@@ -4033,8 +4032,8 @@ PAKET 25-9-35-51;APV-84659;2000000013176;5500;5000;;57;;2000-01-01;🎁 Karobka 
 PAKET 25-9-35-52;ABG-94878;2000000013145;6600;;;0;;2000-01-01;🎁 Karobka va paketlar
 PAKET 25-9-35-57;SKI-73252;2000000019390;5060;;;0;;2000-01-01;🎁 Karobka va paketlar
 PAKET 25-9-35-58;CLH-81023;2000000019352;6380;;;0;;2000-01-01;🎁 Karobka va paketlar
-PAKET 25-9-35-60;KIN-85733;2000000019369;3300;3000;;207;;2000-01-01;🎁 Karobka va paketlar
-PAKET 25-9-35-61;KBY-44712;2000000019376;3630;3300;;164;;2000-01-01;🎁 Karobka va paketlar
+PAKET 25-9-35-60;KIN-85733;2000000019369;3300;3000;;197;;2000-01-01;🎁 Karobka va paketlar
+PAKET 25-9-35-61;KBY-44712;2000000019376;3630;3300;;154;;2000-01-01;🎁 Karobka va paketlar
 PAKET 25-9-35-62;PHZ-33252;2000000019383;4840;4400;;24;;2000-01-01;🎁 Karobka va paketlar
 Paket 26-9-44-4;ISF-60596;2000000076621;8000;5000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-5;HZY-24144;2000000077338;10000;7000;;175;;2026-12-04;🎁 Karobka va paketlar
@@ -4047,7 +4046,7 @@ Paket 26-9-44-19;CGC-33227;2000000076591;5000;3800;;180;;2026-12-04;🎁 Karobka
 Paket 26-9-44-20;ESF-92322;2000000077055;8000;5800;;176;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-21;MFT-96954;2000000077307;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-22;SFG-82891;2000000076652;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-23;FFJ-84784;2000000076881;8000;6000;;180;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-23;FFJ-84784;2000000076881;8000;6000;;175;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-25;PES-59218;2000000076539;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-28;PYA-16026;2000000077383;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-30;HSW-11236;2000000077109;10000;7000;;120;;2026-12-04;🎁 Karobka va paketlar
@@ -4058,14 +4057,14 @@ Paket 26-9-44-40;HHD-34910;2000000076874;5000;3800;;180;;2026-12-04;🎁 Karobka
 Paket 26-9-44-42;OGA-99995;2000000077277;10000;7000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-43;OXE-65072;2000000076638;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-48;SBN-32217;2000000077062;10000;7000;;120;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-49;OEI-16882;2000000077369;5000;3800;;176;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-49;OEI-16882;2000000077369;5000;3800;;164;;2026-12-04;🎁 Karobka va paketlar
 paket 26-9-44-52;YZG-63569;2000000076515;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-54;IUD-34143;2000000077291;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-55;EKK-52795;2000000076522;5000;3800;;176;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-58;EHG-73272;2000000076553;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-59;LEP-58785;2000000077024;8000;5800;;180;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-55;EKK-52795;2000000076522;5000;3800;;164;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-58;EHG-73272;2000000076553;5000;3800;;168;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-59;LEP-58785;2000000077024;8000;5800;;179;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-60;LQD-36990;2000000077260;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-44-61;ODD-62432;2000000076584;5000;3800;;175;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-44-61;ODD-62432;2000000076584;5000;3800;;163;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-62;CGT-75540;2000000076669;8000;6000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-63;MEO-33037;2000000077284;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-44-64;FQY-24696;2000000077345;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
@@ -4090,16 +4089,16 @@ Paket 26-9-45-3;UNK-76312;2000000076959;10000;7000;;180;;2026-12-04;🎁 Karobka
 Paket 26-9-45-4;MQA-13378;2000000076935;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-5;XTE-74724;6885801108599;10000;7000;;179;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-6;WUD-33196;2000000076942;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-45-7;PXM-92396;6900000060612;10000;7000;;180;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-45-7;PXM-92396;6900000060612;10000;7000;;168;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-8;YBH-50630;2000000077192;10000;8000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-9;JWW-41206;2000000076973;10000;7000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-11;XMS-78220;6985813106658;7000;4500;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-13;ZBV-97099;2000000077185;7000;5000;;180;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-45-14;STS-79566;6985807108552;10000;7000;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-47-1;LJT-47725;2000000077215;7000;4500;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-47-2;UIN-57285;2000000077222;10000;5800;;167;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-47-1;LJT-47725;2000000077215;7000;4500;;168;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-47-2;UIN-57285;2000000077222;10000;5800;;155;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-47-3;XJI-18744;2000000077246;7000;5000;;180;;2026-12-04;🎁 Karobka va paketlar
-Paket 26-9-47-4;QTV-33720;2000000077239;5000;3300;;180;;2026-12-04;🎁 Karobka va paketlar
+Paket 26-9-47-4;QTV-33720;2000000077239;5000;3300;;168;;2026-12-04;🎁 Karobka va paketlar
 Paket 26-9-47-7;CBU-84877;2000000077208;10000;8000;;170;;2026-12-04;🎁 Karobka va paketlar
 Paket 262-9-44-37;IQH-82486;2000000076614;5000;3800;;180;;2026-12-04;🎁 Karobka va paketlar
 paket new 35-19;LVI-79170;2000000014340;6050;5500;;30;;2000-01-01;🎁 Karobka va paketlar
@@ -4174,7 +4173,7 @@ Pat 9-2;MLH-64900;2000000020600;24200;22000;;5;;2000-01-01;💐 Gullar|Boshqalar
 Pat 9-5;WKR-75447;2000000020594;15400;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Pat 26-2-9-4;TWS-17404;2000000062877;34500;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/be112fbc-9c2b-45da-bca2-2dd79b93f268.jpg;38;;2000-01-01;💐 Gullar|Boshqalar
 pat 26-2-9-5;NOL-50941;2000000048000;15400;14000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0aaaa577-92bb-49c8-9a0d-c0c74f3a5930.jpg;269;;2000-01-01;💐 Gullar|Boshqalar
-Pat 26-3-8-5;ZXN-31385;2000000044729;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6b9eed2f-9727-4ce6-b5d3-4b68c856eaa6.jpg;426;;2000-01-01;💐 Gullar|Barg va ko'kat
+Pat 26-3-8-5;ZXN-31385;2000000044729;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6b9eed2f-9727-4ce6-b5d3-4b68c856eaa6.jpg;411;;2000-01-01;💐 Gullar|Barg va ko'kat
 pat 26-6-7-1;QZO-41016;2000000064284;25000;22000;;246;;2000-01-01;💐 Gullar|Boshqalar
 pat 26-6-7-2;DHU-49551;2000000064277;12000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 pat 26-6-7-4;SBQ-85091;2000000064291;25000;21000;;107;;2000-01-01;💐 Gullar|Boshqalar
@@ -4259,6 +4258,7 @@ piknik nabor 01-16;PFQ-55413;2000000060545;1750000;1650000;https://fra1.digitalo
 piknik nabor 01-17;WOK-50949;2000000060521;1950000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cb657995-f0d1-48c1-94fc-d06082446b34.jpg;0;;2000-01-01;🥂 Bakal va idishlar|Piknik nabor
 Piknik nabor baliq ovi uchun 0136;XIN-96996;2000000029726;2280000;1900000;;2;;2000-01-01;🥂 Bakal va idishlar|Piknik nabor
 pion gul 035;CPH-84728;2000000056715;40300;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f46899de-9ad4-471c-bf0f-c17880d04bee.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
+Pion gul 43-57;KNX-46358;2000000056739;24200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7f563eae-a5b8-4129-9fa5-76e7a7eca0fa.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 Pion gul 43-57;KNX-46358;2000000056739;24200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7f563eae-a5b8-4129-9fa5-76e7a7eca0fa.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
 pion gul 43-62;FBU-75592;2000000014197;20000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/64a6a1d3-70b3-4256-82a8-1c9d0257ebbe.jpg;47;;2000-01-01;💐 Gullar|Boshqalar
 Pion kichik gul 7-11;IOJ-48414;2000000057583;15000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9587989f-ca10-4d33-af75-2f5f8a671afe.jpg;0;;2000-01-01;💐 Gullar|Boshqalar
@@ -4600,7 +4600,7 @@ Savat Tortburchak Orta;ETO-71483;2000000022529;38500;35000;;3;;2000-01-01;🧺 S
 Savat urtacha;QXQ-55976;2000000057385;40300;;;0;;2000-01-01;🧺 Savatlar
 savat urtacha 25-7-60-2-2;MMN-81735;2000000048383;49500;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9a6b1212-6268-4c0b-83e5-14e5dcb12fb5.jpg;6;;2000-01-01;🧺 Savatlar
 Savat velik 12-8;BYA-85909;2000000064512;20000;14000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6c14b0ed-c32a-4f7b-9427-f8811e5448ed.jpg;91;;2000-01-01;🧺 Savatlar
-Savat velik 12-9;CZE-56700;2000000064505;25000;20000;;69;;2000-01-01;🧺 Savatlar
+Savat velik 12-9;CZE-56700;2000000064505;25000;20000;;63;;2000-01-01;🧺 Savatlar
 Savat velik 12-10;WVY-68458;2000000064390;25000;20000;;190;;2000-01-01;🧺 Savatlar
 Sedana yogʻi 0211;WRY-56579;2000000015682;55000;50000;;21;;2000-01-01;🕌 Islomiy buyumlar|Boshqalar
 selekon 25-7-34-68;PBO-90632;2000000052038;95500;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5bbf151f-3c35-4865-a99c-5d05e754c758.jpg;0;;2000-01-01;💡 Svetilniklar|Boshqalar
@@ -4617,7 +4617,7 @@ selekon svt 26-3-1-8;OCW-75958;2000000027272;61600;56000;https://github.com/maxm
 Selelkon kitty 36-1;HFY-84170;2000000050621;39100;;;0;;2000-01-01;💡 Svetilniklar|Stol lampa
 Selokon svt 26-9-26-20;FZZ-19496;2000000076027;70000;60000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c4dd5dd6-3e9d-4d6f-9aae-d6da7a58d17c.jpg;50;;2026-12-04;💡 Svetilniklar|Bolalar svetilnik
 Semichka gul 43-45;UDC-11956;2000000062938;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fd10cad3-ec7c-46b1-98ae-d6f200cf581d.jpg;272;https://fra1.digitaloceanspaces.com/billz2-minio-billz/80f203ce-d0d2-4810-a83f-d9a8d11840f0.jpg;2000-01-01;💐 Gullar|Boshqalar
-Seren gul;VKU-92573;2000000034454;55000;50000;;74;;2000-01-01;💐 Gullar|Boshqalar
+Seren gul;VKU-92573;2000000034454;55000;50000;;71;;2000-01-01;💐 Gullar|Boshqalar
 seren gul 700-800;YVP-69047;2000000033396;55000;;;0;;2000-01-01;💐 Gullar|Barg va ko'kat
 SERTSA 9-1;TFA-99774;2000000049052;9200;;;0;;2000-01-01;📦 Boshqalar
 SERTSA 9-2;HLU-45960;2000000049489;13800;;;0;;2000-01-01;📦 Boshqalar
@@ -4707,7 +4707,7 @@ shagam 25-4-50-9;XDP-23134;2000000007120;7150;6500;https://fra1.digitaloceanspac
 shagam 25-4-50-10;BVQ-78612;2000000007045;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b98b3dc8-b5a9-41bd-92e2-32c2a6fdc83f.jpg;39;;2000-01-01;🕯 Shamlar|Hidli sham
 shagam 25-4-50-11;EWX-68983;2000000007007;7700;7000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d392770c-d7a7-4e68-a57d-a05c60efc900.jpg;15;;2000-01-01;🕯 Shamlar|Hidli sham
 shagam 25-4-50-12;ELI-92848;2000000007069;12100;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/49ef15eb-b2f4-4ff5-bf64-56cce28ab93b.jpg;53;;2000-01-01;🕯 Shamlar|Hidli sham
-shagam 25-4-50-13;SOD-90053;2000000006994;8800;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a93de5b9-4fa2-48d4-84a3-b8549f84180f.jpg;44;;2000-01-01;🕯 Shamlar|Hidli sham
+shagam 25-4-50-13;SOD-90053;2000000006994;8800;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a93de5b9-4fa2-48d4-84a3-b8549f84180f.jpg;43;;2000-01-01;🕯 Shamlar|Hidli sham
 shagam 25-11-6-6;OJM-18188;2000000004464;40000;34000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ccd70ca9-a3e7-413a-b56f-e7faedd89bf4.jpg;13;;2000-01-01;🕯 Shamlar|Hidli sham
 shagam 25-11-6-7;XJR-28514;2000000004488;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4b3e69b2-16d5-4274-9d02-22a09d4af064.jpg;15;;2000-01-01;🕯 Shamlar|Hidli sham
 shagam 25-11-6-12;EAV-34598;2000000004471;9900;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3e60f43c-fb18-4812-b0d1-5658349d16b5.jpg;0;;2000-01-01;🕯 Shamlar|Hidli sham
@@ -4722,7 +4722,7 @@ Shagam 26-9-1-18;GQE-88044;2000000076263;10000;8500;https://fra1.digitaloceanspa
 Shagam 26-9-1-19;FWC-22071;2000000076256;6000;4000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2cd328fb-ffba-4d3b-8bb2-43ce1583a048.jpg;171;;2026-12-04;🕯 Shamlar|Hidli sham
 Shagam 26-9-9-4 sertsa;LEN-75648;2000000075082;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ac8c329c-9762-405f-9746-58dd29522de8.jpg;65;;2026-11-19;🕯 Shamlar|Hidli sham
 Shagam 26-9-9-10;UZK-12946;6971818540108;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/16acc0cb-21d6-457f-be40-a7fb38b0d7f3.jpg;48;;2026-11-19;🕯 Shamlar|Hidli sham
-shagam 26-9-9-11;RKC-59369;2000000075099;5000;3800;https://fra1.digitaloceanspaces.com/billz2-minio-billz/12902f74-7dbc-4a18-bec1-3ef8eb0651fe.jpg;321;;2026-11-19;🕯 Shamlar|Hidli sham
+shagam 26-9-9-11;RKC-59369;2000000075099;5000;3800;https://fra1.digitaloceanspaces.com/billz2-minio-billz/12902f74-7dbc-4a18-bec1-3ef8eb0651fe.jpg;297;;2026-11-19;🕯 Shamlar|Hidli sham
 SHagam 26-9-9-14;VVG-87004;2000000027890;5000;4200;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f6a48fee-06d7-4f25-a5e4-b1bca6f28bff.jpg;295;;2000-01-01;🕯 Shamlar|Hidli sham
 Shagam 26-9-9-26;YNJ-97969;6920224502057;15000;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/eadcaf07-3242-424c-8189-d1771cc98367.jpg;49;;2026-11-18;🕯 Shamlar|Hidli sham
 Shagam 26-9-9-27;KVH-99656;6902021004033;13000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ba5784b3-adb2-4a4a-b497-ae18998f50f6.jpg;49;;2026-11-18;🕯 Shamlar|Hidli sham
@@ -4845,7 +4845,7 @@ shar bantik 25-4-25-28 P-336;OVH-29461;2000000005898;9900;;https://fra1.digitalo
 SHAR CHOP;WKX-54801;2000000009742;500;400;;0;;2000-01-01;🎈 Folga va sharlar
 Shar Gemar 12 dyum;QOP-12096;2000000009650;30000;28000;;1629;;2000-01-01;🎈 Folga va sharlar
 SHAR J N ONAM ST-1039;UGR-40246;2000000009735;11000;12000;;184;;2000-01-01;🎈 Folga va sharlar
-Shar kley 66666;CWC-11615;2000000026336;3000;2000;;6687;;2000-01-01;🎈 Folga va sharlar
+Shar kley 66666;CWC-11615;2000000026336;3000;2000;;6671;;2000-01-01;🎈 Folga va sharlar
 shar lenta 25-8;TSM-89117;2000000049175;9200;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/82ea9279-a78f-43b5-967f-c50f224d3617.jpg;0;;2000-01-01;🎈 Folga va sharlar
 Shar nabor 2-10;APW-81943;2000000060910;20700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/eeff4694-61c0-44ee-acb5-ad59a5a7edf6.jpg;0;;2000-01-01;🎈 Folga va sharlar
 shar nabor 2-11;UFX-67233;2000000060934;20700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e6b66c35-362e-4fea-ac08-90d0b1ae7ab0.jpg;0;;2000-01-01;🎈 Folga va sharlar
@@ -4897,8 +4897,8 @@ shar sham;EEI-78221;2000000051772;80500;;;0;;2000-01-01;🕯 Shamlar|Boshqalar
 Shar sprey ballon brightner 25-7-52-13;VAC-16328;2000000044750;45000;40000;;23;;2000-01-01;🎈 Folga va sharlar
 shar uchun bantik;WMX-56010;2000000049311;11500;;;0;;2000-01-01;🎈 Folga va sharlar
 Shar yurak;SFB-41932;2000000033693;41800;38000;;45;;2000-01-01;🎈 Folga va sharlar
-Sharcha 6-21-12;WOF-11602;2000000072579;8000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e5b91915-80fd-48b2-be22-285249d7e9f7.jpg;77;;2026-11-06;🎈 Folga va sharlar
-Sharcha 6-21-13;IOR-48288;2000000072586;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3a3e8bf4-da4e-4231-b574-cec0ba5f1bbc.jpg;61;;2026-11-06;🎈 Folga va sharlar
+Sharcha 6-21-12;WOF-11602;2000000072579;8000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e5b91915-80fd-48b2-be22-285249d7e9f7.jpg;65;;2026-11-06;🎈 Folga va sharlar
+Sharcha 6-21-13;IOR-48288;2000000072586;10000;8000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3a3e8bf4-da4e-4231-b574-cec0ba5f1bbc.jpg;48;;2026-11-06;🎈 Folga va sharlar
 Shaxmat 1-10;QGT-39825;2000000031699;2940000;2450000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5bf1e09b-2cd7-40be-8e74-93c91ec3bd6c.jpg;1;;2000-01-01;🎲 Suvenirlar|Shaxmat
 shaxmat 26-4-52-1;FNM-46289;2000000001746;991200;826000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4699195d-81f2-4420-99af-f62de4917daf.jpg;4;;2000-01-01;🎲 Suvenirlar|Shaxmat
 shaxmat 26-4-52-2;EDJ-25075;2000000001784;991200;826000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/RURKLTI1MDc1__1795665107805_iggdiqd8.jpg;2;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/RURKLTI1MDc1__1795665105489_q3olxr41.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/6927c9bf-0c96-4de7-8cdd-b256bcd2706e.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/ba4189fa-f936-4388-bb82-619b8e032bd3.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/073ecb6d-5813-4b4d-bcd3-d810eab71103.jpg;2000-01-01;🎲 Suvenirlar|Shaxmat
@@ -5029,7 +5029,7 @@ Shisha vaza 25-4-18-11;OEC-94856;2000000046983;66000;60000;;2;;2000-01-01;🏺 V
 shisha vaza 25-4-38-1;TDC-64116;2000000007359;125000;110000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3750db58-2d35-4db5-a437-d619c5a3c8eb.jpg;17;;2000-01-01;🏺 Vazalar|Shisha vaza
 shisha vaza 25-4-38-2;SQF-97305;2000000007342;120000;100000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/97958e3c-cbfb-476a-9075-c9257e19a2cf.jpg;1;;2000-01-01;🏺 Vazalar|Shisha vaza
 shisha vaza 25-4-38-4;XIW-44204;2000000043791;82500;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/66d38de5-6765-47cb-a49f-a998bdf0984f.jpg;11;;2000-01-01;🏺 Vazalar|Shisha vaza
-shisha vaza 25-4-38-5;VXW-36809;2000000044057;80000;70000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0663e912-dc42-4942-ba09-2eeba9cba85c.jpg;12;;2000-01-01;🏺 Vazalar|Shisha vaza
+shisha vaza 25-4-38-5;VXW-36809;2000000044057;80000;70000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0663e912-dc42-4942-ba09-2eeba9cba85c.jpg;11;;2000-01-01;🏺 Vazalar|Shisha vaza
 shisha vaza 25-4-38-6;AVV-45007;2000000043920;155000;140000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0ca6e050-eada-444f-a5b8-1db9816c4abe.jpg;40;;2000-01-01;🏺 Vazalar|Shisha vaza
 shisha vaza 25-4-38-7;YXG-63649;2000000043821;82500;75000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cfa5c7d0-2284-4eab-a805-db3b926c5d23.jpg;1;;2000-01-01;🏺 Vazalar|Shisha vaza
 shisha vaza 25-4-38-8;JGG-72624;2000000043845;100000;85000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/6f1d89be-e73a-4b21-b54a-8c647ead95d3.jpg;26;;2000-01-01;🏺 Vazalar|Shisha vaza
@@ -5247,9 +5247,9 @@ shkatulka y148;ZCW-92913;2000000014272;240000;;;0;;2000-01-01;💎 Shkatulkalar
 Shkatulka Y224-44;TMF-74796;2000000014722;216000;;;0;;2000-01-01;💎 Shkatulkalar
 Shkatulka y228-55;JQR-54470;2000000056197;101200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/08b478b6-5825-482a-93f4-de5793c100ec.jpg;0;;2000-01-01;💎 Shkatulkalar
 shkatulka YM065-23;FHD-45175;2000000015071;318000;265000;;1;;2000-01-01;💎 Shkatulkalar
-Shkatulka yog'och 26-9-17-1;PDV-77353;2000000076041;165000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8378bde4-7b09-4ccb-88b1-52dd4694f7b1.jpg;22;;2026-12-04;💎 Shkatulkalar
-Shkatulka yog'och 26-9-17-2;FTZ-81125;2000000076058;165000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e26532d2-29f9-4432-bbeb-ac4522bf3c47.jpg;21;;2026-12-04;💎 Shkatulkalar
-Shkatulka yog'och 26-9-17-3;JAW-24186;2000000076065;180000;165000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/66902548-4753-4bb0-bb88-bd77a020ed84.jpg;10;;2026-12-04;💎 Shkatulkalar
+Shkatulka yog'och 26-9-17-1;PDV-77353;2000000076041;165000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8378bde4-7b09-4ccb-88b1-52dd4694f7b1.jpg;21;;2026-12-04;💎 Shkatulkalar
+Shkatulka yog'och 26-9-17-2;FTZ-81125;2000000076058;165000;150000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e26532d2-29f9-4432-bbeb-ac4522bf3c47.jpg;20;;2026-12-04;💎 Shkatulkalar
+Shkatulka yog'och 26-9-17-3;JAW-24186;2000000076065;180000;165000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/66902548-4753-4bb0-bb88-bd77a020ed84.jpg;9;;2026-12-04;💎 Shkatulkalar
 shkatulka Z051;HYY-24638;2000000063188;140000;126000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cb3c59e6-a39c-49a1-9635-72292d4c1023.jpg;8;;2000-01-01;💎 Shkatulkalar
 SHKATULKA Z068;JMI-82508;2000000036847;175000;156000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Sk1JLTgyNTA4__1794382902403_a1w7mrc3.jpg;9;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/Sk1JLTgyNTA4__1794382897092_f17k64eg.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/0c7eca6f-01e5-4bf4-81ef-029c3bdc438d.jpg;2000-01-01;💎 Shkatulkalar
 Shokker ruchka 48-2;HXT-41463;2000000032177;5500;5000;;44;;2000-01-01;🎲 Suvenirlar|Bloknot va ruchka
@@ -5408,7 +5408,7 @@ Sochiq va buket 29-8;EAH-68491;2000000063591;61000;53000;https://fra1.digitaloce
 Somon;MVY-24328;2000000060644;10400;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1f10b957-ce5d-4fc9-b596-632f411b6b50.jpg;0;;2000-01-01;💐 Gullar|Barg va ko'kat
 SOMON 19-2;CPS-52131;2000000010427;13200;12000;;7;;2000-01-01;💐 Gullar|Barg va ko'kat
 somon 25-9-19-1;ZEF-44373;2000000005539;10000;6000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5cbcf6eb-6b49-4703-80e6-312d60a9b62e.jpg;1009;;2000-01-01;💐 Gullar|Barg va ko'kat
-Son 40 dyum Kumush;QHV-23420;2000000005997;10000;7500;;270;;2000-01-01;🎈 Folga va sharlar
+Son 40 dyum Kumush;QHV-23420;2000000005997;10000;7500;;266;;2000-01-01;🎈 Folga va sharlar
 Son 40 dyum Qoramtir oq;TBA-38620;2000000006000;10000;7500;;1768;;2000-01-01;🎈 Folga va sharlar
 son Rose gold 40 inch;UKK-11037;2000000005980;10000;7500;;154;;2000-01-01;🎈 Folga va sharlar
 son smayil;OLZ-90628;2000000070247;12000;10000;;399;;2000-01-01;🎈 Folga va sharlar
@@ -5421,7 +5421,7 @@ Sovun meva;BVP-36303;2000000010939;45000;35000;;29;;2000-01-01;💐 Gullar|Sun'i
 Soyali Quron Kitob;PIL-24724;2000000012834;180000;150000;;2;;2000-01-01;🕌 Islomiy buyumlar|Qur'on va kitoblar
 Spangebob falga t-031;ASY-99452;2000000075600;15000;13000;;0;;2026-12-03;🎈 Folga va sharlar
 Spider man bakal 25-7-22-6;FMK-89444;2000000051253;57500;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/04d500e5-1afe-46d8-897c-5adfba6500f5.jpg;0;;2000-01-01;🥂 Bakal va idishlar|Bakal
-Stakan odnarazoviy;DMW-94441;2000000026374;8000;6000;;23;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
+Stakan odnarazoviy;DMW-94441;2000000026374;8000;6000;;21;;2000-01-01;🥂 Bakal va idishlar|Boshqalar
 Statuetka 4-2;FIU-79976;2000000011684;204000;170000;;1;;2000-01-01;🗿 Statuetkalar
 Statuetka 6-12;CHA-69749;2000000061689;1897500;1650000;;1;;2000-01-01;🗿 Statuetkalar
 Statuetka 7-4;UNA-35250;2000000011677;222000;;;0;;2000-01-01;🗿 Statuetkalar
@@ -5632,7 +5632,7 @@ Sumak 40-45;XNW-43746;2000000014760;7700;7000;;50;;2000-01-01;📦 Boshqalar
 Sumka 40-3;NSW-98899;2000000014784;7700;7000;;34;;2000-01-01;👜 Sumkalar
 Sumka 40-6;HXI-96698;2000000014791;7700;7000;;36;;2000-01-01;👜 Sumkalar
 Sumka 40-6;ITT-54156;2000000014777;7700;7000;;40;;2000-01-01;👜 Sumkalar
-Sumka 40-31;UFK-85972;2000000014838;11000;10000;;41;;2000-01-01;👜 Sumkalar
+Sumka 40-31;UFK-85972;2000000014838;11000;10000;;36;;2000-01-01;👜 Sumkalar
 Sumka 40-51;IWQ-92978;2000000014845;7700;7000;;40;;2000-01-01;👜 Sumkalar
 Sumka 45-30;PQU-61814;2000000014852;7700;7000;;51;;2000-01-01;👜 Sumkalar
 Sumka 68-14;LQL-14437;2000000014593;11000;10000;;764;;2000-01-01;👜 Sumkalar
@@ -5684,7 +5684,7 @@ Suviner globus 47-33;RGH-59924;2000000053769;322000;280000;https://fra1.digitalo
 suviner love 2-16;AWB-75930;2000000053189;184000;160000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/63bb7979-3648-4b16-8ee8-66cfa8d9dd57.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a2a5a589-520e-4bcd-a7bc-3be23f6c1e57.jpg;2000-01-01;🎲 Suvenirlar|Boshqalar
 Suviner Makka 20-3;GEY-68503;2000000029290;114000;95000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/R0VZLTY4NTAz__1795603348545_oqkiay5g.jpg;2;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/R0VZLTY4NTAz__1795603347295_m6l0plod.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/R0VZLTY4NTAz__1795603345785_kmuhzxij.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/537ae95e-1794-4653-8c83-7714098b076a.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/76b485dc-46c7-4ead-817d-4935fcf1498e.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/1f3a0eb0-e399-4d82-85ef-52be04f0aae6.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/c0645e7e-1e51-41dc-899b-ad0401681efd.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/e047441c-cdb6-4b87-9827-31439a24dfc5.jpg;2000-01-01;🎲 Suvenirlar|Boshqalar
 Suviner shisha burj halifa 42-19;YFK-70541;2000000029252;174000;145000;;4;;2000-01-01;🎲 Suvenirlar|Boshqalar
-Suvinerlar;UQL-42006;2000000044583;11000;10000;;50;;2000-01-01;🎲 Suvenirlar|Boshqalar
+Suvinerlar;UQL-42006;2000000044583;11000;10000;;48;;2000-01-01;🎲 Suvenirlar|Boshqalar
 Suvli brilog 0179;AOZ-77055;2000000030760;17600;16000;;434;;2000-01-01;🎲 Suvenirlar|Brelok
 svet 01-33;XAK-48294;2000000058443;255000;;;0;;2000-01-01;💡 Svetilniklar|Boshqalar
 Svet 01-50;ODL-54180;2000000052984;161000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/76688b90-36da-4eb4-84e4-0425622ede5c.jpg;0;;2000-01-01;💡 Svetilniklar|Boshqalar
@@ -5977,8 +5977,8 @@ Tarelka Olloh Yozuvli Chinni kichik;BQY-28670;2000000035413;55000;50000;;40;;200
 Tarelka Olloh Yozuvli Chinni kotta;JXF-49882;2000000035444;132000;110000;;2;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
 Tarelka Olloh Yozuvli Chinni Orta;PIK-79956;2000000035451;77000;70000;;1;;2000-01-01;🕌 Islomiy buyumlar|Lavh va oyatlar
 Tarnado 31-1;MCN-24415;2000000030524;102000;85000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/TUNOLTI0NDE1__1795604617699_u1u98k7x.jpg;1;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/TUNOLTI0NDE1__1795604616892_xeeavx6y.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/TUNOLTI0NDE1__1795604615990_snfmgku4.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/c4d9a928-1ba3-4285-b59c-e30ed1cc4e93.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/66837854-3f55-4836-8e25-5f98a6574590.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/c585b8b9-7472-4567-862b-7cb2f25dd6cc.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/6197c07f-0bc7-4238-a60c-ac6d73b367fe.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/45363a4f-5760-4d89-8d15-3cb582f99784.jpg;2000-01-01;📦 Boshqalar
-Tarnado 31-2;QPF-55106;2000000030517;102000;85000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604531279_s540vtel.jpg;40;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604528438_n66qh74y.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604526325_cfsbk191.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/b16ec689-af0c-45bb-b8ea-d9ea03916c9d.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/5dae7707-0d60-4642-9d13-a547f455b729.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/a9d524ad-d482-4fd9-b619-77c3e6dc7454.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/927abd08-c91a-4d58-a6ee-48ec2cbb641b.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/3df97ae3-ab08-4931-a396-a8774b8508b6.jpg;2000-01-01;📦 Boshqalar
-Tarnado 31-3;XCF-83252;2000000030531;108000;90000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604377082_d70knuv6.jpg;14;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604374506_hkfkw7v1.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604372373_0vke7j3h.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604364880_634kmk4g.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/2c20af6f-b0ca-4d17-80b3-a28536590c79.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/8c54e6b6-d8f5-4cdf-b20e-a38dedd9acd3.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/17f14a76-9973-4dbd-8fcd-2650797e9b58.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/733e19a0-0fbb-4c4b-8da2-875e9653404c.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/55796cfe-c330-4b9c-8d42-855da73a7ae9.jpg;2000-01-01;📦 Boshqalar
+Tarnado 31-2;QPF-55106;2000000030517;102000;85000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604531279_s540vtel.jpg;38;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604528438_n66qh74y.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/UVBGLTU1MTA2__1795604526325_cfsbk191.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/b16ec689-af0c-45bb-b8ea-d9ea03916c9d.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/5dae7707-0d60-4642-9d13-a547f455b729.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/a9d524ad-d482-4fd9-b619-77c3e6dc7454.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/927abd08-c91a-4d58-a6ee-48ec2cbb641b.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/3df97ae3-ab08-4931-a396-a8774b8508b6.jpg;2000-01-01;📦 Boshqalar
+Tarnado 31-3;XCF-83252;2000000030531;108000;90000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604377082_d70knuv6.jpg;12;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604374506_hkfkw7v1.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604372373_0vke7j3h.jpg https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/WENGLTgzMjUy__1795604364880_634kmk4g.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/2c20af6f-b0ca-4d17-80b3-a28536590c79.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/8c54e6b6-d8f5-4cdf-b20e-a38dedd9acd3.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/17f14a76-9973-4dbd-8fcd-2650797e9b58.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/733e19a0-0fbb-4c4b-8da2-875e9653404c.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/55796cfe-c330-4b9c-8d42-855da73a7ae9.jpg;2000-01-01;📦 Boshqalar
 Tarnado 31-7;VPT-65743;2000000030548;126000;105000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/VlBULTY1NzQz__1795603443195_ikueo2lm.jpg;11;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/VlBULTY1NzQz__1795603431164_5z4dm9jm.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/6e7d8c44-dd77-463f-b098-78ebccb07cb3.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/e2441b9f-f14f-48ba-bcb7-2691d4853335.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/cc5e12b9-a059-44ca-b14e-d3e9da31217c.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/874678f2-a50b-4250-bac9-1b76f11bfcdb.jpg https://fra1.digitaloceanspaces.com/billz2-minio-billz/4bde4c63-3f0c-4f2c-bdc7-81aa42ebe249.jpg;2000-01-01;📦 Boshqalar
 Tarvuz 6-7-38-6;VMY-97677;2000000073545;50000;41000;;36;;2026-11-11;💐 Gullar|Sun'iy meva
 Tarvuz 26-7-38-2;MSJ-89349;2000000073507;115000;105000;;17;;2026-11-11;🥂 Bakal va idishlar|Boshqalar
@@ -5989,14 +5989,14 @@ Tasbex 33 tosh;XQL-99373;2000000059778;10000;;;0;;2000-01-01;🕌 Islomiy buyuml
 tasbex 33 tosh durli;JNL-34552;2000000054247;15000;;;0;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex 0205;EIG-63934;2000000015620;27500;25000;;6;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex 0206;OFY-13483;2000000015637;27500;25000;;4;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
-Tasbex 0207;BRA-47737;2000000015644;3630;3300;;393;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
+Tasbex 0207;BRA-47737;2000000015644;3630;3300;;391;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex 0208;NSB-74771;2000000015651;9900;;;0;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex gulli 0209;OCX-88731;2000000015668;13200;12000;;11;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex nabor 0217;BFH-98892;2000000015767;49500;45000;;0;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex nabor kichik gulli;VVX-44863;2000000060354;45000;40000;;8;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
 Tasbex uzun;OTK-65840;2000000060217;35000;25000;;0;;2000-01-01;🕌 Islomiy buyumlar|Tasbeh va zikr
-Taxta gul 26-3-8-10;AXD-63632;2000000044736;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d1480aba-e61f-493f-975f-63205e4afa71.jpg;234;;2000-01-01;💐 Gullar|Barg va ko'kat
-taxta kapilka;KFE-80822;2000000058979;65000;55000;;9;;2000-01-01;🐷 Kapilkalar
+Taxta gul 26-3-8-10;AXD-63632;2000000044736;25000;20000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d1480aba-e61f-493f-975f-63205e4afa71.jpg;222;;2000-01-01;💐 Gullar|Barg va ko'kat
+taxta kapilka;KFE-80822;2000000058979;65000;55000;;8;;2000-01-01;🐷 Kapilkalar
 Taxta kapilka kichik;FZR-61211;2000000071350;55000;45000;;6;;2026-10-31;🐷 Kapilkalar
 Taxta piknik nabor 0138;IDW-68630;2000000029740;1800000;;;0;;2000-01-01;🥂 Bakal va idishlar|Piknik nabor
 Taxta svetilnik zontikli 103;KEP-87905;2000000030296;300000;;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/S0VQLTg3OTA1__1794478711281_r235dfy7.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7095d2bf-4202-4b62-80ac-cad377ec6c68.jpg;2000-01-01;💡 Svetilniklar|Boshqalar
@@ -6304,7 +6304,7 @@ Tort Sham Qogozli 10-11;JHW-53818;2000000024929;6600;6000;;11;;2000-01-01;🕯 S
 tort topper 1-2;LHX-92547;2000000060811;5800;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e3c88756-3b52-4a71-bdbc-3466a308dbd6.jpg;0;;2000-01-01;🎉 Bayram buyumlari|Topper
 tort topper 2-3;MPF-33963;2000000060842;9200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/eeff6b48-38c4-4261-8338-901c9e4297ad.jpg;0;;2000-01-01;🎉 Bayram buyumlari|Topper
 Tort uchun topper 1-1;ABC-21241;2000000060804;9200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4bb0a67e-f9f2-4460-932e-7cb39b1278a4.jpg;0;;2000-01-01;🎉 Bayram buyumlari|Topper
-Tosh kg;FPA-16867;2000000074160;25000;20000;;113;;2026-11-15;📦 Boshqalar
+Tosh kg;FPA-16867;2000000074160;25000;20000;;103;;2026-11-15;📦 Boshqalar
 Toshbaqa Svitelnik suviner BF-3;HWQ-71691;2000000030562;138000;115000;;20;;2000-01-01;💡 Svetilniklar|Boshqalar
 Toshli brilog 0184;EJE-26946;2000000030814;25000;20000;;118;;2000-01-01;🎲 Suvenirlar|Brelok
 Toshli kartinka ot 50sm70 0175;VAH-87451;2000000030272;180000;150000;;2;;2000-01-01;🖼 Rasm va ramkalar|Kartina
@@ -6350,17 +6350,17 @@ Tuvak 23-29;YSH-68635;2000000022093;49500;45000;;1;;2000-01-01;💐 Gullar|Tuvak
 Tuvak 24-21;UTT-14012;2000000022031;30800;28000;;31;;2000-01-01;💐 Gullar|Tuvakdagi gul
 Tuvak 24-23;KOF-45947;2000000022048;132000;110000;;1;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-24;AAQ-68014;2000000001838;11000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dec138e0-f8d8-420e-b075-506230c30e16.jpg;19;;2000-01-01;💐 Gullar|Tuvakdagi gul
-tuvak 26-3-6-25;JTE-38698;2000000001814;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/be5dc303-4335-4750-bc42-433db0602461.jpg;119;;2000-01-01;💐 Gullar|Tuvakdagi gul
+tuvak 26-3-6-25;JTE-38698;2000000001814;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/be5dc303-4335-4750-bc42-433db0602461.jpg;117;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-26;TJW-93645;2000000001807;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9474750b-7163-44ce-acec-373a00d9fb5a.jpg;23;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-27;BIU-59219;2000000001845;14300;13000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9df470a7-6fb4-4a33-bbd0-b056e98b7b6a.jpg;59;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-28;FYV-63380;2000000001890;18700;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9098bf29-c9c9-4f31-9853-02865d5f656f.jpg;52;;2000-01-01;💐 Gullar|Tuvakdagi gul
-tuvak 26-3-6-29;CVY-95532;2000000001906;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8b8f063b-a062-486a-8dc1-6944cc3f2412.jpg;48;;2000-01-01;💐 Gullar|Tuvakdagi gul
+tuvak 26-3-6-29;CVY-95532;2000000001906;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8b8f063b-a062-486a-8dc1-6944cc3f2412.jpg;46;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-30;EML-49372;2000000001883;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/160de318-2802-47ae-ae14-9f0cb18580d3.jpg;60;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-31;MWA-91817;2000000001852;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/1468cb7c-065d-4341-a228-c7d12b3d3f4d.jpg;7;;2000-01-01;💐 Gullar|Tuvakdagi gul
-tuvak 26-3-6-32;OOM-55034;2000000001821;18700;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0dd82556-b406-49c3-8678-8114e58d38bc.jpg;105;;2000-01-01;💐 Gullar|Tuvakdagi gul
+tuvak 26-3-6-32;OOM-55034;2000000001821;18700;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/0dd82556-b406-49c3-8678-8114e58d38bc.jpg;103;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 26-3-6-33;JBE-46706;2000000001869;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2e7b336d-70b7-46f9-a8a2-7d5c55f53238.jpg;139;;2000-01-01;💐 Gullar|Tuvakdagi gul
-tuvak 26-3-6-34;ZER-10055;2000000001876;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8b901bd0-d166-4276-92e6-3231a7c54b60.jpg;78;;2000-01-01;💐 Gullar|Tuvakdagi gul
-Tuvak 26-3-10-10-2 kichik;CRF-90564;2000000048390;22000;20000;;2;;2000-01-01;💐 Gullar|Tuvakdagi gul
+tuvak 26-3-6-34;ZER-10055;2000000001876;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8b901bd0-d166-4276-92e6-3231a7c54b60.jpg;76;;2000-01-01;💐 Gullar|Tuvakdagi gul
+Tuvak 26-3-10-10-2 kichik;CRF-90564;2000000048390;22000;20000;;1;;2000-01-01;💐 Gullar|Tuvakdagi gul
 tuvak 77-3;PNG-31697;2000000060637;13800;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/729cff91-396e-4c68-8a55-0026105bb5f7.jpg;0;;2000-01-01;💐 Gullar|Tuvakdagi gul
 Tuvak katta;JUV-98619;2000000057644;345000;300000;;0;;2000-01-01;💐 Gullar|Tuvakdagi gul
 Tuvak oq 77-2;ICH-51969;2000000060620;13800;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/30a09447-a994-487e-8d67-2f35953c2121.jpg;0;;2000-01-01;💐 Gullar|Tuvakdagi gul
@@ -6538,7 +6538,7 @@ vaza 25-11-13-16;CRA-23560;2000000003160;141600;118000;https://fra1.digitalocean
 vaza 25-11-13-17;WXJ-67392;2000000003207;156000;130000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d2cc6a0d-f532-4b9a-99d4-1e3ff168a1bf.jpg;1;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 25-11-13-20;FNR-36353;2000000003146;135000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/615083ec-29f0-4587-8301-39e4963280a9.jpg;0;;2000-01-01;🏺 Vazalar|Boshqalar
 VAZA 25-11-15-2 19SM;FVN-52395;2000000046686;72600;66000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9ddb4076-8c0c-4ab7-83a3-8429c8d6dda5.jpg;7;;2000-01-01;🏺 Vazalar|Boshqalar
-Vaza 25-11-15-4;TQZ-67696;2000000046624;79200;72000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f475ba7c-3c2b-4387-9f27-da95326bdb5e.jpg;1;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 25-11-15-4;TQZ-67696;2000000046624;79200;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f475ba7c-3c2b-4387-9f27-da95326bdb5e.jpg;0;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 25-11-20-1;GUP-44754;2000000003306;268800;224000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/223ea057-c477-40a8-a77e-db410cba7a89.jpg;1;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 25-11-20-2;AJT-89415;2000000003313;184800;154000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/02b837d5-f748-46b0-99d6-3709984b73c7.jpg;1;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 25-11-20-3;QUY-36355;2000000003320;162000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/59143a57-0e42-429c-b9b7-9e13d6d22703.jpg;0;;2000-01-01;🏺 Vazalar|Boshqalar
@@ -6559,29 +6559,29 @@ Vaza 26-6-1-4;HPH-90141;2000000064680;40000;33000;https://fra1.digitaloceanspace
 Vaza 26-6-1-5;GGJ-72219;2000000064697;40000;29000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f3b1c2e7-2d7c-41e7-8569-6b5ed8f76e36.jpg;11;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-1;FVT-30804;2000000064581;95000;77000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/93343df0-c5fc-40ee-9046-506963cf9d4b.jpg;22;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-2;NLS-57503;2000000064598;80000;63000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9e4aadc3-bdad-42d8-9c5e-8dbc22746e71.jpg;8;;2000-01-01;🏺 Vazalar|Boshqalar
-Vaza 26-6-2-3;SQG-71911;2000000064543;55000;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/aaa0bf1f-b1ff-4da3-966c-f67c4a727d26.jpg;31;;2000-01-01;🏺 Vazalar|Boshqalar
-Vaza 26-6-2-4;BBI-65709;2000000064550;90000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e3d8f9e9-a784-4a12-933f-fd5d0785bb01.jpg;7;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 26-6-2-3;SQG-71911;2000000064543;55000;45000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/aaa0bf1f-b1ff-4da3-966c-f67c4a727d26.jpg;29;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 26-6-2-4;BBI-65709;2000000064550;90000;73000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e3d8f9e9-a784-4a12-933f-fd5d0785bb01.jpg;5;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-5;GLM-12994;2000000064574;65000;52000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ee2e1e46-035a-45c2-915b-acf0a9dbfe75.jpg;17;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-6;EPV-72023;2000000064567;65000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b1962b8-1cb8-4505-9e36-2602170c27ac.jpg;7;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-7;YFZ-47528;2000000064536;65000;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/65a50b65-b65e-4b33-b2e6-765dc226aa65.jpg;18;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-8;GTM-94756;2000000064529;60000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5a398672-433c-4d9e-ae30-04fcae547e4b.jpg;20;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-9;QXI-86207;2000000064611;85000;68000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d78ea2c6-f074-4d98-93a1-9b2772a94623.jpg;18;;2000-01-01;🏺 Vazalar|Boshqalar
-Vaza 26-6-2-10;WSQ-42102;2000000064604;115000;96000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/024c2c8f-4daf-4564-83e1-3e0e5f763dd7.jpg;5;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 26-6-2-10;WSQ-42102;2000000064604;115000;96000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/024c2c8f-4daf-4564-83e1-3e0e5f763dd7.jpg;4;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-11;UKE-68538;2000000064659;55000;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a079262b-a842-424b-90b1-b897d4abf1d4.jpg;60;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-12;OJA-89595;2000000064635;55000;43000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/fa2ff79f-2d22-489e-994f-9452df59dde0.jpg;56;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 26-6-2-13;HMF-90586;2000000064628;25000;22000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4d454a78-5012-47cb-8e89-1c61e0184148.jpg;3;;2000-01-01;🏺 Vazalar|Boshqalar
-Vaza 26-9-16-1;BJN-16166;2000000074993;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/daa483f1-d2d2-4237-aa91-b5860bb6102d.jpg;47;;2026-11-19;🏺 Vazalar|Boshqalar
-Vaza 26-9-16-2;ALP-36651;2000000075006;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e47744ce-fca0-4f3e-b894-23a5a401e5c2.jpg;45;;2026-11-19;🏺 Vazalar|Boshqalar
-Vaza 26-9-16-3;BIC-84509;2000000075013;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/21ac2eac-733a-4e59-b6c9-98f7e979438d.jpg;38;;2026-11-19;🏺 Vazalar|Boshqalar
+Vaza 26-9-16-1;BJN-16166;2000000074993;35000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/daa483f1-d2d2-4237-aa91-b5860bb6102d.jpg;45;;2026-11-19;🏺 Vazalar|Boshqalar
+Vaza 26-9-16-2;ALP-36651;2000000075006;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e47744ce-fca0-4f3e-b894-23a5a401e5c2.jpg;40;;2026-11-19;🏺 Vazalar|Boshqalar
+Vaza 26-9-16-3;BIC-84509;2000000075013;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/21ac2eac-733a-4e59-b6c9-98f7e979438d.jpg;36;;2026-11-19;🏺 Vazalar|Boshqalar
 Vaza 26-9-16-4;VYZ-11030;2000000075020;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c730889e-6d9a-4ddc-ab8f-b9d2ecfb168c.jpg;39;;2026-11-19;🏺 Vazalar|Boshqalar
 Vaza 26-9-16-5;BIC-98229;2000000075037;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7bd40604-32b5-40b8-a3b0-8004984fcd3b.jpg;43;;2026-11-19;🏺 Vazalar|Boshqalar
-Vaza 26-9-16-6;USS-54462;2000000075044;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/32a37498-9825-4a16-804e-256601f4e381.jpg;38;;2026-11-19;🏺 Vazalar|Boshqalar
+Vaza 26-9-16-6;USS-54462;2000000075044;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/32a37498-9825-4a16-804e-256601f4e381.jpg;36;;2026-11-19;🏺 Vazalar|Boshqalar
 Vaza 26-9-16-7;LBY-62954;2000000075051;40000;34000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d5f4497c-c0ce-48a1-90ca-4be71b401214.jpg;42;;2026-11-19;🏺 Vazalar|Boshqalar
-Vaza 26-9-16-8;XCB-43066;2000000075068;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/95c79c28-33c4-4f07-a396-39b3b35771f5.jpg;42;;2026-11-19;🏺 Vazalar|Boshqalar
-vaza 26sm 26-6-1-12;OXS-30839;2000000065755;55000;46000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/78af312a-db5c-4eeb-a978-6644958df617.jpg;16;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 26-9-16-8;XCB-43066;2000000075068;45000;40000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/95c79c28-33c4-4f07-a396-39b3b35771f5.jpg;40;;2026-11-19;🏺 Vazalar|Boshqalar
+vaza 26sm 26-6-1-12;OXS-30839;2000000065755;55000;46000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/78af312a-db5c-4eeb-a978-6644958df617.jpg;14;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 26sm 26-6-1-13;HAY-72683;2000000065779;45000;38000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b31d83a-91f9-4ce2-9f30-4562fd767415.jpg;27;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 27,5sm 39-20;ODX-82724;2000000046419;141600;118000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c7ee7e8b-5c66-4ee4-900a-9211220fa2af.jpg;20;;2000-01-01;🏺 Vazalar|Tilla vaza
-Vaza 30sm 26-6-1-10;HPA-97512;2000000065816;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d4e61f92-90aa-44f5-a4e1-026c5da4eb73.jpg;28;;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza 30sm 26-6-1-10;HPA-97512;2000000065816;35000;28000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/d4e61f92-90aa-44f5-a4e1-026c5da4eb73.jpg;26;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 33-15;NOR-79635;2000000059648;160000;;;0;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 37-6;RMP-93946;2000000048406;150000;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a371cf9e-34c5-45a8-ad13-1da517853125.jpg;1;https://fra1.digitaloceanspaces.com/billz2-minio-billz/dac031b3-472e-4a15-88f1-53a0697e6fc3.jpg;2000-01-01;🏺 Vazalar|Shisha vaza
 Vaza 37-13;PXO-48364;2000000057729;57500;50000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f649851c-e55a-48a0-8977-03d090c42ae2.jpg;0;;2000-01-01;🏺 Vazalar|Shisha vaza
@@ -6614,7 +6614,7 @@ Vaza 39-33;QGC-58270;2000000062518;155300;135000;https://fra1.digitaloceanspaces
 Vaza 39-34;VYW-98856;2000000062488;189800;165000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/250d1cd3-b9f0-448a-a454-8ddbe65dc61a.jpg;24;;2000-01-01;🏺 Vazalar|Tilla vaza
 Vaza 39-35;TFO-65739;2000000046310;170400;142000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/bdd2a35b-e983-4565-888f-300ac004855d.jpg;34;;2000-01-01;🏺 Vazalar|Tilla vaza
 Vaza 39-36;COL-93445;2000000062464;174800;152000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b9abc0a1-eae9-4daf-b76a-fa598019dbb5.jpg;12;;2000-01-01;🏺 Vazalar|Tilla vaza
-vaza 40sm 26-6-1-3;PYM-81228;2000000065731;60000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ee97f6f8-b8e9-4175-9fa2-a3e61e059801.jpg;9;;2000-01-01;🏺 Vazalar|Boshqalar
+vaza 40sm 26-6-1-3;PYM-81228;2000000065731;60000;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ee97f6f8-b8e9-4175-9fa2-a3e61e059801.jpg;7;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 40sm 26-6-1-11;KMD-66281;2000000065748;45000;37000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4f1f2265-96d2-4b9a-abb1-528231238fbb.jpg;4;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza 43-11;CGB-43734;2000000059662;140000;130000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2756f483-2eaf-4352-9b30-acd4444b028b.jpg;0;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza 43-12;EXX-68484;2000000056678;195500;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a06b846-599d-4174-ade6-5d05415acddb.jpg;0;;2000-01-01;🏺 Vazalar|Boshqalar
@@ -6824,9 +6824,9 @@ yagida gul 101-2;JNC-17803;2000000062907;23000;20000;https://fra1.digitaloceansp
 yagitka gul as-2;YBA-37791;2000000047164;38500;35000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/f32a72a4-ef36-4794-8eb2-ceadfab76811.jpg;73;;2000-01-01;💐 Gullar|Boshqalar
 Yagitka vetka 101-3sm;SOJ-43621;2000000047355;33000;30000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/669d9567-36b7-444d-b4b9-998cdcb500a1.jpg;190;;2000-01-01;💐 Gullar|Sun'iy meva
 Yakkashox 222-14;WFG-52167;2000000012414;144000;120000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b71f1a8a-8f49-4bb9-8df9-e3c6215caff5.jpg;1;;2000-01-01;🧸 O'yinchoqlar
-Yangi yil 1-19;LDA-42185;2000000063829;25000;25000;;20;;2000-01-01;🎉 Bayram buyumlari|Topper
+Yangi yil 1-19;LDA-42185;2000000063829;25000;25000;;18;;2000-01-01;🎉 Bayram buyumlari|Topper
 Yangi yil GEMAR shar;AZA-22164;8021886098013;45000;38000;;395;;2026-11-13;🎈 Folga va sharlar
-Yangi yil podarka 1-17;XSP-94506;2000000063799;38000;33000;;48;;2000-01-01;🎉 Bayram buyumlari|Topper
+Yangi yil podarka 1-17;XSP-94506;2000000063799;38000;33000;;46;;2000-01-01;🎉 Bayram buyumlari|Topper
 Yangi yil shagam 1-1;ZZN-49009;2000000074030;35000;30000;;31;;2026-11-13;🕯 Shamlar|Hidli sham
 Yangi yil shagam 1-2;IAE-26192;2000000074108;65000;55000;;41;;2026-11-13;🕯 Shamlar|Hidli sham
 Yangi yil shagam 1-3;SZS-24265;2000000074047;80000;70000;;47;;2026-11-13;🕯 Shamlar|Hidli sham
@@ -6841,8 +6841,8 @@ YANGI YIL SHAM;DUK-20810;2000000063898;57500;50000;;6;;2000-01-01;🕯 Shamlar|B
 Yangi yil shamlar 2tali;FQJ-65353;2000000063874;63300;55000;;7;;2000-01-01;🕯 Shamlar|Boshqalar
 Yangi yil shamlari;FXH-76921;2000000063850;74800;65000;;3;;2000-01-01;🕯 Shamlar|Boshqalar
 Yangi yil shamlari;KWY-56423;2000000063867;57500;50000;;7;;2000-01-01;🕯 Shamlar|Boshqalar
-YaNGI YIL SOVGA 1-18;GOK-67031;2000000063843;25000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/790f97c4-d903-484a-a1f1-52c17b9701a5.jpg;23;;2000-01-01;🎉 Bayram buyumlari|Topper
-Yangi yil Xrom shar YF-1595;ZHT-29433;6970163015958;35000;32000;;261;;2026-11-13;🎈 Folga va sharlar
+YaNGI YIL SOVGA 1-18;GOK-67031;2000000063843;25000;25000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/790f97c4-d903-484a-a1f1-52c17b9701a5.jpg;20;;2000-01-01;🎉 Bayram buyumlari|Topper
+Yangi yil Xrom shar YF-1595;ZHT-29433;6970163015958;35000;32000;;260;;2026-11-13;🎈 Folga va sharlar
 Yangi Zamonaviy Dekor AL-2-2;RTY-95731;2000000044422;732000;610000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2205e659-f911-4b31-87bb-312ec49c5291.jpg;7;;2000-01-01;✨ Dekor|Boshqalar
 Yaproq Svitelnik H6005 31-7;KJE-87246;2000000029580;276000;230000;;3;;2000-01-01;💡 Svetilniklar|Boshqalar
 yashil barg 100-6;ARB-81404;2000000013985;22000;20000;;197;;2000-01-01;💐 Gullar|Barg va ko'kat
@@ -6851,14 +6851,14 @@ yashil barg 100-9;UMH-92567;2000000020259;10000;8000;;194;;2000-01-01;💐 Gulla
 yashil barg 100-10;DFT-76020;2000000020242;23100;21000;;280;;2000-01-01;💐 Gullar|Barg va ko'kat
 yashil barg 100-11;ANG-20672;2000000020235;16500;15000;;264;;2000-01-01;💐 Gullar|Barg va ko'kat
 yashil barg 100-13;TXP-77295;2000000006512;9900;9000;;140;;2000-01-01;💐 Gullar|Barg va ko'kat
-Yehua SHAR XROM;XLT-84320;2000000010618;25000;25000;;1881;;2000-01-01;🎈 Folga va sharlar
+Yehua SHAR XROM;XLT-84320;2000000010618;25000;25000;;1878;;2000-01-01;🎈 Folga va sharlar
 yn007 folga;QDL-40299;2000000050317;28800;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/ff029d9c-b232-4d39-bc74-fe450c360fd2.jpg;0;;2000-01-01;🎈 Folga va sharlar
 Yo'lbars a-017;GRA-87239;2000000060996;8100;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2b2e2681-a7da-4821-8261-e3fdd2e92d2b.jpg;0;;2000-01-01;🗿 Statuetkalar
 Yo'lbars osvijitel 18-5;ALH-72619;2000000071718;65000;55000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/9bcd99fd-664e-4e80-8b2b-40a7f0e3d61f.jpg;3;;2026-10-30;💨 Uvlajnitel va diffuzorlar|Osvijitel
-Yog'och organayzer 26-9-17-6;QWN-37324;2000000076157;80000;70000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a78f0d0-7b94-418e-859f-51c8fc685502.jpg;48;;2026-12-04;🗄 Organayzerlar|Boshqalar
-Yog'och organayzer 26-9-17-10;EUO-24613;2000000076225;120000;108000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/21f81610-71fa-489a-b126-b5b3697aea77.jpg;45;;2026-12-04;🗄 Organayzerlar|Boshqalar
-Yog'och organayzer 26-9-17-11;OQT-16428;2000000076232;130000;118000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a7f61eac-2eed-4470-a32a-28658ff6e448.jpg;21;;2026-12-04;🗄 Organayzerlar|Boshqalar
-Yog'och organayzer 26-9-17-12;TCS-17161;2000000076249;115000;100000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4139a7e9-9dfe-4a57-bd57-a9e62c87e083.jpg;21;;2026-12-04;🗄 Organayzerlar|Boshqalar
+Yog'och organayzer 26-9-17-6;QWN-37324;2000000076157;80000;70000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/8a78f0d0-7b94-418e-859f-51c8fc685502.jpg;46;;2026-12-04;🗄 Organayzerlar|Boshqalar
+Yog'och organayzer 26-9-17-10;EUO-24613;2000000076225;120000;108000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/21f81610-71fa-489a-b126-b5b3697aea77.jpg;44;;2026-12-04;🗄 Organayzerlar|Boshqalar
+Yog'och organayzer 26-9-17-11;OQT-16428;2000000076232;130000;118000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a7f61eac-2eed-4470-a32a-28658ff6e448.jpg;20;;2026-12-04;🗄 Organayzerlar|Boshqalar
+Yog'och organayzer 26-9-17-12;TCS-17161;2000000076249;115000;100000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/4139a7e9-9dfe-4a57-bd57-a9e62c87e083.jpg;20;;2026-12-04;🗄 Organayzerlar|Boshqalar
 Yog'och vaza taxta;DTL-45698;2000000062761;264500;230000;;24;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-5;TOC-96209;2000000058764;250000;232000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/449eee35-0411-4e43-b828-e08add273cfe.jpg;10;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-6;VLE-36822;2000000058771;200000;183000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b71f19e5-44a5-439f-a08f-00ad5df18aaf.jpg;18;;2000-01-01;🏺 Vazalar|Yog'och vaza
@@ -6868,7 +6868,7 @@ yogoch vaza 3-9;XGT-05555;2000000058825;250000;232000;https://fra1.digitaloceans
 yogoch vaza 3-10;IQV-66264;2000000058832;200000;186000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e6521a96-09cd-488e-af31-f50b516f1df3.jpg;16;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-11;UBH-68050;2000000058849;160000;140000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/04239af9-9d6b-4c26-b721-b4a167c446a3.jpg;5;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-12;WDE-85379;2000000058856;80000;112000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/e016d611-2b06-45ab-b775-0bc11022933d.jpg;8;;2000-01-01;🏺 Vazalar|Yog'och vaza
-yogoch vaza 3-13;KEU-58307;2000000058863;260000;225000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5c4b3bf6-0689-4b43-864a-cfcf21220a3f.jpg;9;;2000-01-01;🏺 Vazalar|Yog'och vaza
+yogoch vaza 3-13;KEU-58307;2000000058863;260000;225000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/5c4b3bf6-0689-4b43-864a-cfcf21220a3f.jpg;7;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-14;TGP-37706;2000000058870;200000;176000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/377881ae-84b7-4cd7-8486-9a7c94fc2eaf.jpg;14;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-15;XXV-37375;2000000058887;160000;140000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b0f1dd14-e3d5-413a-aa06-ba4aa3b889e4.jpg;10;;2000-01-01;🏺 Vazalar|Yog'och vaza
 yogoch vaza 3-16;LPV-49805;2000000058894;125000;110000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2aa8e794-a59a-49a7-b51b-198bcd673b27.jpg;10;;2000-01-01;🏺 Vazalar|Yog'och vaza
