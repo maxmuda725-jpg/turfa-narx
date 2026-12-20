@@ -2035,7 +2035,6 @@ gul 10-63;TTZ-34552;2000000006543;11000;10000;https://fra1.digitaloceanspaces.co
 gul 10-65;UZQ-26783;2000000020266;15400;14000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2f7faa94-0cbd-4d48-be0f-4ec069c63a2d.jpg;227;;2000-01-01;💐 Gullar|Boshqalar
 gul 10-67;FHK-50433;2000000013824;17600;16000;;220;;2000-01-01;💐 Gullar|Boshqalar
 gul 10-90;HPN-38068;2000000002873;9900;9000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/cdd69275-ac74-44be-a211-9ff893b5304e.jpg;75;;2000-01-01;💐 Gullar|Boshqalar
-Gul 11-13;LZG-99292;2000000021959;60500;55000;;1;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gul 11-14;GMS-63286;2000000021966;50000;50000;;1;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gul 11-15;DTE-44761;2000000021973;216000;180000;;1;;2000-01-01;💐 Gullar|Barg va ko'kat
 Gul 11-16;PTU-45279;2000000021980;216000;180000;;1;;2000-01-01;💐 Gullar|Barg va ko'kat
@@ -2228,10 +2227,10 @@ gul new 2-56;RZX-58530;2000000008400;4400;4000;;19;;2000-01-01;💐 Gullar|Boshq
 gul new 4-8;IVR-20983;2000000009148;14850;13500;https://fra1.digitaloceanspaces.com/billz2-minio-billz/934c6bb3-3adb-45bf-8aa3-0d8c80f8b7a3.jpg;127;;2000-01-01;💐 Gullar|Boshqalar
 gul new 4-12;VUV-14571;2000000014432;52800;48000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/b6c2cf03-43b5-4d07-a597-c72c10fc6fb2.jpg;80;;2000-01-01;💐 Gullar|Boshqalar
 gul new 10-69;CXX-10091;2000000003818;12100;11000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/aee18bc0-b284-4cc6-ae45-f7f20cb80725.jpg;270;;2000-01-01;💐 Gullar|Boshqalar
-Gul New 27;KSH-36797;2000000021850;180000;150000;;1;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 28;BBJ-47826;2000000021867;50000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 29;XJZ-25305;2000000021874;100000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 30;AGZ-89872;2000000021881;50000;;;0;;2000-01-01;💐 Gullar|Boshqalar
+Gul New 31;BNT-30404;2000000021898;50000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 31;BNT-30404;2000000021898;50000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 32;BNR-31197;2000000021904;50000;;;0;;2000-01-01;💐 Gullar|Boshqalar
 Gul New 33;ESU-89530;2000000021911;50000;50000;;1;;2000-01-01;💐 Gullar|Boshqalar
@@ -6920,6 +6919,7 @@ Vaza steklaniy 55-7 70;ILE-86921;2000000046723;77000;70000;https://fra1.digitalo
 Vaza svetilnik;BVD-21028;2000000075686;150000;150000;;0;;2026-12-03;🏺 Vazalar|Boshqalar
 Vaza svetilnik 01-05;VKK-15677;2000000052663;138000;;;0;;2000-01-01;🏺 Vazalar|Boshqalar
 Vaza svetilnik 0160;WUM-33991;2000000030036;162000;135000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-1/V1VNLTMzOTkx__1794481397357_jwdyiwed.jpg;24;https://fra1.digitaloceanspaces.com/billz2-minio-billz/7e36721c-6df6-4de6-90be-a1f499d77714.jpg;2000-01-01;🏺 Vazalar|Boshqalar
+Vaza Tilla;HKI-58479;2000000021829;55000;50000;;2;;2000-01-01;🏺 Vazalar|Tilla vaza
 Vaza Tilla;HKI-58479;2000000021829;55000;50000;;2;;2000-01-01;🏺 Vazalar|Tilla vaza
 Vaza Tuvak 6-16;JCX-77207;2000000012698;5500;5000;;3;;2000-01-01;🏺 Vazalar|Boshqalar
 vaza tuvak 20-21;RTL-51631;2000000056548;20700;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/04a8cca5-8fbd-44ff-891e-7deec6218738.jpg;0;;2000-01-01;🏺 Vazalar|Keramika vaza
