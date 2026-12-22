@@ -436,7 +436,7 @@ class MainActivity : Activity() {
     private var kodCamId: String? = null; private var kodCamBack = true
     private class ShelfObj(val bmp: Bitmap, val n: Int)
     private var shelfRows: List<Any>? = null   // polka rasmi natijasi (har buyum + mos tovarlar)
-    private val REQ_TEACH = 75
+    private val REQ_TEACH = 78
     private var photoHits: List<Pair<Product, Float>>? = null
     private var photoVec: FloatArray? = null
     private val photoLearned = HashSet<String>()
@@ -444,8 +444,8 @@ class MainActivity : Activity() {
     private val photoShared = HashSet<String>()
     private var teachFor: Product? = null
     // Tovarga rasm yuklash (hamma telefonga)
-    private val REQ_UP_CAM = 76
-    private val REQ_UP_GAL = 77
+    private val REQ_UP_CAM = 79
+    private val REQ_UP_GAL = 80   // Diqqat: REQ_ raqamlari takrorlanmasin — rasm boshqa funksiyaga ketib qoladi
     private var upProduct: Product? = null
     private var upPending: File? = null
     private var upDone: ((Int) -> Unit)? = null   // kod ro'yxatidan kelinganda: yuklangach shu chaqiriladi
