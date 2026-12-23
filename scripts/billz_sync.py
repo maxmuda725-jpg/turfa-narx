@@ -33,6 +33,17 @@ def archived_photos():
         pass
     return out
 
+def channel_photos():
+    """Telegram kanalidan olingan rasmlar (scripts/telegram.py) — faqat boshqa rasmi yo'q tovarlar uchun."""
+    out = {}
+    path = os.path.join(os.path.dirname(ARCHIVE_CSV), "telegram.csv")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for r in csv.DictReader(f, delimiter=";"):
+                out.setdefault(r["kod"], []).append(r["havola"])
+    return out
+
+
 def uploaded_photos():
     # (vaqt, fayl nomi, sku, havola): serverdagilar + GitHub arxividagilar (nomi bo'yicha takrorlanmaydi)
     rows = {}
@@ -160,6 +171,7 @@ def main():
     json.dump(seen_new, open(seen_path, "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
 
     upl = uploaded_photos()
+    kanal = channel_photos()
     skus = {(p.get("sku") or "").strip() for p in products}
     upl_codes = {k.lower(): v for k, v in upl.items() if k not in skus}   # bazada SKU emas — do'kon kodi
     rows = []
@@ -194,6 +206,7 @@ def main():
         mine = mine[-6:]
         # O'zimiz olgan rasm ustun: kartada birinchi bo'lib chiqadi, Billz rasmlari keyin
         urls = mine[::-1] + [u for u in urls if u not in mine]
+        if not urls: urls = kanal.get((p.get("sku") or "").strip(), [])
         photo = urls[0] if urls else ""
         extra = " ".join(urls[1:11])   # qo'shimcha rasmlar (rasm orqali qidirish uchun)
         if not photo and any(cands) and not globals().get("_shown"):
