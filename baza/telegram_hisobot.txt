@@ -1,0 +1,4 @@
+Kanal: oxirgi post 58750, o'qilgan sahifa 3264, xato 0, rasmli+matnli post 22073, eskidan qoldi: 0
+Postlar: {'kodsiz': 9161, 'bir nechta kod': 856, 'mos': 3581, "Billz'da yo'q kod": 5006, 'ishonch past': 3352, 'ikki tovar bir xil': 117}
+Rasmi yo'q tovar: 3836, kanaldan topildi: 585 (omborda bor: 504)
+MODEL 0.10.21 eski vektorlar bilan moslik: 40 rasm, o'rtacha 0.9970, eng past 0.9962
