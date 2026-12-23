@@ -1,16 +1,24 @@
 name: Billz sinov qoralamasi
 on:
-  workflow_dispatch:
-    inputs:
-      action: { description: "create yoki delete", default: "create" }
-      order_id: { description: "delete uchun chek id", default: "" }
+  push: { branches: [telegram-rasm] }
+permissions: { contents: write }
 jobs:
-  test:
+  telegram:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
-      - env:
-          BILLZ_SECRET_TOKEN: ${{ secrets.BILLZ_SECRET_TOKEN }}
-          ACTION: ${{ inputs.action }}
-          ORDER_ID: ${{ inputs.order_id }}
-        run: python3 scripts/billz_test_draft.py
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - name: Kanal
+        env: { TG_SAHIFA: '3600', TG_SINOV: '1' }
+        run: python3 scripts/telegram.py 2>&1 | tee baza/telegram_hisobot.txt
+      - name: Model moslik
+        run: |
+          pip install -q "mediapipe==0.10.21" "numpy<2" pillow
+          curl -fsSL -o large.tflite https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_large/float32/latest/mobilenet_v3_large.tflite
+          python3 scripts/_moslik.py 2>/dev/null | tee -a baza/telegram_hisobot.txt
+      - name: Saqlash
+        run: |
+          git config user.name "baza-bot"; git config user.email "baza-bot@users.noreply.github.com"
+          git add baza/telegram*; git commit -m "Kanal sinovi natijasi [skip ci]" && git push
