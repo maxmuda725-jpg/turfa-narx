@@ -1156,8 +1156,8 @@
 2325;0;Nabor bakal 45000
 2326;0;Nabor 88000
 2327;0;#Ана_холос Доктор диета қилинг деган экан Диета қилмоқчи бўлган танишларга юборамиз 😅
-2328;1100;kaja 3tali nabor narhi 1100.000 arginal
-2334;1100;koja 3tali nabor sifat zur narhi 1100.000
+2328;1100000;kaja 3tali nabor narhi 1100.000 arginal
+2334;1100000;koja 3tali nabor sifat zur narhi 1100.000
 2340;0;550000
 2343;0;145000
 2345;0;215000
@@ -2692,8 +2692,8 @@
 5684;0;8-3 65000
 5686;0;8-2 65000
 5688;0;8-1 65000
-5690;1100;kaja 3tali nabor narhi 1100.000 arginal
-5696;1100;koja 3tali nabor sifat zur narhi 1100.000
+5690;1100000;kaja 3tali nabor narhi 1100.000 arginal
+5696;1100000;koja 3tali nabor sifat zur narhi 1100.000
 5701;0;kaba nabor 185000
 5703;0;2shili nabor 520000
 5705;0;momiq joynomoz idishi bilan 330000
@@ -4236,7 +4236,7 @@
 9848;600000;Vaza gullar stol ustiga tuyhonalarga quygani Juda chiroyli ishlangan Narhi 600.000
 9850;480000;Vaza gullar stol ustiga tuyhonalarga quygani Juda chiroyli ishlangan Narhi 480.000
 9852;450000;Vaza gullar stol ustiga tuyhonalarga quygani Juda chiroyli ishlangan Narhi 450.000
-9854;1400;honadon kurkiga kurk qushgani guzal atirgul pastafkali razmeri 150 sm balandligi narhi 1400.000
+9854;1400000;honadon kurkiga kurk qushgani guzal atirgul pastafkali razmeri 150 sm balandligi narhi 1400.000
 9857;0;nilufar gulimiz guzal vazada 300.000
 9869;0;Pakistan isirigi keldi arginal mevaligi 42 donali 15.000 tabiyatli 42 donali 10.000 munaqasi bumagan narhi Juda arzon buldi
 9872;0;Alla — qalblar orom topishi uchun! Ulugʻlarimiz farzand kelajakda salohiyatli qori, qoriya va Qurʼonga muhabbatli boʻlib voyaga yetishida boʻlajak onalarga, onalik ostonasida turgan ayol qizlarimizga Qurʼonni oʻqib yuris
@@ -4599,12 +4599,12 @@
 10766;450000;Dekor daraht 81sm Narhi 450,000
 10769;0;alfajr arginal qora remishokli 95$
 10772;0;alfajr arginal qora remishokli 95$
-10773;1350;Ot hotoy Buyi 75sm 78-5 madel Narhi 1350,000
-10774;1100;Ot hotoy Buyi 61sm 78-1madel Narhi 1100,000
-10775;1050;Ot hotoy Buyi 61sm 78-4 madel Narhi 1050,000
+10773;1350000;Ot hotoy Buyi 75sm 78-5 madel Narhi 1350,000
+10774;1100000;Ot hotoy Buyi 61sm 78-1madel Narhi 1100,000
+10775;1050000;Ot hotoy Buyi 61sm 78-4 madel Narhi 1050,000
 10776;700000;Ot hotoy Buyi 50sm 78-3 madel Narhi 700,000
-10777;1400;Burgut hitoy Buyi 66sm 88-2 madel Narhi 1400,000
-10781;2850;Ot hotoy Buyi 90sm 78-6 madel Narhi 2850,000
+10777;1400000;Burgut hitoy Buyi 66sm 88-2 madel Narhi 1400,000
+10781;2850000;Ot hotoy Buyi 90sm 78-6 madel Narhi 2850,000
 10785;0;Plasmas vaza qalin 11000
 10786;350000;Eron vaza shisha Buyi 90sm Narhi 350,000
 10790;160000;Eron vaza Buyi 30sm Narhi 160,000
@@ -4694,7 +4694,7 @@
 11017;650000;Manzarali dekor darahtlar Madel 1-3 Buyi 140sm Narhi 650,000
 11018;750000;Manzarali dekor darahtlar Madel 1-7 Buyi 150sm Narhi 750,000
 11019;600000;Manzarali dekor darahtlar mandarin Madel 1-11 Buyi 150sm Narhi 600,000
-11021;1100;Manzarali dekor darahtlar Madel 1-2 Buyi 180sm Narhi 1100,000
+11021;1100000;Manzarali dekor darahtlar Madel 1-2 Buyi 180sm Narhi 1100,000
 11022;0;Manzarali dekor darahtlar Madel 11-2 Buyi 170sm Narhi
 11024;0;Manzarali dekor darahtlar Madel 11-3 Buyi 120sm Narhi
 11025;750000;Manzarali dekor darahtlar Madel 1-6 Buyi 180sm Narhi 750,000
@@ -4712,10 +4712,10 @@
 11039;800000;VADAPAD YANGI KO'RINISHDA NOMER 26‐13 Korinishi 1 Xil Razmer bo'yi 53 cm Eni 38 cm Narxi 800,000
 11040;950000;VADAPAD YANGI KO'RINISHDA NOMER 26‐14 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 60 cm Eni 38 cm Narxi 950,000 Svitilnigixam bor
 11041;950000;VADAPAD YANGI KO'RINISHDA NOMER 26‐15 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 60 cm Eni 38 cm Narxi 950,000 Svitilnigixam bor
-11042;1200;VADAPAD YANGI KO'RINISHDA NOMER 26‐16 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 75 cm Eni 45 cm Narxi 1200,000 Svitilnigixam bor
-11043;1200;VADAPAD YANGI KO'RINISHDA NOMER 26‐17 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 75 cm Eni 45 cm Narxi 1200,000 Svitilnigixam bor
-11044;2350;VADAPAD YANGI KO'RINISHDA NOMER 26‐18 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 1 Metrga Eni 50 cm Narxi 2350,000 Svitilnigixam bor
-11045;2350;VADAPAD YANGI KO'RINISHDA NOMER 26‐19 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 92 cm Eni 50 cm Narxi 2350,000
+11042;1200000;VADAPAD YANGI KO'RINISHDA NOMER 26‐16 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 75 cm Eni 45 cm Narxi 1200,000 Svitilnigixam bor
+11043;1200000;VADAPAD YANGI KO'RINISHDA NOMER 26‐17 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 75 cm Eni 45 cm Narxi 1200,000 Svitilnigixam bor
+11044;2350000;VADAPAD YANGI KO'RINISHDA NOMER 26‐18 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 1 Metrga Eni 50 cm Narxi 2350,000 Svitilnigixam bor
+11045;2350000;VADAPAD YANGI KO'RINISHDA NOMER 26‐19 Korinishi 1 Xil Karobkada 1 dona Razmer bo'yi 92 cm Eni 50 cm Narxi 2350,000
 11050;0;20-7 Pat svitilnik 650,000
 11054;0;20-9 170,000
 11057;0;20-13 Par svitilnik 575,000
@@ -4759,7 +4759,7 @@
 11169;0;Razmerlari O'zida
 11184;0;Tez kunda sotuvda
 11191;330000;Akvarium Vadapad Baliq Solib Qo'ysa boladi Nomer 26-31 Narxi 330.000 min
-11195;6000;Vadapad Kottasi Sifati alo Narxi 6,000000
+11195;0;Vadapad Kottasi Sifati alo Narxi 6,000000
 11196;0;duolar tuplami 10tali 120,000
 11198;0;Steklanniy vaza Kichigi 40,000
 11201;0;Steklanniy vaza Kottasi 60,000
@@ -4894,7 +4894,7 @@
 11465;80000;Shkatulka No PU092 Narhi 80.000 15 sm ⬅️ 15 sm ⬆️ buyi 6,5 sm
 11466;85000;Shkatulka No A070 Narhi 85.000 20 sm ⬅️ 14,5 sm ⬆️ buyi 7 sm
 11467;0;Ballons Hamma rangli keldi 🎉 🎉 🎈 🎈 26.000
-11470;1300;TILLA KRASKALI OTLARIMIZ KELDI NOMER K-78-1 RAZMERI 62 CM NARXI 1300,000
+11470;1300000;TILLA KRASKALI OTLARIMIZ KELDI NOMER K-78-1 RAZMERI 62 CM NARXI 1300,000
 11471;110000;Sovgalar uz: Parfon guldon hitoy Narhi 110,000
 11474;0;Olloh muhammad tarelka chinni 110.000
 11487;0;Shu holati 130.000
@@ -5174,13 +5174,13 @@
 12210;0;Рахмат ака 😊 Нарсаларни оволдим, расмда курганимдан хам ало 🥰 . Доставкаларин хам тез ишледи 👍
 12213;0;Raxmat olvoldim dastafkani
 12214;0;Raxmat rosa chiroyli buldi sovğamiz ustozlarga
-12220;1150;32-9 Bronza ot Narhi 1150.000
-12222;1150;32-8 Bronza ot Narhi 1150.000
+12220;1150000;32-9 Bronza ot Narhi 1150.000
+12222;1150000;32-8 Bronza ot Narhi 1150.000
 12224;850000;32-4 Bronza fil balasi bilan Narhi 850.000
 12226;750000;32-2 Bronza fil Narhi 750.000
 12228;680000;32-3 Fil uta guzal ishlangan Narhi 680.000
 12230;630000;32-1 Bronza sher Narhi 630.000
-12243;1450;32-6 Bronza buqa kottasi Narhi 1450.000
+12243;1450000;32-6 Bronza buqa kottasi Narhi 1450.000
 12245;850000;32-5 Bronza buqa kichigi Narhi 850.000
 12247;850000;Uvlajnitel Narhi 850.000 Zaryatkali
 12249;850000;Uvlajnitel Narhi 850.000 Zaryatkali
@@ -5239,10 +5239,10 @@
 12378;0;Шамларни ҳидига гап йўқ. Боллар хонасига қўйиб қўйдик. Рахмат. Жуда тез етказдинглар махсулотларни. Сифати ҳам аъло 👍 👍
 12382;550000;Hey tech kartinalarimiz hitoy Razmeri 50×60 Narhi 550.000
 12384;500000;Hey tech kartinalarimiz hitoy Razmeri 40×60 Narhi 500.000 temir baget
-12385;1100;Hey tech kartinalarimiz hitoy Razmeri 60×120 3tali Narhi 1100.000
-12389;1350;Hey tech kartinalarimiz hitoy Razmeri 100×100 Narhi 1350.000
-12391;1300;Hey tech kartinalarimiz hitoy Razmeri 50×150 Narhi 1300.000
-12397;1000;Hey tech kartinalarimiz hitoy Razmeri 60×110 Narhi 1000.000 temir baget
+12385;1100000;Hey tech kartinalarimiz hitoy Razmeri 60×120 3tali Narhi 1100.000
+12389;1350000;Hey tech kartinalarimiz hitoy Razmeri 100×100 Narhi 1350.000
+12391;1300000;Hey tech kartinalarimiz hitoy Razmeri 50×150 Narhi 1300.000
+12397;1000000;Hey tech kartinalarimiz hitoy Razmeri 60×110 Narhi 1000.000 temir baget
 12398;650000;Hey tech kartinalarimiz hitoy Razmeri 60×120 Narhi 650.000 temir baget
 12401;600000;Hey tech kartinalarimiz hitoy Razmeri 40×120 Narhi 600.000
 12408;600000;Hey tech kartinalarimiz hitoy Razmeri 40×120 Narhi 600.000
@@ -5391,7 +5391,7 @@
 12827;30000;Hidli shagam 23-14 Narhi 30.000 Razmeri kotta
 12828;6000;Fosfor 34-3 Narhi 6000
 12829;10000;Fosfir oyli Narhi 10.000
-12830;8000;Fosfor 34-1 Narhi 8000 100tali
+12830;8000100;Fosfor 34-1 Narhi 8000 100tali
 12831;18000;Shar pastafka Narhi 18.000
 12832;20000;Shar nasos Narhi 20.000
 12833;6000;Tugulhan kun shapkalarimiz hitoy Narhi 6000
@@ -5438,7 +5438,7 @@
 12907;560000;Guzal lolali kampazitsamiz Narhi 560.000
 12909;560000;Guzal lolali kampazitsamiz Narhi 560.000
 12911;560000;Guzal lolali kampazitsamiz Narhi 560.000
-12913;1050;Turkiya gul Erini pulini joy joyiga ishlatadiganlar uchun uta sifatli chiroyli Narhi 1050.000 👍
+12913;1050000;Turkiya gul Erini pulini joy joyiga ishlatadiganlar uchun uta sifatli chiroyli Narhi 1050.000 👍
 12921;480000;Arhidiya eron vazada 4tali Narhi 480.000
 12923;480000;Arhidiya eron vazada 4tali Narhi 480.000
 12925;480000;Arhidiya eron vazada 4tali Narhi 480.000
@@ -5522,7 +5522,7 @@
 13165;23000;Shar patstafka Narhi 23000
 13167;13000;Heppiy falga Narhi 13.000
 13169;13000;Aylabyu falga Narhi 13.000
-13171;1150;Fervet apatat 8 tali Narhi 1150.000
+13171;1150000;Fervet apatat 8 tali Narhi 1150.000
 13174;80000;Svitilnik Hitec No A-2 Narhi 80.000 Zaryatkali
 13180;63000;Oyna diyotli 99-6 Narhi 63.000
 13181;63000;Oyna diyotli 31-13 Narhi 63.000
@@ -5533,7 +5533,7 @@
 13188;0;Klolik barglar zelenlar keldi
 13189;650000;Azon soat 5vaht azon chaqiradi bulutusli Narhi 650.000
 13190;600000;Azon soat 5vaht azon chaqiradi Narhi 600.000
-13191;1200;Azon soat 5vaht azon chaqiradi Narhi 1200.000 Kottasi
+13191;1200000;Azon soat 5vaht azon chaqiradi Narhi 1200.000 Kottasi
 13197;23000;Sertsa yonadi ramntika bop 6-22 narhi 23.000 6-21 narhi 17.000 6-20 narhi 14.000 6-19 narhi 12000
 13207;210000;Kiloli zelenlar barchasi Sovgalar olamida 1kg narhi 210.000
 13217;280000;Shu madeli Narhi 280.000 1kg
@@ -5586,14 +5586,14 @@
 13373;3500;Donali arzon meva 🍏 🍎 🍐 🍌 🍋 Narhi 3500
 13374;0;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi
 13377;140000;Kapalek gul yangicha kurinishda Narhi 140.000
-13381;1200;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
-13383;1200;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
-13385;1200;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
-13387;1200;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
+13381;1200000;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
+13383;1200000;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
+13385;1200000;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
+13387;1200000;Guzal turetiskiy pasonda ekilgan uyizi kurkiga kurk qusheygon gullarimiz Sovgalar olamidan harid qilishingiz mumkun 👍 Narhi 1200.000
 13392;20000;Majnuntol dekor Narhi 20.000
-13402;1150;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
-13404;1150;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
-13406;1150;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
+13402;1150000;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
+13404;1150000;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
+13406;1150000;Geliviy arxideya daraxt 🌴 😍 3xil rang sifati 👍 Bo'yi 1metr 📐 Arxideya va barglari sifatli va geliviy 🔥 Narhi 1150.000
 13409;0;Sovgalar olami dukonini jonli efirda kuzatishiz mumkun
 13411;0;34-1
 13419;0;34-6
@@ -5721,7 +5721,7 @@
 13810;55000;Batare shagam 5-6 Pochkada 24 ta Narxi: 55.000
 13814;40000;Batare shagam sertsa Pochkada 24ta Narxi: 40.000 arginal
 13817;45000;Batare shagam 5-2 Pochkada 24 ta Narxi:45.000
-13819;1250;Turkiya gul Narhi 1250.000
+13819;1250000;Turkiya gul Narhi 1250.000
 13825;0;Kilolik zelenlar
 13830;0;Siladan ogan gullarimdan onajonmga yasab berdmm Gurpamga ham quygandm zakazlani qaren endii ☺️ ☺️ ☺️
 13833;4000;Gullar uchun chiroq 2metrli Narhi 4.000
@@ -5821,13 +5821,13 @@
 14204;130000;Girilandya chiroq Narhi 130.000 50metr Narhi 200.000 100metr 7hil rangi bor
 14208;0;Gullar uchun kotta rahmat! Klentlardan foto surat
 14209;950000;Kampazitsa chiroq 10tali hitoy Narhi 950.000
-14211;1050;Kampazitsa chiroq 12tali hitoy Narhi 1050.000
+14211;1050000;Kampazitsa chiroq 12tali hitoy Narhi 1050.000
 14223;50000;Disko tagiyam yonadi Madel A-6 Narhi 50.000
 14227;78000;Disko bulutusli zaryatkali svetsizam ishleydi Madel A-7 Narhi 78.000
 14230;0;disko bulutus fkeshkali keldi 65.000 sovgalar olamida Bizdegi diskolar aylanadi 2ta Kalonkali arginal kottasi
 14234;100000;Disko bulutusli lazirli 5hil rangda yonadi sifat olov Narhi 100.000
 14249;320000;Uvlajnitil eng sungi madeli Narhi 320.000
-14253;2200;Hayvonlardi qiroli sher sifati zur padarkaga juda chiroyli sovga Narhi 2200.000
+14253;2200000;Hayvonlardi qiroli sher sifati zur padarkaga juda chiroyli sovga Narhi 2200.000
 14257;54000;Bakal 2tali Narhi 54.000
 14267;54000;Bakal 2ta bakal 2ta tarelka 2ta sodiq Narhi 54.000
 14271;32000;Bakal 1tali tarelka qoshiqchali Narhi 32.000
@@ -5879,9 +5879,9 @@
 14413;0;Рахмат сизлардан олгандим росса зур нарсекан грилянд парда илганимда хам расмини ташлаб юбораман ишларинга ривож бозоризи берсин Klentlardan foto vidyo 👍
 14417;0;Sovgalar olamidan olingan narsalardan foto vidyolar 👍🏻
 14420;45000;Shar 100 PCS I love you ❤️ 12 dyumli Narhi 45.000 pachkasi Donasi 600 sum
-14422;2450;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 2450.000 14tali Rolikli
-14423;1850;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 1850.000 9tali Rolikli
-14424;1050;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 1050.000 5tali Rolikli
+14422;2450000;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 2450.000 14tali Rolikli
+14423;1850000;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 1850.000 9tali Rolikli
+14424;1050000;Gul padstafka zamonaviy kurinishda uyizi kurkiga kurk qushadi sifat alo Narhi 1050.000 5tali Rolikli
 14428;0;VAAAAVVV 🤩 🤩 🤩 Zōr grupaaaa topdim 🥰 tezdan qushilvolilaaaar 👇 https://t.me/Muniba_Hijab https://t.me/Muniba_Hijab https://t.me/Muniba_Hijab ✅ Detskiy kiyimlaar ✅ Ayollar uchun liboslar ✅ Erkaklar uchun kiyimlar Eng zōr 
 14435;640000;Nomer K-9-6 Bo'yiga 56 cm Eniga 46 cm Kamen Svitilnik Narhi 640.000
 14437;520000;Nomer K-6-4 Bo'yiga 37 cm Eniga. 64 Kamen Svetilnik Narhi 520.000
@@ -6064,31 +6064,31 @@
 14919;0;15-4 Hidli sham 18.000
 14921;0;15-3 Hidli sham 18.000
 14923;0;15-2 Hidli sham 28.000
-14932;2500;Eron soat Narhi 2500.000
-14934;3700;Eron soat Narhi 3700.000
-14935;2900;Eron soat Narhi 2900.000
+14932;2500000;Eron soat Narhi 2500.000
+14934;3700000;Eron soat Narhi 3700.000
+14935;2900000;Eron soat Narhi 2900.000
 14948;0;Ассаламу алейкум Яхшимисиз катта рахмат олдим сифатига гап юк 👍
 14952;0;Assalomu alekum mana slardan ogan savat gul zelinlardan bo'ket 😊 Klentlardan
 14955;0;Ассалом аликум яхшимисиз ? Доставкани олволдим коттакон рахмад савдоингизни баракасини берсин 🤲
 14958;0;Klentlardan foto shop 👍
 14959;0;Turkiya gulimiz 580.000
-14962;1650;Maymun zotli sifat 👍 6-29 Narhi 1650.000
-14964;1950;Gepart 6-26 Narhi 1950.000
+14962;1650000;Maymun zotli sifat 👍 6-29 Narhi 1650.000
+14964;1950000;Gepart 6-26 Narhi 1950.000
 14971;850000;Lebet Oq qush jupi 12-7 Narhi 850.000
 14976;900000;Tuya tilla 6-4 Narhi 900.000
-14980;1250;Tilla ot 6-6 Narhi 1250.000
+14980;1250000;Tilla ot 6-6 Narhi 1250.000
 14982;680000;Kiyik uta guzal 6-32 Narhi 680.000
 14984;950000;Rameyo va juletta 6-10 Narhi 950.000
-14988;1200;Jirafa balali 6-31 Narhi 1200.000
-14991;2050;Jirafa balali 6-30 Narhi 2050.000
-14994;1250;Kirakadil 6-19 Narhi 1250.000
-14998;1250;Oltin baliq 6-15 Narhi 1250.000
-15000;1250;Oltin baliq 6-14 Narhi 1250.000
-15004;1250;Oltin baliq balali 6-13 Narhi 1250.000
-15006;1250;Bironza ot 6-6 Narhi 1250.000
-15008;1250;Kirakadil 6-18 Narhi 1250.000
-15015;3800;Tilla ot 6-20 Narhi 3800.000
-15018;2700;Qirol sher 6-28 Narhi 2700.000
+14988;1200000;Jirafa balali 6-31 Narhi 1200.000
+14991;2050000;Jirafa balali 6-30 Narhi 2050.000
+14994;1250000;Kirakadil 6-19 Narhi 1250.000
+14998;1250000;Oltin baliq 6-15 Narhi 1250.000
+15000;1250000;Oltin baliq 6-14 Narhi 1250.000
+15004;1250000;Oltin baliq balali 6-13 Narhi 1250.000
+15006;1250000;Bironza ot 6-6 Narhi 1250.000
+15008;1250000;Kirakadil 6-18 Narhi 1250.000
+15015;3800000;Tilla ot 6-20 Narhi 3800.000
+15018;2700000;Qirol sher 6-28 Narhi 2700.000
 15021;0;Kashelo'k : 20.000so'm Sifati a'lo xitoy tovari
 15029;0;Jenski partmanlar 20.000
 15036;0;Mujskoy partman 20.000
@@ -6166,9 +6166,9 @@
 15195;90000;Tarnado 31-3 Narhi 90.000
 15200;100000;Tarnado 31-6 Narhi 100.000
 15202;105000;Tarnado 31-7 Narhi 105.000
-15205;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
-15208;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
-15209;1400;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
+15205;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
+15208;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
+15209;1400000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
 15213;310000;Pat svitilnik 50-3 Narhi 310.000 tagiyam yonadi
 15216;310000;Pat svitilnik 50-2 Narhi 310.000
 15219;220000;Kosmanaft 30-1 Narhi 220000 ❌ Narhi 150,000 ✅ Skidka
@@ -6595,9 +6595,9 @@
 16261;0;Kottasi 55.000 Temir kapilka
 16262;0;Arganeyzir yoni bilan 33 170.000
 16267;0;Arganeyzir 40.000
-16284;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
-16287;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
-16288;1400;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
+16284;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
+16287;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
+16288;1400000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
 16291;310000;Pat svitilnik 50-3 Narhi 310.000 tagiyam yonadi
 16294;310000;Pat svitilnik 50-2 Narhi 310.000
 16297;0;alfajir temir remishok arginar garantyali 95$
@@ -6982,9 +6982,9 @@
 17297;90000;Tarnado 31-3 Narhi 90.000
 17302;100000;Tarnado 31-6 Narhi 100.000
 17304;105000;Tarnado 31-7 Narhi 105.000
-17307;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
-17310;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
-17311;1400;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
+17307;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
+17310;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1800.000
+17311;1400000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1400.000
 17314;310000;Pat svitilnik 50-3 Narhi 310.000 tagiyam yonadi
 17317;310000;Pat svitilnik 50-2 Narhi 310.000
 17320;220000;Kosmanaft 30-1 Narhi 220000
@@ -7272,13 +7272,13 @@
 18106;0;Eron kartina (gilam) Ichki razmer 65x45 Tashqi razmer 97x77 Narxi tushdi 650,000
 18112;0;Eron kartina (gilamli) Ichki razmer:43x65 Tashqi razmer:66x85 Optom.580,000
 18116;0;Eron kartina (ichi gilam) Ichki razmer 95x45 Tashqi razmer 77x127 Narxi tushdi 850,000
-18119;2950;Eron gilobus barli Balandligi 80sm Eni 50sm Bòyi 95sm Narhi 2950,000
-18122;2450;Eron Gilobus barli Balandligi 110sm Gilobus 48sm x48sm Narhi 2450,000
-18124;2450;Eron Gilobus barli Balandligi 110sm Gilobus 48sm x48sm Narhi 2450,000
-18126;2950;Eron Gilobus Balandligi 115sm Gilobus 48sm x48sm Narhi 2950,000
-18129;2950;Eron Gilobus ( telefonli ishlaydi ) Balandligi 110sm Gilobus 48sm x48sm Narhi 2950,000
-18133;2950;Eron Gilobus ( telefonli ishlaydi ) Balandligi 110sm Gilobus 48sm x48sm Narhi 2950,000 Telfoni ishleydi
-18135;3450;Eron:Grammafon ( ishlaydi ) Pilastinka Feleshka Bulutis USB Balandligi 160sm Bòyi 65sm Eni 45 sm Narhi 3450,000
+18119;2950000;Eron gilobus barli Balandligi 80sm Eni 50sm Bòyi 95sm Narhi 2950,000
+18122;2450000;Eron Gilobus barli Balandligi 110sm Gilobus 48sm x48sm Narhi 2450,000
+18124;2450000;Eron Gilobus barli Balandligi 110sm Gilobus 48sm x48sm Narhi 2450,000
+18126;2950000;Eron Gilobus Balandligi 115sm Gilobus 48sm x48sm Narhi 2950,000
+18129;2950000;Eron Gilobus ( telefonli ishlaydi ) Balandligi 110sm Gilobus 48sm x48sm Narhi 2950,000
+18133;2950000;Eron Gilobus ( telefonli ishlaydi ) Balandligi 110sm Gilobus 48sm x48sm Narhi 2950,000 Telfoni ishleydi
+18135;3450000;Eron:Grammafon ( ishlaydi ) Pilastinka Feleshka Bulutis USB Balandligi 160sm Bòyi 65sm Eni 45 sm Narhi 3450,000
 18140;90000;Elektron Soat va budilnik proektr No AA-58 (8013) Narhi 90,000 Rangi ozgaradi
 18143;85000;Elektron Soat va budilnik proektr No AA-54 (8013) Narhi 85,000 Rangi ozgaradi
 18145;75000;Oynali Elektroniy soat Yorug’likni baland past qilish Budilnik sistemasi + Usb kabel No_59-6 Narxi: 75,000
@@ -7405,7 +7405,7 @@
 18582;180000;Guzal kampazitsamiz Narhi 180,000
 18584;240000;Guzal kampazitsamiz Narhi 240,000
 18590;100000;Guzal kampazitsamiz Narhi 100,000 30sm
-18600;2700;Qirol sher 6-28 Narhi 2700.000
+18600;2700000;Qirol sher 6-28 Narhi 2700.000
 18606;220000;Osma dekor 😍 Razmeri 1×3 Narhi 220,000
 18607;0;D82-8 gul vaza + svetilnik 😍 170,000 so'm gina 👍 ✅
 18611;70000;MAKIYAJ UCHUN LAMPALAR KELDI AYOLLARIMIZ OYNADA GO'ZAL KO'RINISHNI XOXLASHADI. ❤️ ENDI YANA XAM GO'ZAL KORINISHNI XOXLAGANLAR UCHUN LAMPALAR KELDI ✅ XOXLAGAN JOYGA 👍 O'RNATSANGIZ BO'LADI 😍 NARHI 70,000 ✅ 220v ⚡️ 3metrli 
@@ -7629,7 +7629,7 @@
 19418;8000;Patnos Narhi 8,000 🔥 Munaqasi bumagan ovolilar ✅
 19423;40000;Sovgalar olami jamoasi falga yurekchalardi ❤️ Gelviy gazda ishirishdi boshlashdi 🔥 Kimga shundey ramantika ❤️ qiziq bulsa Bemalol mirojat qiloraslar 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 💯 Narhi 40,000 falga donasi Narhi 15,000 sh
 19424;430000;100*100 sm Dekor Narhi 430,000
-19427;1500;78-9 Bo'yi : 80 sm Narxi : 1500,000 🔥
+19427;1500000;78-9 Bo'yi : 80 sm Narxi : 1500,000 🔥
 19431;230000;48-22 Narxi : 230,000 🔥 shisha
 19433;250000;48-21 Narxi : 250,000 🔥 shisha
 19435;350000;29-90 Narxi : 350,000 🔥
@@ -7687,7 +7687,7 @@
 19646;25000;Decor tavoq 👍 Sifati A’lo ✅ Narxi :25.000-15% 💣
 19647;90000;Decor tavoq ✅ Sifati A’lo 👍 Narxi 90.000-15% 💣
 19648;450000;Fudbol ishqibozlari uchun tavoqlar ✅ Sifati A’lo 👍 Narxi 450.000 -15% 💣
-19651;1850;Milliy idish nabor ✅ Sifati A’lo 👍 Narxi: 1850.000 -15% 💣
+19651;1850000;Milliy idish nabor ✅ Sifati A’lo 👍 Narxi: 1850.000 -15% 💣
 19654;1600000;Milliy Vaza ✅ Sifati A’lo 👍 Narxi: 1.600.000-15%
 19656;1300000;Milliy Vaza ✅ Sifati A’lo 👍 Narxi:1.300.000-15% 💣
 19657;40000;Nasriddin Afandi Kampiri bilan 👴🏻 👵🏻 Sifati A’lo ✅ Narxi:40.000-15% 💣
@@ -7705,7 +7705,7 @@
 19685;65000;Kiristal sivitilnik suviner Eng sungi madel 😍 Narhi 65,000 ✅ kottasi
 19697;100000;Om shanti tojli Muzikali 😍 Narhi 100,000 kottasi
 19707;60000;Om shanti tojli Muzikali 😍 Narhi 60,000 kichigi
-19715;2450;Eng sungi madel daraht sivitilnik Dekarativnik manzara 😍 Buyi 180sm Narhi 2450,000 👍 ✅
+19715;2450000;Eng sungi madel daraht sivitilnik Dekarativnik manzara 😍 Buyi 180sm Narhi 2450,000 👍 ✅
 19723;0;Guzal kurinishdagi uyizi kurkiga kurk qushadigan ajoyib gullarimiz 😍 😍 😍 Guli 1000,000 Padstafka 400,000
 19728;0;Daraht kurinishida guzal ollohni 😍 99imsi tishirilgan akrel kartinamiz Razmer 120*80 Nerhi 1200,000 Dastafka uzbekiston buylab bepul ✅
 19734;0;Uzbekiston gerbi tushurilgan akrel kartinamiz 😍 Razmer 80*80 Nerhi 600,000 Uzbekiston buylab dastafkasi bepul ✅ Kotta bollar sovgasi
@@ -7750,7 +7750,7 @@
 19887;310000;Globus temirli No 43-1 Narxi 310,000
 19888;600000;Reaktivniy samolyot temirli No 43-7 Narxi 600,000
 19890;450000;Reaktivniy samolyot temirli No 43-8 Narxi 450,000
-19892;1150;Kema bronza No 43-12 Narxi 1150,000
+19892;1150000;Kema bronza No 43-12 Narxi 1150,000
 19895;750000;Kema bronza No 43-13 Narxi 750,000
 19897;320000;Statuetka No 44-17 Narxi 320,000
 19899;0;Shishali statuetka No 48-2 Narxi
@@ -7789,21 +7789,21 @@
 20065;120000;Igrushka uzgachasi N 32-2 Narhi 120,000
 20071;120000;Igrushka uzgachasi N 32-2 Narhi 120,000
 20081;65000;Igruwkali muwu No 2-13 Narxi 65,000
-20155;1300;Sovgalar uz: Uvlajnitil uy ofeslar uchun J46 Narhi 1300,000
+20155;1300000;Sovgalar uz: Uvlajnitil uy ofeslar uchun J46 Narhi 1300,000
 20160;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J26 Narhi 850,000
-20163;1300;Sovgalar uz: Uvlajnitil uy ofeslat uchun J19 Narhi 1300,000
-20169;1300;Sovgalar uz: Uvlajnitil uy ofeslat uchun H600 Narhi 1300,000
-20171;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
-20174;2300;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
+20163;1300000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J19 Narhi 1300,000
+20169;1300000;Sovgalar uz: Uvlajnitil uy ofeslat uchun H600 Narhi 1300,000
+20171;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
+20174;2300000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
 20179;950000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 832 Narhi 950,000
 20184;850000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 830 Narhi 850,000
-20187;1650;Sovgalar uz: Uvlajnitil uy ofeslat uchun 001 Narhi 1650,000
+20187;1650000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 001 Narhi 1650,000
 20191;950000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J16 Narhi 950,000
 20194;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 2105 Narhi 850,000
 20199;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 2303 Narhi 850,000
 20204;950000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 56 Narhi 950,000
-20206;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
-20211;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
+20206;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
+20211;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
 20217;150000;Vaza (boyi 28 sm) No 45-18 Narxi 150,000
 20220;150000;Vaza (boyi 28 sm) No 45-19 Narxi 150,000
 20223;150000;Vaza (boyi 32 sm) No 45-20 Narxi 150,000
@@ -7812,11 +7812,11 @@
 20232;180000;Vaza (boyi 28 sm) No 45-23 Narxi 180,000
 20235;180000;Vaza (boyi 28 sm) No 45-24 Narxi 180,000
 20238;180000;Vaza (boyi 28 sm) No 45-25 Narxi 180,000
-20265;1200;Dekor daraht sifat 🔥 Razmeri 150sm Narhi 1200,000 ✅
-20266;1150;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1150,000 ✅
-20267;1100;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1100,000 ✅
-20268;1100;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1100,000 ✅
-20269;1150;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1150,000 ✅
+20265;1200000;Dekor daraht sifat 🔥 Razmeri 150sm Narhi 1200,000 ✅
+20266;1150000;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1150,000 ✅
+20267;1100000;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1100,000 ✅
+20268;1100000;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1100,000 ✅
+20269;1150000;Dekor daraht sifat 🔥 Razmeri 120sm Narhi 1150,000 ✅
 20274;260000;Shishali statuetka No 48-1 Narxi 260,000
 20276;230000;Shishali statuetka No 44-3 Narxi 230,000
 20278;350000;Shishali statuetka No 44-15 Narxi 350,000
@@ -7828,7 +7828,7 @@
 20289;410000;Shishali statuetka No 48-2 Narxi 410,000
 20291;320000;Statuetka No 44-17 Narxi 320,000
 20293;750000;Kema No 43-13 Narxi 750,000
-20295;1150;Kema No 43-12 Narxi 1150,000
+20295;1150000;Kema No 43-12 Narxi 1150,000
 20298;450000;Reaktivniy samolyot temirli No 43-8 Narxi 450,000
 20300;600000;Reaktivniy samolyot temirli No 43-7 Narxi 600,000
 20302;310000;Globus temirli No 43-1 Narxi 310,000
@@ -7875,12 +7875,12 @@
 20403;570000;Soat No 54-19 Narxi 570,000
 20406;860000;Soat No 54-16 Narxi 860,000
 20409;690000;Soat No 54-7 Narxi 690,000
-20412;1100;Soat No 54-6 Narxi 1100,000
-20415;1600;Soat temirli (boyi 60 sm 🔥 ) No 54-9 Narxi 1600,000
-20419;1600;Soat temirli (boyi 60 sm 🔥 ) No 54-8 Narxi 1600,000
+20412;1100000;Soat No 54-6 Narxi 1100,000
+20415;1600000;Soat temirli (boyi 60 sm 🔥 ) No 54-9 Narxi 1600,000
+20419;1600000;Soat temirli (boyi 60 sm 🔥 ) No 54-8 Narxi 1600,000
 20423;620000;Shamdon shishali (boyi 30 sm)soatlani oldiga komplekt qb qoysa boladi No 54-32 Narxi 620,000
 20426;470000;Shamdon temirli (boyi 25 sm)soatlani oldiga komplekt qb qoysa boladi No 54-30 Narxi 470,000
-20429;1480;Soat shamdoni bilan 🔥 No 45-13 (45-14) Narxi 1480,000
+20429;1480000;Soat shamdoni bilan 🔥 No 45-13 (45-14) Narxi 1480,000
 20432;450000;statuetka No 44-13 Narxi 450,000
 20433;620000;Shamdon zamonaviy temir 🔥 N 54-32 Narhi 620,000 Kottasi
 20434;320000;statuetka No 48-3 Narxi 320,000
@@ -7902,7 +7902,7 @@
 20472;240000;Organayzer 2 etaj (oq,qora) No 9-7 Narxi 240,000
 20476;280000;Organayzer 3 etaj (oq,qora) No 9-1 Narxi 280,000
 20480;320000;Organayzer 3 etaj (oq,qora) No 9-2 Narxi 320,000
-20484;1450;Uta guzal ❤️ Narhi 1450,000
+20484;1450000;Uta guzal ❤️ Narhi 1450,000
 20488;3000;Rangi : Sariq, zangor pushti kuk aralash Narxi : 3,000 3metrli
 20493;85000;Dekor daraxt 🌿 Bo'yi 90sm 📏 Dekor uchun va xona,kafe va ofis bezaklari uchun ajoyib tanlov. 💯 Narhi 85,000
 20495;9000;Gullar va hadiyalar uchun maxsus paketlar. 🛍 Razmer 21*13*10 sm 📏 5-xil rang sifati. 👍 Narhi 9,000
@@ -8001,7 +8001,7 @@
 20815;0;https://www.instagram.com/sovgalar_olami_kokand?igsh=bDlqd2FhbDE2dGlw Endi bizni Instagramda ham yangi kelgan va barcha tavarlarimizni narxlari bilan ko'rishingiz mumkin kirib lake ❤️ kament qoldirib ketamiz Dokon yangi 
 20816;0;Совға учун рахмат 👍
 20818;950000;Daraht atirgil Narhi 950,000 😍
-20820;1200;Daraht gul Narhi 1200,000 😍
+20820;1200000;Daraht gul Narhi 1200,000 😍
 20829;10000;Ponpon Narhi 10,000 25sm Narhi 12,000 30sm Narhi 14,000 35sm
 20837;17000;Parashut Narhi 17,000 😍
 20847;10000;Ponpon Narhi 10,000 25sm Narhi 12,000 30sm Narhi 14,000 35sm
@@ -8019,7 +8019,7 @@
 20880;58000;Oyna Narhi 58,000 ❤️
 20882;58000;Oyna Narhi 58,000 ❤️
 20887;19000;Urik guli 😍 Arginali Narhi 19,000
-20896;1380;Urik daraht Buyi 1,80sm Narhi 1380,000
+20896;1380000;Urik daraht Buyi 1,80sm Narhi 1380,000
 20914;0;Mayda lola 🌷 Barglari to'q varianti ✔️ Nathi 10,000
 20915;160000;Gul patstafka Karobka N. 11 11.1 Uzunligi 50sm 44sm Narhi 160,000 44sm Narhi 175,000. 50sm
 20917;175000;Gul patstafka Karobka N 9 9.1 Uzunligi 38sm 45sm Narhi 175,000 38sm Narhi 190,000 45sm
@@ -8103,7 +8103,7 @@
 21171;52000;SVITILNIK STULCHIKLI YANGICHASI NOMER 2-6 Narhi 52,000
 21179;45000;SVITILNIK NOMER Narhi 45,000
 21181;15000;Tabletka sham 50sht Narhi 15,000
-21188;1250;Fervet aparat 8tali Narhi 1250,000
+21188;1250000;Fervet aparat 8tali Narhi 1250,000
 21194;50000;Gabilin kartina matiryalli ✅ Razmeri 40/30sm Narhi 50,000
 21198;120000;Gabilin kartina matiryalli ✅ Razmeri 40/60sm Narhi 120,000 zarli Narhi 110,000 zarsiz 15 hili bor
 21204;155000;Gabilin kartina matiryalli ✅ Razmeri 40/80sm Narhi 155,000 zarli Narhi 145,,000 zarsiz 15 hili bor
@@ -8125,12 +8125,12 @@
 21244;550000;1*1 dekor zelin N. 1x1-1 Narhi 550,000
 21245;480000;1*1 metr dekor zelin N.1x1-2 Narhi 480,000
 21246;0;Gulli daraxt 🌺 🌸 Dar-2 Balandligi 210sm 📐 1450,000
-21247;1650;Palma daraxt kotta 🌴 Balandligi 210sm 📐 Narhi 1650,000
-21248;1400;Palma daraxt 🌴 Dar-8 Balandligi 140sm 📐 Narhi 1400,000
+21247;1650000;Palma daraxt kotta 🌴 Balandligi 210sm 📐 Narhi 1650,000
+21248;1400000;Palma daraxt 🌴 Dar-8 Balandligi 140sm 📐 Narhi 1400,000
 21252;850000;Arxideya daraxt 🌺 Balandligi 150sm 📐 1-ta gullik ❗️ Narhi 850,000
-21253;1200;Arxideya daraxt 🌺 Dar -7 Balandligi 165sm 📐 3ta gullik ❗️ Narhi 1200,000
+21253;1200000;Arxideya daraxt 🌺 Dar -7 Balandligi 165sm 📐 3ta gullik ❗️ Narhi 1200,000
 21254;0;Bizda navbatdagi yangilik. 🔥 🔥 🔥 Ko'plab mijozlarimiz talab va istaklariga binoan endi dekorativniy toshlar sotuvimizda. ✔️ Nathi 20,000 1kg
-21258;1100;Banbuk daraxt kotta 🌴 Balandligi 210sm 📐 Narhi 1100,000
+21258;1100000;Banbuk daraxt kotta 🌴 Balandligi 210sm 📐 Narhi 1100,000
 21259;0;eshani keldi kottasi eshiklarga ilgani zur 42000
 21262;0;Adnarazvi geli gaz balonimiz keldi Shoshilin soni chegaralangan 9dium shardan 100ta uchiriw un moljalangan geli gaz Narxi 💣 💣 💣 💣 650,000min som
 21264;65000;Arganeyzir jupi 43-6 Narhi 65.000 2tasi 👍 👍
@@ -8198,25 +8198,25 @@
 21444;860000;NOMER S-22-9 RAZMER 120×60 Narhi 860,000 68$
 21445;880000;NOMER S-22-10 RAZMER 121×60 YONBOSH OSIB QO'YSAYAM BOLADI Narhi 880,000 70$
 21446;910000;NOMER S-22-11 RAZMER 109×100 Narhi 910,000 72$
-21447;2990;S-22-12A S-22-12B OYNA PADSTAVKA KOMPLEKT Narhi 2990,000 236$
-21448;2260;S-22-13A S-22-14B OYNA PADSTAVKA KOMPLEKT KOTTASI Narhi 2260,000 178$
-21450;1900;S-22-13B S-22-14A OYNA PADSTAVKA KOMPLEKT KICHKINASI Narhi 1900,000 150$
-21452;2200;S-22-15A S-22-16A OYNA PADSTAVKA KOMPLEKT KOTTASI Narhi 2200,000 175$
-21454;1900;S-22-15B S-22-16B OYNA PADSTAVKA KOMPLEKT KICHKINASI Narhi 1900,000 150$
-21456;1750;NOMER S-22-17 KOMPLEKT Narhi 1750,000 139$
-21457;1400;NOMER S-22-18 KOMPLEKT Narhi 1400,000 112$
-21458;1480;NOMER S-22-19 KOMPLEKT Narhi 1480,000 117$
-21459;1730;NOMER S-22-20 KOMPLEKT Narhi 1730,000 136$
-21460;1350;NOMER S-22-21 KOMPLEKT Narhi 1350,000 107$
-21461;1480;NOMER S-22-22 Narhi 1480,000 117$
-21463;1480;NOMER S-22-23 Narhi 1480,000 117$
-21464;1820;S-22-26 130 cm narhi S-22-27 170 cm narhi Narhi 1820,000 /143$ Narhi 1950,000/ 154$
-21470;2300;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-4 Narhi 2300,000 181$
-21471;2300;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-3 Narhi 2300,000 181$
-21472;2300;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 2300,000 181$
-21473;3100;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-14 Narhi 3100,000 244$
-21474;2250;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 2250,000 177$
-21476;2300;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 2300,000 181$
+21447;2990000236;S-22-12A S-22-12B OYNA PADSTAVKA KOMPLEKT Narhi 2990,000 236$
+21448;2260000178;S-22-13A S-22-14B OYNA PADSTAVKA KOMPLEKT KOTTASI Narhi 2260,000 178$
+21450;1900000150;S-22-13B S-22-14A OYNA PADSTAVKA KOMPLEKT KICHKINASI Narhi 1900,000 150$
+21452;2200000175;S-22-15A S-22-16A OYNA PADSTAVKA KOMPLEKT KOTTASI Narhi 2200,000 175$
+21454;1900000150;S-22-15B S-22-16B OYNA PADSTAVKA KOMPLEKT KICHKINASI Narhi 1900,000 150$
+21456;1750000139;NOMER S-22-17 KOMPLEKT Narhi 1750,000 139$
+21457;1400000112;NOMER S-22-18 KOMPLEKT Narhi 1400,000 112$
+21458;1480000117;NOMER S-22-19 KOMPLEKT Narhi 1480,000 117$
+21459;1730000136;NOMER S-22-20 KOMPLEKT Narhi 1730,000 136$
+21460;1350000107;NOMER S-22-21 KOMPLEKT Narhi 1350,000 107$
+21461;1480000117;NOMER S-22-22 Narhi 1480,000 117$
+21463;1480000117;NOMER S-22-23 Narhi 1480,000 117$
+21464;1820000;S-22-26 130 cm narhi S-22-27 170 cm narhi Narhi 1820,000 /143$ Narhi 1950,000/ 154$
+21470;2300000181;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-4 Narhi 2300,000 181$
+21471;2300000181;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-3 Narhi 2300,000 181$
+21472;2300000181;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 2300,000 181$
+21473;3100000244;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-14 Narhi 3100,000 244$
+21474;2250000177;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 2250,000 177$
+21476;2300000181;Mehmonhona retarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 2300,000 181$
 21478;9000;Plasmas qirra kichik Bo'yi 8 sm Narhi 9,000
 21479;13000;Plasmas vaza Bo'yi 20 sm Narhi 13,000
 21480;11000;Plasmas vaza qirra Bo'yi 17 sm Narhi 11,000
@@ -8244,7 +8244,7 @@
 21565;38000;Gelviy gul sifat 🔥 NARHI 38,000 vetkasi ✅
 21568;90000;Svitilnik Kalonka lazerli No A-11 Narhi 90,000 Pultli
 21573;0;Olim dustlari bilan 😂
-21574;2990;S-22-12A S-22-12B OYNA PADSTAVKA KOMPLEKT Narhi 2990,000 236$
+21574;2990000236;S-22-12A S-22-12B OYNA PADSTAVKA KOMPLEKT Narhi 2990,000 236$
 21575;65000;: bo’yin uchun yostiq oling 👍 👍 👍 👍 👍 👍 👍 👍 👍 👍 Narhi 65,000
 21579;0;Klentimizdan guzal foto surat 👍 Nasib qisin ✅
 21582;0;Guzal gipsafila guli vazasi 250,000
@@ -8267,7 +8267,7 @@
 21655;0;Hi-tech foto ramka Guldoni bilan No_36-8 80000
 21657;0;Hi-tech foto ramka Ozgaruvchan No_36-9 62000
 21660;0;Hi-tech foto ramka Guldoni bilan No_36-10 75000
-21670;1450;Dekor darahtimiz qul ishi Sifat siz uylagandan zur 🔥 Razmeri 1.70 sm Narhi 1450,000
+21670;1450000;Dekor darahtimiz qul ishi Sifat siz uylagandan zur 🔥 Razmeri 1.70 sm Narhi 1450,000
 21673;68000;Miyahki rugzeklarimiz sifati uta zur Hitoy mahsuloti Narhi 68,000
 21675;50000;Miyahki rugzeklarimiz sifati uta zur Hitoy mahsuloti Narhi 50,000
 21678;75000;Miyahki rugzeklarimiz sifati uta zur Hitoy mahsuloti Narhi 75,000
@@ -8482,8 +8482,8 @@
 22218;0;AZAN WATCH kampanyasidan ajoyib 😍 qulsoat barcha funksiyalari bor ✅ 5vaht signal isim yoziladi sifati zur ✅ Funksiyasi al-fajr bilan birhil 😱 Endilikda barcha ayollarimizda shundey qulsoatlar bulishi kerek 🥰 Narhiga kese
 22220;0;Oshxona va ho’vlidagi so’rilarni bezatish uchun zo’r tanlov Suniy uzumlar. 🍇 4-xil razmerda sotuvimizda mavjud. 🔥 2xil kichik razmerda qo’shimchasiga magnit xam bor. 😉 Kotta. 28,000 Sredni. 13,000 Urtacha 10,000 magnit K
 22223;0;Raxmat ovoldim sifatiga gap yoq juda yoqdi 👍
-22227;1550;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
-22228;1550;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
+22227;1550000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
+22228;1550000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
 22229;200000;Saodat asri kitobimiz keldi arginal Rangi 4 hil Narhi 200.000
 22233;75000;quron kitob uzbekcha tafsiri abdulaziz mansur Narhi 75,000
 22239;65000;Mashhur suralar fazilati kitob keldi Rangi 6 hil Narhi 65,000
@@ -8597,21 +8597,21 @@
 22635;45000;Shar postavka 🎈 Size 155 sm ✨ No_31-2 Narhi 45.000 ✔️
 22637;40000;Shar postavka 🎈 Size 125 sm ✨ No_ 31-1 Narhi 40.000 ✔️
 22639;0;Nebesniy shar 🎈
-22646;1300;Sovgalar uz: Uvlajnitil uy ofeslar uchun J46 Narhi 1300,000
+22646;1300000;Sovgalar uz: Uvlajnitil uy ofeslar uchun J46 Narhi 1300,000
 22651;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J26 Narhi 850,000
-22654;1300;Sovgalar uz: Uvlajnitil uy ofeslat uchun J19 Narhi 1300,000
-22660;1300;Sovgalar uz: Uvlajnitil uy ofeslat uchun H600 Narhi 1300,000
-22662;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
-22665;2300;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
+22654;1300000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J19 Narhi 1300,000
+22660;1300000;Sovgalar uz: Uvlajnitil uy ofeslat uchun H600 Narhi 1300,000
+22662;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
+22665;2300000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
 22670;950000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 832 Narhi 950,000
 22673;850000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 830 Narhi 850,000
-22676;1650;Sovgalar uz: Uvlajnitil uy ofeslat uchun 001 Narhi 1650,000
+22676;1650000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 001 Narhi 1650,000
 22680;950000;Sovgalar uz: Uvlajnitil uy ofeslat uchun J16 Narhi 950,000
 22683;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 2105 Narhi 850,000
 22688;850000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 2303 Narhi 850,000
 22693;950000;Sovgalar uz: Uvlajnitil uy ofeslat uchun 56 Narhi 950,000
-22695;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
-22700;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
+22695;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
+22700;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
 22705;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
 22709;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
 22713;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
@@ -8657,7 +8657,7 @@
 22815;290000;Guzal kampazitsa gulimiz Razmeri 40sm Narhi 290.000 😍
 22816;300000;Guzal kampazitsa gulimiz Razmeri 45sm Narhi 300.000 😍
 22817;960000;Guzal kampazitsa gulimiz Razmeri 90sm Narhi 960.000 😍
-22820;1280;Gizal kampazitsa gulimiz Razeri 110sm Narhi 1280.000 😍
+22820;1280000;Gizal kampazitsa gulimiz Razeri 110sm Narhi 1280.000 😍
 22821;0;Tez va sifatli dostavka uchun katta raxmat sog' bo'lilar. Savdolaringni barakasini bersin 🤲 Bizni xursand qiliwdan charchamanglar.
 22822;38000;Oyna lupali (oq,rozoviy) No 26-2 Narxi 38,000
 22824;50000;Oyna lupali (oq,rozoviy ) No 26-7 Narxi 50,000
@@ -8843,8 +8843,8 @@
 23402;38000;Gul svetilnik No 24-6 Narhi 38,000
 23404;170000;suniy kaktus gullar N 8-5 narhi 170,000 😍
 23407;145000;suniy kaktus gullar N 8-6 narhi 145,000 😍
-23408;1450;arhidiya arginal hitoy 😍 kuzasi chinni 👍 N 3-1-3-4 NARHI 1450.000 buyi 60sm
-23410;1100;arhidiya arginal hitoy 😍 kuzasi chinni 👍 N 3-1-3-4 NARHI 1100.000 buyi 60sm
+23408;1450000;arhidiya arginal hitoy 😍 kuzasi chinni 👍 N 3-1-3-4 NARHI 1450.000 buyi 60sm
+23410;1100000;arhidiya arginal hitoy 😍 kuzasi chinni 👍 N 3-1-3-4 NARHI 1100.000 buyi 60sm
 23413;0;mijozlarimizgayam rahmat nasib qisin 👍
 23415;350000;Nomoz stul Narhi 350.000
 23418;8000;uzukli tasbeh yangicha kurinishda 5hil rangi bor narhi 8.000 🥰
@@ -8909,16 +8909,16 @@
 23536;0;Alla — qalblar orom topishi uchun! Ulugʻlarimiz farzand kelajakda salohiyatli qori, qoriya va Qurʼonga muhabbatli boʻlib voyaga yetishida boʻlajak onalarga, onalik ostonasida turgan ayol qizlarimizga Qurʼonni oʻqib yuris
 23539;0;75.000
 23540;0;disko bulutus fkeshkali keldi 55,000 sovgalar olamida Bizdegi diskolar aylanadi 2ta Kalonkali arginal kottasi 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥 🔥
-23547;1380;Urik daraht Buyi 1,80sm Narhi 1380,000
+23547;1380000;Urik daraht Buyi 1,80sm Narhi 1380,000
 23555;32000;Oy yulduz ✅ 🔥 🔥 🔥 🔥 Narhi 32,000 😍 ✅
 23556;15000;Sovgalar olami bugundan gelviy uchar sharlardi sotishti boshladi 🔥 🔥 🔥 ✅ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ NARHI 15,000 donasi 👍 ✅ 💣 ZARARSIZ 💯 ✅
 23557;0;Raxmat narsalaring juda xam sifatli ekan 👍 nasib qisin 👍
 23575;190000;Osma dekor gartinza atirgul 😍 Tanasi riyalniyga ushshagan 👍 Buyi 3metr N 23-1-2-3-4 Narhi 190,000 ✅
 23583;90000;Charhpalek ramka Sifat 🔥 Narhi 90,000 kottasi Narhi 75,000 kichigi
 23586;90000;Karusel ramka muzikali 😍 Sifat ❤️ Narhi 90,000 kottasi Narhi 75,000 kichigi
-23588;1800;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
-23591;1100;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1100,000
-23594;1600;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1600,000
+23588;1800000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1800.000
+23591;1100000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik 55-9 Narhi 1100,000
+23594;1600000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1600,000
 23595;75000;92-1 Narxi : 75.000
 23600;70000;92-2 Narxi : 70.000
 23603;75000;92-3 Narxi : 75.000
@@ -9065,17 +9065,17 @@
 23940;210000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-9 matiryali temir 🥰 narhi 210,000 buyi 30sm
 23942;275000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-2 matiryali temir 🥰 narhi 275,000 buyi 40sm
 23944;610000;gul padstafka 😍 sungi madel ✅ N 27-12 matiryali temir 🥰 narhi 610,000 buyi 115sm
-23945;2600;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
-23948;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
-23950;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+23945;2600000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
+23948;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+23950;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
 23952;695000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-6 matiryali temir 🥰 narhi 695.000 kotta buyi 65sm
 23956;850000;kapalek afarmenyalarga lanshatlarga 👍 N 21-2 narhi 850.000 baland past buladi
 23957;800000;kapalek afarmenyalarga lanshatlarga 👍 N 21-3 narhi 800,000 baland past buladi
 23958;720000;kapalek afarmenyalarga lanshatlarga 👍 N 21-5 narhi 720.000 baland past buladi
-23959;2550;kapalek afarmenyalarga lanshatlarga 👍 N 21-4 narhi 2550.000 baland past buladi qanot qoqadi ✅
-23965;2450;gul afarmenyalarga lanshatlarga 👍 N 21-6 narhi 2450.000 baland past buladi 4ta gulli
-23966;2750;gul afarmenyalarga lanshatlarga 👍 N 21-1 narhi 2750.000 baland past buladi 3tasi
-23967;3300;pat afarmenyalarga lanshatlarga 👍 N 21-8 narhi 3300.000 baland past buladi
+23959;2550000;kapalek afarmenyalarga lanshatlarga 👍 N 21-4 narhi 2550.000 baland past buladi qanot qoqadi ✅
+23965;2450000;gul afarmenyalarga lanshatlarga 👍 N 21-6 narhi 2450.000 baland past buladi 4ta gulli
+23966;2750000;gul afarmenyalarga lanshatlarga 👍 N 21-1 narhi 2750.000 baland past buladi 3tasi
+23967;3300000;pat afarmenyalarga lanshatlarga 👍 N 21-8 narhi 3300.000 baland past buladi
 23976;0;Sevgi muhri ❤️ 25/30 sm 75,000 sum 30/40 sm 85,000 sum ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️
 23978;0;Alfajr arginal qora remishok sariq remishok narhi birhil Narhi 95$ Admenlarga 90$ ✅ ARGINAL ✅ soatti tushuneygonlar uchun
 23982;0;Alfajr qora remishok sariq remishok narhi birhil Narhi 68$ pad arginali keldi hitoy 👍 sifati 👍
@@ -9309,8 +9309,8 @@
 24740;240000;Sajda mehlik qalinkelinlarga kiyovlarga qudalarga dust va birodarlarga sovga qililar Narhi 240.000 kojali Sovgar olamida
 24744;210000;Sajda mehlik qalinkelinlarga kiyovlarga qudalarga dust va birodarlarga sovga qililar Narhi 210.000 matiryalli idishi KICHIGI Sovgalar olamida
 24747;330000;Sajda mehlik qalinkelinlarga kiyovlarga qudalarga dust va birodarlarga sovga qililar Narhi 330.000 Sovgalar olamida KOTTASI
-24755;1550;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
-24756;1550;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
+24755;1550000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
+24756;1550000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
 24757;95000;Yangilikni qandey aytishti bilmayapsizmi ❔ Unda darhol shundan sotib olin Narhi 95,000 ❤️
 24767;70000;Parta: 7G rasmli 🇨🇳 Xitoyda ishlab chiqarilgan Sifati a'lo 👍 👍 👍 👍 👍 O‘lchami: 6️⃣ 0️⃣ sm uzunligi 4️⃣ 0️⃣ sm eniga 2️⃣ 8️⃣ sm balandligi Narhi 70,000
 24770;70000;Xitoyda ishlab chiqarilgan Sifati a'lo 👍 👍 👍 Narhi 70,000
@@ -9333,10 +9333,10 @@
 24849;430000;Eron soat (ROBIYA+NASIBA) Bòyi 99sm Eni 45sm Narhi 430,000 ✅ Ranglari .Yangi partiya ✅
 24853;750000;Eron kartina. Gilamli Pochkasida 4ta 123x73. Tashqi 45x95 Ichki Narhi 750,000 Yangi. Tavar ✅
 24856;650000;Eron kartina gilamli Pochkasida 4ta 73x93 tashqi 45x65 ichki Narhi 650,000 Yangi tavar ✅
-24859;1750;Eron naponli soat (EKO 901) PILANMAS orqasi faner Bòyi 202sm Eni 47 sm Narhi 1750,000
-24860;2450;Eron naponli soat (tumbali ) Endiyev orqasi faner Bòyi 191sm Eni 33 sm Narhi 2450,000
-24861;1450;Eron naponli soat Pilasmasa orqasi faner Bòyi 180sm Eni 34 sm Narhi 1450,000
-24863;1350;Eron naponli soat Pilasmasa orqasi faner Bòyi 155sm Eni 32 sm Narhi 1350,000
+24859;1750000;Eron naponli soat (EKO 901) PILANMAS orqasi faner Bòyi 202sm Eni 47 sm Narhi 1750,000
+24860;2450000;Eron naponli soat (tumbali ) Endiyev orqasi faner Bòyi 191sm Eni 33 sm Narhi 2450,000
+24861;1450000;Eron naponli soat Pilasmasa orqasi faner Bòyi 180sm Eni 34 sm Narhi 1450,000
+24863;1350000;Eron naponli soat Pilasmasa orqasi faner Bòyi 155sm Eni 32 sm Narhi 1350,000
 24871;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
 24875;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
 24879;0;🇺🇿 OFIS VA UYLAR BOLALAR XONALARI UCHUN.AJOYIB GADJET 👇 FUNKSIYALARI 1. SIMSIZ QUVVATLAGICH 2. RADIYO 3. BLUTUS KALONKA 4. SOAT BUDILNIK 5. SVITILNIK 5 XIL RANGDA YUESBI ORQALI ISHLIDI FLESHKA TIQIB ISHLATSAXAM BO’LADI N
@@ -9351,15 +9351,15 @@
 24908;20000;bakal shishali ichi gullik 😍 150gr narhi 20.000
 24910;30000;Fervet arginali Narhi 30,000 donasi Karobka oleygonlarga aloqaga chiqoraslar zur narh qiberaman
 24914;0;🌐 TORT UCHUN FERVET 💵 Pachka 👇 10sm 10.000 12sm 12.000 15sm 14.000 18sm 16.000 20sm 17.000 25sm 22.000 30sm 25.000
-24915;2550;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 2 metr sifat 👍 narhi 2550.000
-24917;2550;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 2 metr sifat 👍 narhi 2550.000
-24919;1750;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1750.000
-24920;1800;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1800.000
-24921;1750;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1750.000
-24922;1350;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
-24923;1350;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
-24924;1350;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
-24925;1150;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 140sm sifat 👍 narhi 1150.000
+24915;2550000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 2 metr sifat 👍 narhi 2550.000
+24917;2550000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 2 metr sifat 👍 narhi 2550.000
+24919;1750000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1750.000
+24920;1800000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1800.000
+24921;1750000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1750.000
+24922;1350000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
+24923;1350000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
+24924;1350000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 180sm sifat 👍 narhi 1350.000
+24925;1150000;eron soat uyizi kurkiga kurk qushadi 🥰 buyi 140sm sifat 👍 narhi 1150.000
 24927;50000;Guzal kurinishda ajoyib lolamiz 22-8 Narhi 50,000
 24932;65000;Guzal kurinishda ajoyib lolamiz 22-7 Narhi 65,000
 24938;42000;Guzal kurinishda ajoyib arhidiya 22-10 Narhi 42.000
@@ -9380,7 +9380,7 @@
 24981;880000;dekor gullarimiz hitoy mahsuloti N 15-3 sifat siz kutgandek 👍 buyi 170sm narhi 880.000
 24982;820000;dekor gullarimiz hitoy mahsuloti N 17-5 sifat siz kutgandek 👍 buyi 180sm narhi 820,000
 24983;750000;dekor gullarimiz hitoy mahsuloti N 17-4 sifat siz kutgandek 👍 buyi 200sm narhi 750.000
-24984;1350;dekor gullarimiz hitoy mahsuloti N 17-3 sifat siz kutgandek 👍 buyi 200sm narhi 1350.000
+24984;1350000;dekor gullarimiz hitoy mahsuloti N 17-3 sifat siz kutgandek 👍 buyi 200sm narhi 1350.000
 24985;850000;dekor gullarimiz hitoy mahsuloti N 17-2 sifat siz kutgandek 👍 buyi 150sm narhi 850.000
 24986;525000;dekor gullarimiz hitoy mahsuloti N 15-4 sifat siz kutgandek 👍 buyi 70sm narhi 525.000
 24987;780000;dekor gullarimiz hitoy mahsuloti N 11-7 an11-5 sifat siz kutgandek 👍 buyi 110sm narhi 780.000
@@ -9519,7 +9519,7 @@
 25431;450000;Ekiskulizip moshina 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-2 Narhi 450,000
 25435;440000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-3 Narhi 440,000
 25439;450000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-4 Narhi 450,000
-25444;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+25444;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 25448;730000;Ekiskulizip jangchi 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-6 Narhi 730,000
 25453;500000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-7 Narhi 500,000
 25458;840000;Kamputnitsa 😍 Juda antiqa ishlangan N 57-10 Narhi 840,000
@@ -9623,9 +9623,9 @@
 25651;210000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-9 matiryali temir 🥰 narhi 210,000 buyi 30sm
 25653;275000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-2 matiryali temir 🥰 narhi 275,000 buyi 40sm
 25655;610000;gul padstafka 😍 sungi madel ✅ N 27-12 matiryali temir 🥰 narhi 610,000 buyi 115sm
-25656;2600;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
-25659;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
-25661;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+25656;2600000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
+25659;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+25661;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
 25663;695000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-6 matiryali temir 🥰 narhi 695.000 kotta buyi 65sm
 25666;0;Let osma chiroqlar pardalarga eshiklarga 😍 Rangi 5 hil ✅ Uzunligi 3×3 Nerhi 140,000
 25676;210000;Prizdentiski trapinka arginal Razmeri 150sm Narhi 210,000 ❤️ 4hil 16.5 $
@@ -9662,16 +9662,16 @@
 25787;165000;50-7 Xar xil funksiyali marker 52 ta Rangli qalam 24 ta Rangli mel 8 ta O'chirgich 1 ta Qalam ochgich 1 ta Narxi : 165.000
 25789;165000;50-6 Xar xil funksiyali marker 52 ta Rangli qalam 24 ta Rangli mel 8 ta O'chirgich 1 ta Qalam ochgich 1 ta Narxi : 165.000
 25795;0;Sevgi muhri ❤️ 25/30 sm 75,000 sum 30/40 sm 85,000 sum ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️
-25797;1950;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1950,000
-25798;1900;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 1900,000
-25799;1900;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-3 Narhi 1900,000
-25800;1900;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-4 Narhi 1900,000
-25801;1900;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 1900,000
-25802;2600;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-14 Narhi 2600,000
-25803;1490;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1490.000 117$
-25805;1490;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 1490.000 117$
-25807;1490;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1490.000 117$
-25809;2240;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 2240,000 175$
+25797;1950000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1950,000
+25798;1900000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 1900,000
+25799;1900000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-3 Narhi 1900,000
+25800;1900000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-4 Narhi 1900,000
+25801;1900000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 1900,000
+25802;2600000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-14 Narhi 2600,000
+25803;1490000117;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1490.000 117$
+25805;1490000117;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-2 Narhi 1490.000 117$
+25807;1490000117;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-1 Narhi 1490.000 117$
+25809;2240000175;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 24-5 Narhi 2240,000 175$
 25816;0;Sovgalar olami tur-fa gular Bayrogi misir davlatida
 25832;240000;Organayzer (Oq,qora) No 7-2 Narxi 240,000
 25834;165000;Organayzer (Oq,qora) No 7-3 Narxi 165,000
@@ -9719,10 +9719,10 @@
 25939;125000;Soat shkatulka No w75 Narxi 125,000
 25941;120000;Soat shkatulka No w 75 Narxi 120,000
 25945;150000;fervet aparat sungi madel N 53-3 narhi 150.000
-25947;1400;fervet aparat sungi madel N 53-4 narhi 1400.000
-25949;1000;fervet aparat sungi madel N 53-1 narhi 1000.000
-25950;1000;fervet aparat sungi madel N 53-2 narhi 1000.000
-25952;1500;fervet aparat sungi madel N 53-5 narhi 1500.000
+25947;1400000;fervet aparat sungi madel N 53-4 narhi 1400.000
+25949;1000000;fervet aparat sungi madel N 53-1 narhi 1000.000
+25950;1000000;fervet aparat sungi madel N 53-2 narhi 1000.000
+25952;1500000;fervet aparat sungi madel N 53-5 narhi 1500.000
 25956;680000;Temir vaza eng sungi madel 3tali No_57-1 Narhi 680,000 3tasi buyi 70sm buyi 55sm buyi 40sm
 25958;590000;Temir vaza eng sungi madel 3 tali No_57-8 Narhi 590,000 3tasi buyi 65sm buyi 50sm
 25961;290000;Temir vaza eng sungi madel No_57-2 Narhi 290,000 buyi 58sm
@@ -9764,7 +9764,7 @@
 26048;395000;Ofis nabor No 28-4 Narxi 395,000
 26051;545000;Ofis nabor No 28-3 Narxi 545,000
 26054;730000;Ofis nabor No 28-1 Narxi 730,000
-26057;1550;Kema maket 🔥 Boyi 16*41 sm No 28-12 Narxi 1550,000
+26057;1550000;Kema maket 🔥 Boyi 16*41 sm No 28-12 Narxi 1550,000
 26060;18000;Temir kopilka Boyi 18 sm No 21-1 Narxi 18,000
 26062;18000;Temir kopilka Boyi 18 sm No 21-2 Narxi 18,000
 26064;18000;Temir kopilka Boyi 18 sm No 21-3 Narxi 18,000
@@ -9938,16 +9938,16 @@
 26577;8000;Sovgalar olamiga padarichniy iplar keldi Sovgalardi ustidan urasayam buladi 31-8 Narhi 8,000 skidka 6tasi
 26579;5000;Sovgalar olamiga padarichniy iplar keldi Sovgalardi ustidan urasayam buladi 31-12 Narhi 5,000 skidka
 26583;900000;Tuya tilla 6-4 Narhi 900.000
-26587;1250;Tilla ot 6-6 Narhi 1250.000
+26587;1250000;Tilla ot 6-6 Narhi 1250.000
 26589;680000;Kiyik uta guzal 6-32 Narhi 680.000
 26591;950000;Rameyo va juletta 6-10 Narhi 950.000
-26595;1200;Jirafa balali 6-31 Narhi 1200.000
-26598;2050;Jirafa balali 6-30 Narhi 2050.000
-26601;1250;Kirakadil 6-19 Narhi 1250.000
-26605;1250;Oltin baliq 6-15 Narhi 1250.000
-26607;1250;Oltin baliq 6-14 Narhi 1250.000
-26609;1250;Oltin baliq balali 6-13 Narhi 1250.000
-26611;1250;Bironza ot 6-6 Narhi 1250.000
+26595;1200000;Jirafa balali 6-31 Narhi 1200.000
+26598;2050000;Jirafa balali 6-30 Narhi 2050.000
+26601;1250000;Kirakadil 6-19 Narhi 1250.000
+26605;1250000;Oltin baliq 6-15 Narhi 1250.000
+26607;1250000;Oltin baliq 6-14 Narhi 1250.000
+26609;1250000;Oltin baliq balali 6-13 Narhi 1250.000
+26611;1250000;Bironza ot 6-6 Narhi 1250.000
 26613;0;alfajir qoraremishokli arginar garantyali 85$
 26615;0;alfajir temir remishok arginar garantyali 85$
 26631;76000;Igrushka No 52-6 Narxi 76,000
@@ -9977,7 +9977,7 @@
 26702;80000;eshik parda mevali 👍 Razmeri 170/90sm N 30-9 narhi 80,000
 26703;80000;eshik parda mevali 👍 Razmeri 170/90sm N 30-9 narhi 80,000
 26704;80000;eshik parda mevali 👍 Razmeri 170/90sm N 30-9 narhi 80,000
-26708;1800;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm razmeri 85/75. sm narhi 1800.000 Narhi 1550,000 Sovgaga juda ajoyib 👍
+26708;1800000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm razmeri 85/75. sm narhi 1800.000 Narhi 1550,000 Sovgaga juda ajoyib 👍
 26710;22000;Brilok hamma kutgan Narxi : 22,000 Kup oganlarga 20%chegitmasi bor
 26713;0;Rahmat dastafkami ovoldm tezda yetqizb berdilarn har doimgidek
 26714;50000;Parta: 7G rasmli 🇨🇳 Xitoyda ishlab chiqarilgan Sifati a'lo 👍 👍 👍 👍 👍 O‘lchami: 6️⃣ 0️⃣ sm uzunligi 4️⃣ 0️⃣ sm eniga 2️⃣ 8️⃣ sm balandligi Narhi 50.000 donaga
@@ -10724,8 +10724,8 @@
 29056;0;toshli kartinalar keldi razmerlari yonida yozilgan narhlariniyam quyamiz razmeriga qarab eng zur tanlov arginal kartinalar kartinalar narhi zur chiqti narhlarini razmeridan kuraslar 33/43 razmer 70.000 33/53 razmer 85.00
 29067;0;Хали узиздан олиб кетгандим сифати зор ишларинга омад тилеман 😊 совга йокди nasib qisin
 29071;50000;gelda ishiriladi narhi 50.000 donasi
-29075;1750;dekor daraht sifatli ✅ buyi 180sm narhi 1750.000
-29079;2100;lilya daraht gul sifati zur ✅ buyi 180sm narhi 2100.000
+29075;1750000;dekor daraht sifatli ✅ buyi 180sm narhi 1750.000
+29079;2100000;lilya daraht gul sifati zur ✅ buyi 180sm narhi 2100.000
 29081;55000;Atr golland 😍 4-xil rang sifati 👍 1-ta buketda 12ta guli mavjud ✅ narhi 55.000
 29083;50000;Barxt atr buket 😍 6-xik rang sifati 👍 1-ta buketda 7ta gul va 5ta g'unchasi mavjud ✅ narhi 50.000
 29085;16000;Osma 8tali meva va sabzavotlar 🍏 🍎 🍌 🍑 🍊 🍋 🍆 🌶️ 🫑 🌽 🥕 🥔 🥒 Asartiment 💣 💣 💣 narhi 16.000
@@ -10898,7 +10898,7 @@
 29579;450000;Ekiskulizip moshina 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-2 Narhi 450,000
 29583;440000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-3 Narhi 440,000
 29587;450000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-4 Narhi 450,000
-29592;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+29592;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 29596;500000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-7 Narhi 500,000
 29600;840000;Kamputnitsa 😍 Juda antiqa ishlangan N 57-10 Narhi 840,000
 29608;175000;ajoyib kurinishda garoyib svitilni mushik bulutus kalonkali N 37-44 narhi 175.000
@@ -11027,7 +11027,7 @@
 29881;6000;Sevgi hati uchun idish 😅 No 25-7 Buyi 8 sm Narhi 6.000
 29883;6000;Sevgi hati uchun idish 😅 No 25-6 Buyi 8 sm Narhi 6.000
 29885;6000;Sevgi hati uchun idish 😅 No 25-5 Buyi 8 sm Narhi 6.000
-29890;3700;dekarativnik velik gullari bilan 😍 uyizga antiqa kurinishda fayiz beradi ❤️ narhi 3700.000 ✅
+29890;3700000;dekarativnik velik gullari bilan 😍 uyizga antiqa kurinishda fayiz beradi ❤️ narhi 3700.000 ✅
 29903;0;Asal emunitet prastatalarga 55000
 29905;170000;Ustoz joynamoz sifatli ✅ 5 ta tilda ayol kishi erkey kishi urgatadi firma basra arginal 👍🏻 razmeri 110/70sm NARHI 170.000 👍 ✅ 😍 1yil garantyali
 29911;50000;Arganeyzir Madel 51-47 Narhi 50,000
@@ -11043,13 +11043,13 @@
 29944;18000;telefon padstafka akuratni sovga 👍 narhi 18.000 sum gina ✔️
 29948;240000;arganeyzir narhi 240.000
 29951;230000;arganeyzir narhi 230.000
-29955;2050;S-35-36A. 100*30*80 sm S-35-36B. 80*80 OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
-29956;2390;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2390,000
-29957;2050;S-35-31A. 100*30*80 sm S-35-31B. 80*5*80 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
-29959;2300;S-35-27A. 120*30*85 sm S-35-27B. 94*94 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
-29961;2050;S-35-30A. 100*30*80 sm S-35-30B. 82*82 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
-29963;2300;S-35-26A. 120*30*85 sm S-35-26B. 90*90 sm OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
-29965;2050;S-35-29A. 100*30*80 sm S-35-29B. 82*70sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
+29955;2050000;S-35-36A. 100*30*80 sm S-35-36B. 80*80 OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
+29956;2390000;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2390,000
+29957;2050000;S-35-31A. 100*30*80 sm S-35-31B. 80*5*80 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
+29959;2300000;S-35-27A. 120*30*85 sm S-35-27B. 94*94 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
+29961;2050000;S-35-30A. 100*30*80 sm S-35-30B. 82*82 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
+29963;2300000;S-35-26A. 120*30*85 sm S-35-26B. 90*90 sm OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
+29965;2050000;S-35-29A. 100*30*80 sm S-35-29B. 82*70sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2050,000
 29973;170000;Ustoz joynamoz sifatli ✅ 5 ta tilda ayol kishi erkey kishi urgatadi firma basra arginal 👍🏻 razmeri 110/70sm NARHI 170.000 👍 ✅ 😍 1yil garantyali
 29977;45000;Vertalyot asvijitil N15 Narhi 45,000
 29982;72000;Velik asvijitil N13 Narhi 72,000
@@ -11561,7 +11561,7 @@
 31600;0;manashu dekorlardi hammasidan bor
 31601;100000;gul savat sifati yuqori ✔️ NARHI 100.000 3tasi
 31608;55000;110-22 Narxi : 55,000
-31611;8000;uta guzal jivoydan farqi yuq darahtlarimiz keldi ✅ balandligi 280sm narhi 8000.000 mil jivoyga pul sariflab zerikkanlar uchun
+31611;8000000;uta guzal jivoydan farqi yuq darahtlarimiz keldi ✅ balandligi 280sm narhi 8000.000 mil jivoyga pul sariflab zerikkanlar uchun
 31618;0;Alfajr arginal qora remishok sariq remishok narhi birhil Narhi 95$ Admenlarga 90$ ✅ ARGINAL ✅ soatti tushuneygonlar uchun
 31622;0;AZAN WATCH kampanyasidan ajoyib 😍 qulsoat barcha funksiyalari bor ✅ 5vaht signal isim yoziladi sifati zur ✅ Funksiyasi al-fajr bilan birhil 😱 Endilikda barcha ayollarimizda shundey qulsoatlar bulishi kerek 🥰 Narhiga kese
 31624;380000;al zuhur azan vach soatlar ism nomoz vahtlarida signal hamma funksiyasi al fajr bilan birhil ✅ narhi 380.000 👍
@@ -11681,10 +11681,10 @@
 31964;780000;Gulli daraxt 😍 gullari va barglari geliviy 👌🏻 Bo'yi 165sm ✅ narhi 780,000
 31965;550000;palma daraxt 😍 Barglari geliviy sifati 👍 narhi 550,000
 31966;920000;zelen daraxt 😍 Barglari geliviy sifati narhi 920,000
-31969;1050;Gulli daraxt 😍 gullari va barglari geliviy 👌🏻 Bo'yi 200sm ✅ narhi 1050.000
+31969;1050000;Gulli daraxt 😍 gullari va barglari geliviy 👌🏻 Bo'yi 200sm ✅ narhi 1050.000
 31970;950000;daraxt 😍 gullari va barglari geliviy 👌🏻 Bo'yi 220sm ✅ narhi 950.000
-31971;1100;lilya daraht gul sifati zur ✅ buyi 220sm narhi 1100.000
-31972;1100;lilya daraht gul sifati zur ✅ buyi 220sm narhi 1100.000
+31971;1100000;lilya daraht gul sifati zur ✅ buyi 220sm narhi 1100.000
+31972;1100000;lilya daraht gul sifati zur ✅ buyi 220sm narhi 1100.000
 31973;750000;dekor gullarimiz hitoy mahsuloti N 17-4 sifat siz kutgandek 👍 buyi 200sm narhi 750.000
 31976;850000;lilya daraht gul sifati zur ✅ buyi 140sm narhi 850.000
 31979;950000;lilya daraht gul sifati zur ✅ buyi 160sm narhi 950.000
@@ -11840,10 +11840,10 @@
 32520;0;NOMER: S-35-16 RAZMER: 53*5*97 💰 585.000
 32521;0;NOMER: S-35-21 RAZMER: 106*58 💰 750,000
 32522;750000;NOMER S-22-8 RAZMER 60×60 NARXI 750,000
-32523;2250;S-35-36A. 100*30*80 sm S-35-36B. 80*80 OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2250,000
-32524;2550;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2550,000
-32525;2150;S-35-31A. 100*30*80 sm S-35-31B. 80*5*80 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2150,000
-32527;2150;S-35-29A. 100*30*80 sm S-35-29B. 82*70sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2150,000
+32523;2250000;S-35-36A. 100*30*80 sm S-35-36B. 80*80 OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2250,000
+32524;2550000;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2550,000
+32525;2150000;S-35-31A. 100*30*80 sm S-35-31B. 80*5*80 sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2150,000
+32527;2150000;S-35-29A. 100*30*80 sm S-35-29B. 82*70sm OYNA PADSTAVKA KOMPLEKT KICHKINASI NARXI 2150,000
 32529;600000;Azon soat 5vaht azon chaqiradi Narhi 600,000
 32533;0;Hammasi uchun yana bir bor Rahmat aytamiz 💐 Ramazon Muborak bulsin 💐
 32536;150000;DN1-7 1 ta tarelka + 6 ta kosa + 6 ta qoshiq Narxi : 150,000
@@ -12153,7 +12153,7 @@
 33516;24000;Banzey 🌳 Sifat A’lo 👍 O’lchami 20 sm Xitoy maxsuloti ✔️ 🇨🇳 Barcha viloyatlarga dastafka xizmati bor 🚕 🎁 Kod 22-15 Narxi 24,000
 33518;30000;Banzey 🌳 Sifat A’lo 👍 O’lchami 28sm Xitoy maxsuloti ✔️ 🇨🇳 Barcha viloyatlarga dastafka xizmati bor 🚕 🎁 Kod 22-4 Narxi 30,000
 33521;38000;Banzey 🌳 Sifat A’lo 👍 O’lchami 25sm Xitoy maxsuloti ✔️ 🇨🇳 Barcha viloyatlarga dastafka xizmati bor 🚕 🎁 Kod 22-1 Narxi 38,000
-33528;1100;Patafon kalonka 💽 Sifati A’lo 👍 Chip va Puliti bor zaryatkali ⚡️ Narxi 1100,000 Instagram 📱
+33528;1100000;Patafon kalonka 💽 Sifati A’lo 👍 Chip va Puliti bor zaryatkali ⚡️ Narxi 1100,000 Instagram 📱
 33531;590000;Simlik telfon ☎️ Classic ko’rinishda 😍 Sifa A’lo 👍 Eng muhhimi ishlaydi ✔️ Narxi 590.000 | instagram 📱
 33534;680000;Simlik telfon ☎️ Classic ko’rinishda 😍 Sifa A’lo 👍 Eng muhhimi ishlaydi ✔️ Narxi 680,000 | instagram 📱
 33537;8000;Napolnitel No_31-1 narhi 8,000
@@ -12171,7 +12171,7 @@
 33582;650000;Soat No 19-10 Narxi 650,000
 33585;790000;Soat No 19-17 Narxi 790,000
 33588;765000;Soat No 19-25 Narxi 765,000
-33591;3350;Soat No 19-34 Narxi 3350,000
+33591;3350000;Soat No 19-34 Narxi 3350,000
 33594;24000;geran gul No_43-46 Boyi 40 sm 6 xil rangi bor 7ta shohli narhi 24.000
 33596;18000;geren gul No_43-45 Boyi 40 sm 6xil rangi bor 6ta shohli narhi 18.000
 33599;165000;Basra eshik duosi 100%sotuvda 60ta duosi bor Narhi 165,000
@@ -12249,9 +12249,9 @@
 33746;8000;Iskusniy gul 🪻 O'lchami 40 sm 1 dona gul ✅ Kod 43-50 Narxi 8,000
 33748;18000;Gartenza gul No_43-45 Boyi 40 sm 6xil rangi bor 6ta shohli narhi 18.000
 33750;24000;Gartenza gul No_43-46 Boyi 40 sm 6 xil rangi bor 7ta shohli narhi 24.000
-33752;3200;palma daraht arginal hohlovchilar uchun buyi 2.40 narhi 3200,000
-33753;2750;ajoyib manzara arginal hohlovchilar uchun buyi 2.40 narhi 2750,000
-33754;3400;arhidiya gul arginal hohlovchilar uchun buyi 1.90 narhi 3400,000
+33752;3200000;palma daraht arginal hohlovchilar uchun buyi 2.40 narhi 3200,000
+33753;2750000;ajoyib manzara arginal hohlovchilar uchun buyi 2.40 narhi 2750,000
+33754;3400000;arhidiya gul arginal hohlovchilar uchun buyi 1.90 narhi 3400,000
 33758;65000;tugulgan kunlar uchun raddomdan opchiqish ramantichni naborlar ❤️ NARHI 65.000
 33763;12000;son yangicha kurinish yangicha rang ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ 🚀 Narhi 12.000 balandligi 133sm
 33768;12000;son yangicha kurinish yangicha rang ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ 🚀 Narhi 12.000 balandligi 133sm
@@ -12277,7 +12277,7 @@
 33826;220000;SOVGALAR OLAMI NARXI 220.000 Ushbu tasbeh -Vaqtni bilishingiz, -Namoz vaqtini bilishingiz, -Zikr qilishni eslatish, -Telefon orqali qiblani topish, -Yo'qotib qo'ysangiz topishingiz uchun yordam beradi
 33833;130000;ZIKRRING tasbeh arzoni 👍 5 hil rangda 😍 Razmeri 20 Razmeri 22 NARHI 130.000
 33838;165000;Basra eshik duosi 100%sotuvda 60ta duosi bor Narhi 165,000
-33841;1300;Arhidiya daraht gul buyi 150sm Narhi 1300.000 ✔️
+33841;1300000;Arhidiya daraht gul buyi 150sm Narhi 1300.000 ✔️
 33845;10000;arhidiya tomiri 😍 narhi 10.000 kichigi
 33847;15000;arhidiya tomiri 😍 narhi 15.000 kottasi
 33849;0;Aka raxmat sizlardan olodim 👍
@@ -12298,8 +12298,8 @@
 33887;85000;Tayyor mini arxideya 😍 Gullari geliviy tuvaklari esa Xitoy ✅ Sifati 👍 narhi 85,000
 33889;35000;Pion gul No_43-63 Boyi 42 sm Gʻunchasi 7 dona 3 xil rangi bor narhi 35.000
 33895;0;SOVGʻALAR OLAMIGA RAXMAT XAR BIR XURSANCHILI KUNIMIZ SILAR BILAN BIRGA 😍 😍 😍 😍 😍 😍
-33901;1750;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi yog’ochli 🪵 O’lchami 80 sm 📝 Narxi 1750.000 Bizning Insta
-33903;1600;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 75sm 📝 Narxi 1600.000 Bizning Instagram
+33901;1750000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi yog’ochli 🪵 O’lchami 80 sm 📝 Narxi 1750.000 Bizning Insta
+33903;1600000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 75sm 📝 Narxi 1600.000 Bizning Instagram
 33905;850000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 60 sm 📝 Narxi 850.000 Bizning Instagram
 33907;0;“Zamon va ma’naviyat uyg‘unligi” Bu nafaqat soat, bu — har bir daqiqani eslatib turuvchi ilohiy ilhom! Markazida “Alloh” lafzi aks etgan bu devor soati nafaqat vaqtni, balki xonadoningizga baraka va fayz olib kiradi. Qur
 33911;37000;Qur’on naborcha idial ko’rinishda Tasbeh Kichkina Qur’on Electron tasbeh Sifati A’lo 👍🏻 Narxi 37.000 turkiya 😍
@@ -12761,8 +12761,8 @@
 35252;38000;plush osma sifat 👍 N11-19 bo'yi 2.40sm Narhi 38,000 pachkasi sifati 👍 Bargi kottasi
 35259;57000;Osma barg 🍀 🌿 No_11-20 Boyi 230 sm Pochkada 12 dona boʻladi narhi 57.000
 35261;0;Alla — qalblar orom topishi uchun! Ulugʻlarimiz farzand kelajakda salohiyatli qori, qoriya va Qurʼonga muhabbatli boʻlib voyaga yetishida boʻlajak onalarga, onalik ostonasida turgan ayol qizlarimizga Qurʼonni oʻqib yuris
-35264;1750;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi yog’ochli 🪵 O’lchami 80 sm 📝 Narxi 1750.000 Bizning Insta
-35266;1600;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 75sm 📝 Narxi 1600.000 Bizning Instagram
+35264;1750000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi yog’ochli 🪵 O’lchami 80 sm 📝 Narxi 1750.000 Bizning Insta
+35266;1600000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 75sm 📝 Narxi 1600.000 Bizning Instagram
 35268;850000;“Do‘stlar, siz hali bunday to‘plamni ko‘rmagansiz! Qayerga bormang, kabob qilishga hamma narsa yoningizda bo‘ladi!” Tabiatda dam olish uchun idial nabor 👍🏻 Idishi Kojali 🐊 O’lchami 60 sm 📝 Narxi 850.000 Bizning Instagram
 35275;0;Mana sizdan olgan gullar va vazalarim sifatiga gap yuq klentimga ham rosa yoqti obshi bittasini bitishi 310,000ga tushgan
 35278;190000;Svitilnik 55-1 Narhi 190.000
@@ -12778,7 +12778,7 @@
 35297;325000;Temir globus Boyi 40 sm No 28-18 Narxi 325,000
 35299;325000;Temir globus Boyi 40 sm No 28-16 Narxi 325,000
 35300;325000;Temir globus Boyi 40 sm No 28-15 Narxi 325,000
-35301;1550;Kema maket 🔥 Boyi 16*41 sm No 28-12 Narxi 1550,000
+35301;1550000;Kema maket 🔥 Boyi 16*41 sm No 28-12 Narxi 1550,000
 35304;730000;Ofis nabor No 28-1 Narxi 730,000
 35307;545000;Ofis nabor No 28-3 Narxi 545,000
 35310;395000;Ofis nabor No 28-4 Narxi 395,000
@@ -12869,8 +12869,8 @@
 35520;530000;Soat No 45-16 Narxi 530,000
 35523;570000;Soat No 54-19 Narxi 570,000
 35526;860000;Soat No 54-16 Narxi 860,000
-35529;1600;Soat temirli (boyi 60 sm 🔥 ) No 54-9 Narxi 1600,000
-35533;1600;Soat temirli (boyi 60 sm 🔥 ) No 54-8 Narxi 1600,000
+35529;1600000;Soat temirli (boyi 60 sm 🔥 ) No 54-9 Narxi 1600,000
+35533;1600000;Soat temirli (boyi 60 sm 🔥 ) No 54-8 Narxi 1600,000
 35537;470000;Shamdon temirli (boyi 25 sm)soatlani oldiga komplekt qb qoysa boladi No 54-30 Narxi 470,000
 35540;320000;statuetka No 48-3 Narxi 320,000
 35541;295000;Shishali statuetka No 49-2-3 Narxi 295,000
@@ -12942,9 +12942,9 @@
 35776;300000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-3 matiryali temir 🥰 narhi 300.000 buyi 45sm
 35778;210000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-9 matiryali temir 🥰 narhi 210,000 buyi 30sm
 35780;275000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-2 matiryali temir 🥰 narhi 275,000 buyi 40sm
-35782;2600;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
-35785;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
-35787;1650;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+35782;2600000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 21-7 matiryali temir 🥰 narhi 2600.000 buyi 100sm
+35785;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-4 matiryali temir 🥰 narhi 1650.000 buyi 100sm
+35787;1650000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-5 matiryali temir 🥰 narhi 1650.000 buyi 100sm
 35789;695000;gul padstafka 😍 sungi madel ✅ velik kurinishda 👍 👍 👍 👍 👍 👍 N 27-6 matiryali temir 🥰 narhi 695.000 kotta buyi 65sm
 35795;45000;Uvlajnitel No 51-118 Narxi 45,000
 35798;150000;Uvlajnitel kalonkali No 51-123 Narxi 150,000
@@ -13153,36 +13153,36 @@
 36461;210000;Uvlajnitel Kodi 25-4-70-12 Narxi 210.000
 36463;110000;Uvlajnitel kodi : 25-4-70-11 Kodi : 25-4-70-5 narxi 110,000 narhi 110,000
 36465;45000;Uvlajnitel Kodi 70-33 Narxi 45,000
-36472;1150;Jurnalniy stol soat Boyi 70sm Kod 41-1 Narxi 1150,000 👍
+36472;1150000;Jurnalniy stol soat Boyi 70sm Kod 41-1 Narxi 1150,000 👍
 36478;950000;Jurnalniy stol soat Boyi 50sm Kod 41-2 Narxi 950,000 👍
-36481;1100;Jurnalniy stol soat Boyi 60sm Kod 41-3 Narx 1100,000 👍
+36481;1100000;Jurnalniy stol soat Boyi 60sm Kod 41-3 Narx 1100,000 👍
 36484;980000;Jurnalniy stol soat Boyi 50sm Kod 41-4 Narx 980,000 👍
-36488;1680;Jurnalniy stol soat Boyi38sm Enigma 90sm Kod 41-5 Narxi 1680,000 👍
+36488;1680000;Jurnalniy stol soat Boyi38sm Enigma 90sm Kod 41-5 Narxi 1680,000 👍
 36491;550000;Tilifon Kod 40-30 Narx 550,000
 36494;650000;Tilifon Kod 40-29 Narx 650,000
 36497;550000;Tilifon Kod 40-31 Narx 550,000
 36500;850000;Mramir soat Kod 40-1 Narx 850,000
 36503;860000;Mramir soat Kod 40-2 Narx 860,000 ❤️
 36506;690000;Mramir soat Kod 40-9 Narx 690,000
-36509;3350;Nastolniy soat Kod 40-16 Boyi 1.80sm Narx 3350,000 😍 😍 😍
-36512;5000;Nastolniy soat Kod 40-21 Boyi 1.50sm Narx 5000,000 🔥 🔥 🔥
-36515;2900;Nastolniy soat Kod 40-28 Boyi 1.45sm Narx 2900,000 😊 😊 😊
-36518;3650;Nastolniy soat Kod 40-18 Boyi 1.75 sm Narx 3650,000 ☺️ ☺️ ☺️
-36521;3650;Nastolniy soat Kod 40-19 Boyi 1.70sm Narx 3650,000 ✌🏻 ✌🏻 ✌🏻
-36524;2350;Nastolniy soat Kod 40-15 Boyi 1.80sm Narx 2350,000 😍 😍 😍
-36527;2100;Nastolniy soat Kod 40-20 Boyi 1.50sm Narx 2100,000 😉 😉 😉
-36530;1980;Nastolniy soat Kod 40-23 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
+36509;3350000;Nastolniy soat Kod 40-16 Boyi 1.80sm Narx 3350,000 😍 😍 😍
+36512;5000000;Nastolniy soat Kod 40-21 Boyi 1.50sm Narx 5000,000 🔥 🔥 🔥
+36515;2900000;Nastolniy soat Kod 40-28 Boyi 1.45sm Narx 2900,000 😊 😊 😊
+36518;3650000;Nastolniy soat Kod 40-18 Boyi 1.75 sm Narx 3650,000 ☺️ ☺️ ☺️
+36521;3650000;Nastolniy soat Kod 40-19 Boyi 1.70sm Narx 3650,000 ✌🏻 ✌🏻 ✌🏻
+36524;2350000;Nastolniy soat Kod 40-15 Boyi 1.80sm Narx 2350,000 😍 😍 😍
+36527;2100000;Nastolniy soat Kod 40-20 Boyi 1.50sm Narx 2100,000 😉 😉 😉
+36530;1980000;Nastolniy soat Kod 40-23 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
 36533;0;Rahmat dastafkami ovoldim
 36534;950000;Soat Kod 40-10 Narx 950,000 🥰 🥰 🥰
 36537;975000;Soat Kod 40-11 Narx 975,000 ☺️ ☺️ ☺️
 36540;585000;Soat Kod 40-7 Narx 585,000 👌🏼 👌🏼 👌🏼
 36543;450000;Soat Kod 40-12 Narx 450,000 😉 😉 😉
-36546;1640;Soat Kod 40-14 Narx 1640,000 😃 😃 😃
-36549;1640;Soat Kod 40-13 Narx1640,000 😊 😊 😊
+36546;1640000;Soat Kod 40-14 Narx 1640,000 😃 😃 😃
+36549;1640000;Soat Kod 40-13 Narx1640,000 😊 😊 😊
 36552;150000;Soat Kod 76-1 Narx 150,000 🥰 🥰 🥰
 36555;150000;Soat Kod 76-2 Narx 150,000 😉 😉 😉
 36558;150000;Soat Kod 76-3 Narx 150,000 😘 😘 😘
-36567;1980;Nastolniy soat Kod 40-24-25 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
+36567;1980000;Nastolniy soat Kod 40-24-25 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
 36573;95000;Uvlajnitel Kodi 51-115 Kodi 25-4-70-30 Narxi 95,000
 36575;170000;shkatulka kojali No Y299-1 Narhi 170,000
 36576;192000;shkatulka kojali No Y223-2 Narhi 192,000
@@ -13572,12 +13572,12 @@
 37717;0;magnit uzum 9.000 5 000
 37727;0;Sevgi muhri ❤️ 25/30 sm 75,000 sum 30/40 sm 85,000 sum
 37740;90000;Sevgi muhri ❤️ sertsaligi narhi 90,000
-37744;3900;stayachik soat Razmeri 60- 220 Narxi 3900.000
-37747;3200;stayachik soat razmeri 50-195sm Narxi 3200.000 💰
-37749;2450;Set no 1-10 1) 60-80 2) 50-50 3) 30-30 Narxi 2450.000 shahmatchi dustizga zur sovga
-37756;2700;No 1-9 Razmeri 70-125 cm Narxi 2700.000 💰 bayker dustizga zur sovga
-37759;2650;No 1-6 Razmeri 85-125 cm Narxi 2650.000 💰 otvoz dustizga zur sovga
-37762;1650;No 1.3 bilyard ishqivozlari uchun razmeri 85-85sm narhi 1650.000 💰
+37744;3900000;stayachik soat Razmeri 60- 220 Narxi 3900.000
+37747;3200000;stayachik soat razmeri 50-195sm Narxi 3200.000 💰
+37749;2450000;Set no 1-10 1) 60-80 2) 50-50 3) 30-30 Narxi 2450.000 shahmatchi dustizga zur sovga
+37756;2700000;No 1-9 Razmeri 70-125 cm Narxi 2700.000 💰 bayker dustizga zur sovga
+37759;2650000;No 1-6 Razmeri 85-125 cm Narxi 2650.000 💰 otvoz dustizga zur sovga
+37762;1650000;No 1.3 bilyard ishqivozlari uchun razmeri 85-85sm narhi 1650.000 💰
 37786;40000;ramantichni sham razmer 30sm Narhi 40,000 pachkasi
 37788;60000;podsvechnik kodi: 68-1 narxi 60,000
 37790;65000;Podsvechnik kodi: 68-2 narxi 65,000
@@ -13592,10 +13592,10 @@
 37839;68000;buyin uchun sidushka 👍 sifati juda zur yumshoq ✅ made in china 🇨🇳 N 421-3 Narhi 68,000
 37849;50000;buyin uchun sidushka detiski 👍 sifati juda zur yumshoq ✅ made in china 🇨🇳 N 421-4 Narhi 50,000
 37857;150000;fervet aparat sungi madel N 53-3 narhi 150.000
-37858;1400;fervet aparat sungi madel N 53-4 narhi 1400.000
-37860;1000;fervet aparat sungi madel N 53-1 narhi 1000.000
-37861;1000;fervet aparat sungi madel N 53-2 narhi 1000.000
-37866;1500;fervet aparat sungi madel N 53-5 narhi 1500.000
+37858;1400000;fervet aparat sungi madel N 53-4 narhi 1400.000
+37860;1000000;fervet aparat sungi madel N 53-1 narhi 1000.000
+37861;1000000;fervet aparat sungi madel N 53-2 narhi 1000.000
+37866;1500000;fervet aparat sungi madel N 53-5 narhi 1500.000
 37890;50000;sovun gul hidi zur 😍 N 36-6 narhi 50.000 blogi 50sht
 37892;110000;sovun gul hidi zur 😍 N 36-2 narhi 110.000 blogi 50sht
 37896;80000;sovun gul hidi zur 😍 N 36-4 narhi 80.000 blogi 50sht
@@ -13852,7 +13852,7 @@
 38774;85000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 52-3 Narxi 85,000
 38777;520000;dekor vazada ajoyib gullar kampazitsasi sifati 💐 buyi 70sm zakazgayam qiberiloradi ✅ siz hohlagandek ✨ Narhi 520.000 min sum holos
 38786;0;dekor vazada ajoyib gullar kampazitsasi sifati 💐 buyi 50sm zakazgayam qiberiloradi ✅ siz hohlagandek ✨ Narhi 350 min sum holos
-38790;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+38790;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 38795;0;narhlari zur chiqqan 💰
 38801;170000;shkatulka kojali No Y299-1 Narhi 170,000
 38802;192000;shkatulka kojali No Y223-2 Narhi 192,000
@@ -13967,10 +13967,10 @@
 39070;75000;quron kitob tajvidli mus hab narhi 75.000
 39076;215000;paygambarlar tarihi kitob 1-2-3-4 adelni narhi 215.000
 39079;200000;turt buyuk sahobiy kitobi 1-2-3-4 narhi 200.000
-39082;2300;S-35-27A. 120*30*85 sm S-35-27B. 94*94 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
-39084;2300;S-35-26A. 120*30*85 sm S-35-26B. 90*90 sm OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
-39086;2550;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2550,000
-39088;2300;S-35-35A. 120*30*85 sm S-35-35B. 91*93 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
+39082;2300000;S-35-27A. 120*30*85 sm S-35-27B. 94*94 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
+39084;2300000;S-35-26A. 120*30*85 sm S-35-26B. 90*90 sm OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
+39086;2550000;S-35-28A. 120*30*85 sm S-35-28B. 100*5*83 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2550,000
+39088;2300000;S-35-35A. 120*30*85 sm S-35-35B. 91*93 OYNA PADSTAVKA KOMPLEKT KOTTASI NARXI 2300,000
 39090;52000;SVITILNIK STULCHIKLI YANGICHASI NOMER 2-6 NARXI 52,000
 39098;43000;SVITILNIK detiski NOMER 2-7 NARXI 43,000
 39104;0;Raxmat dastafkami ovoldim rossa zur keldi sifatlari 👍
@@ -13988,8 +13988,8 @@
 39140;11500;No_10-1 Boyi 34 sm Gʻunchasi 12 dona narhi 11,500
 39141;10000;No_10-2 Boyi 30 sm Gʻunchasi 7 dona narhi 10,000
 39142;9000;No_10-3 Boyi 36 sm Gʻunchasi 21 dona narhi 9,000
-39145;1050;Eron barniy arava Narhi 1050.000
-39151;1100;Eron soat (uch ayoq DIYAKO ) Balandligi 169sm Soat uzi 45sm x 45sm Narhi 1100.000
+39145;1050000;Eron barniy arava Narhi 1050.000
+39151;1100000;Eron soat (uch ayoq DIYAKO ) Balandligi 169sm Soat uzi 45sm x 45sm Narhi 1100.000
 39155;600000;eron kartina raz 70/130 Narhi 600.000
 39157;18000;Xlopushka Kodi : 34-1 Narxi 18,000
 39161;18000;Xlopushka Kodi : 34-2 narhi 18,000
@@ -14138,8 +14138,8 @@
 39598;0;Gullar va arginal sharlar xamma xammasi Sovgalar olamidan olingan sifatli barcha barcha foydalangan narsalarim tanlovda adashmadim bu uchun silarga minatdorchilik bildiraman.
 39601;110000;Suviner Love Model 2-16 Narh 110.000
 39602;110000;Suviner Home Model 2-15 Narh 110.000
-39603;1600;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1600,000
-39606;1600;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1600,000
+39603;1600000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik soat padstafkali 55-6 Narhi 1600,000
+39606;1600000;Sungi madel haytech kurinishda uta nafis ishlangan svitilnik padstafkali 55-7 Narhi 1600,000
 39612;17000;Parashut Narhi 17.000
 39617;25000;arganeyzir kiyimlar uchun hitoy mahsuloti 🇨🇳 sifati 👍 N 77-1 razmeri 46*27*19 narhi 25,000 🔥
 39621;92000;arganeyzir kiyimlar uchun hitoy mahsuloti 🇨🇳 sifati 👍 N 77-2 razmeri 34*33*53 narhi 92,000 ✅
@@ -14338,14 +14338,14 @@
 40193;800000;Oyna Kodi : 38-11 Bo’yi : 100 cm Eni : 70 cm Narxi 800,000
 40201;100000;18 tali Atirgul No_59-1 narhi 100,000
 40203;145000;34 tali Atirgul No_59-2 narhi 145,000
-40205;1380;Kod 32-14 Buyi 68 cm duiyametir 60 cm narhi 1380,000
-40209;1200;Kod 32-7 Buyi 67 cm Diametr 50 cm narhi 1200,000
-40213;1100;Kod 32-1 Buyi 58 cm Diametr 47 cm narhi 1100,000
-40216;1425;Kod 32-6 Buyi 68 cm Diametr 60 cm narhi 1425,000
-40220;1050;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
-40223;1050;Kod 32-2 Buyi 53 cm Diametr 47 cm narhi 1050,000
-40227;1150;Kod 32-3 Buyi 58 cm Diametr 47 cm narhi 1150,000
-40232;1270;Kod 32-4 Bo'yi 55 sm Diametri 60 sm narhi 1270,000
+40205;1380000;Kod 32-14 Buyi 68 cm duiyametir 60 cm narhi 1380,000
+40209;1200000;Kod 32-7 Buyi 67 cm Diametr 50 cm narhi 1200,000
+40213;1100000;Kod 32-1 Buyi 58 cm Diametr 47 cm narhi 1100,000
+40216;1425000;Kod 32-6 Buyi 68 cm Diametr 60 cm narhi 1425,000
+40220;1050000;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
+40223;1050000;Kod 32-2 Buyi 53 cm Diametr 47 cm narhi 1050,000
+40227;1150000;Kod 32-3 Buyi 58 cm Diametr 47 cm narhi 1150,000
+40232;1270000;Kod 32-4 Bo'yi 55 sm Diametri 60 sm narhi 1270,000
 40235;0;Kod 32-13 Bo'yi 160 sm Palto diametri 35 sm narhi
 40253;630000;Oyna Kodi : 11-1 Bo’yi : 160 cm Narxi :630,000
 40258;780000;Oyna Kodi : 11-2 Bo’yi : 160 cm Narxi : 780,000
@@ -14392,7 +14392,7 @@
 40423;435000;Yog’och kema Kodi : 11-3 Bo’yi : Narxi 435,000
 40426;310000;Yog’och kema Kodi : 11-4 Bo’yi : Narxi 310,000
 40429;130000;Yog’och kema Kodi : 11-5 Bo’yi : Narxi 130,000
-40432;1050;Yog’och kema Kodi : 11-6 Bo’yi : Narxi 1050,000
+40432;1050000;Yog’och kema Kodi : 11-6 Bo’yi : Narxi 1050,000
 40435;55000;Yog’och kema Kodi : 11-7 Bo’yi : Narxi 55,000
 40438;55000;Yog’och kema Kodi : 11-8 Bo’yi Narxi 55,000
 40441;55000;Yog’och kema Kodi : 11-9 Bo’yi Narxi 55,000
@@ -14400,7 +14400,7 @@
 40447;285000;Shaxmat Kodi : 63-2 Narxi : 285,000
 40450;635000;Shaxmat Kodi : 63-3 Narxi 635,000
 40453;850000;Shaxmat Kodi : 63-4 Narxi 850,000
-40458;1500;narhi 1500,000
+40458;1500000;narhi 1500,000
 40459;0;ajoyib daraht gullarimiz mijozlarimiz uylariga yetib bordi 👍
 40461;38000;Svetilnik Kodi : 15-2 Bo’yi : Narxi 38,000
 40463;45000;Svetilnik Kodi : 15-5 Bo’yi : Narxi 45,000
@@ -14479,16 +14479,16 @@
 40693;48000;Kitob seyf (kichkinasi) No 51-113 Narxi 48,000
 40697;58000;Kitob seyf (sredniy) No 51-114 Narxi 58,000
 40701;93000;Kitob seyf (Kottasi) No 51-115 Narxi 93,000
-40705;1750;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1750,000 kottasi yogʻoch
-40708;1500;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1500,000 kottasi koja
-40711;1400;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1400,000 urtacha koja
+40705;1750000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1750,000 kottasi yogʻoch
+40708;1500000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1500,000 kottasi koja
+40711;1400000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1400,000 urtacha koja
 40714;700000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 700,000 kichigi koja
-40717;1500;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1500,000 urtachasi yogʻoch
+40717;1500000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1500,000 urtachasi yogʻoch
 40720;800000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 800,000 kichigi yogʻoch
-40723;1550;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
+40723;1550000;Zulfiqor qilinch sovgalar olamida Razmeri 140/40sm Narhi 1550,000 Sovgaga juda ajoyib 👍
 40731;975000;geramafon retro 👍 N 1-29 narhi 975.000
 40734;975000;geramafon retro 👍 N 1-29 narhi 975.000
-40738;1300;geramafon gitara retro 👍 N 1-13 narhi 1300.000
+40738;1300000;geramafon gitara retro 👍 N 1-13 narhi 1300.000
 40742;21000;Gul No_43-89 Boyi 72 sm narhi 21,000
 40745;20000;Gul No_43-50 Boyi 68 sm narhi 20,000
 40748;25000;Gul No_43-74 Boyi 87 sm narhi 25,000
@@ -14734,7 +14734,7 @@
 41446;5500;Donali SIFAT meva Pochkada 12 dona xar xil narhi 5500
 41449;100000;Kotta QULUPNAY Uzunligi 32 sm narhi 100, 000
 41450;48000;Donali KOTTA LIMON. UZUNLIGI 23 sm narhi 48,000
-41451;1300;gerb koja idishlari bilan arginal Eng zo'r sovgʻa 👍 Narhi 1300.000
+41451;1300000;gerb koja idishlari bilan arginal Eng zo'r sovgʻa 👍 Narhi 1300.000
 41456;8000;Topper Kodi : 52-11 Narxi 8,000
 41457;8000;Topper Kodi : 52-12 Narxi 8,000
 41462;200000;HOME DECOR KOD 44-1 XITOY RAZMER 35 CM narhi 200,000
@@ -14893,14 +14893,14 @@
 41931;860000;Soat Kodi : 25-7-70-8 Narxi 860,000
 41939;310000;Soat Kodi : 25-7-20-2 Narxi 310,000
 41943;25000;Abadok lenta Kodi : 25-7-52-8 Narxi 25,000
-41951;1270;Nastolni soat Kodi : 22-1 Bo’yi : Eni : Narxi 1270,000
-41953;1050;Nastolni soat Kodi : 22-2 Bo’yi : Eni : Narxi 1050,000
-41955;1170;Nastolni soat Kodi : 22-5 Bo’yi : Eni : Narxi 1170,000
+41951;1270000;Nastolni soat Kodi : 22-1 Bo’yi : Eni : Narxi 1270,000
+41953;1050000;Nastolni soat Kodi : 22-2 Bo’yi : Eni : Narxi 1050,000
+41955;1170000;Nastolni soat Kodi : 22-5 Bo’yi : Eni : Narxi 1170,000
 41957;950000;Nastolni soat Kodi : 22-6 Bo’yi : Eni : Narxi 950,000
-41959;1120;Nastolni soat Kodi : 22-7 Bo’yi : Eni : Narxi 1120,000
-41961;1050;Nastolni soat Kodi : 22-8 Bo’yi : Eni : Narxi 1050,000
-41963;1135;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
-41967;1270;Nastolni soat Kodi : 22-9 Bo’yi : Eni : Narxi 1270,000
+41959;1120000;Nastolni soat Kodi : 22-7 Bo’yi : Eni : Narxi 1120,000
+41961;1050000;Nastolni soat Kodi : 22-8 Bo’yi : Eni : Narxi 1050,000
+41963;1135000;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
+41967;1270000;Nastolni soat Kodi : 22-9 Bo’yi : Eni : Narxi 1270,000
 41969;0;fargonalik mijozimizdan 👍 hammasi nasib qisin 🤲
 41979;3500;Lola geliviy 8 xil rang narhi 3500 donasi
 42007;3500;Lola geliviy 8 xil rang narhi 3500 donasi
@@ -15403,9 +15403,9 @@
 43508;80000;Futlyar No 28-6 Narxi 80,000
 43511;0;Sevgi muhri ❤️ 20/30 sm 55,000 25/30sm 65,000 30/30 sm 75,000 30/40 sm 85,000 sum oq qora keldi
 43521;0;Sevgi muhri ❤️ 20/30 sm 55,000 25/30sm 65,000 30/30 sm 75,000 30/40 sm 85,000 sum oq qora keldi
-43528;3300;Nastolniy soat Kod 1-8 Boyi 1:60 sm Narx 3300,000
-43536;3000;Nastolniy soat Kod 1-16 Boyi 1:50 sm Narx 3000,000
-43542;6750;Nastolniy soat Kod 1-15 Boyi 1:75sm Narx 6750,000
+43528;3300000;Nastolniy soat Kod 1-8 Boyi 1:60 sm Narx 3300,000
+43536;3000000;Nastolniy soat Kod 1-16 Boyi 1:50 sm Narx 3000,000
+43542;6750000;Nastolniy soat Kod 1-15 Boyi 1:75sm Narx 6750,000
 43555;135000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 Kodi 222-11 Narxi 135,000
 43557;117000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 Kodi 222-12 Narxi 117,000
 43559;120000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 Kodi 222-14 Narxi 120,000
@@ -15475,16 +15475,16 @@
 43718;35000;Podsvechnik Kodi : 25-7-65-6 Narxi 35,000 nabor
 43719;65000;Podsvechnik Kodi : 25-7-65-7 Narxi 65,000 nabor
 43720;0;Raxmat kattakon
-43721;3500;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3500,000 yogʻoch
-43723;4600;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 4600,000 yogʻoch
-43726;3250;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3250,000 yogʻoch
-43728;2200;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 2200,000 yogʻoch
-43730;2250;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 2250,000 koja
-43732;1850;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1850,000 koja
-43734;1550;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1550,000 yogʻoch
-43736;1450;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1450,000 yogʻoch
-43738;1350;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1350,000 yogʻoch
-43740;1050;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1050,000 yogʻoch
+43721;3500000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3500,000 yogʻoch
+43723;4600000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 4600,000 yogʻoch
+43726;3250000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3250,000 yogʻoch
+43728;2200000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 2200,000 yogʻoch
+43730;2250000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 2250,000 koja
+43732;1850000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1850,000 koja
+43734;1550000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1550,000 yogʻoch
+43736;1450000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1450,000 yogʻoch
+43738;1350000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1350,000 yogʻoch
+43740;1050000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1050,000 yogʻoch
 43742;38000;Oyna Kodi : 48-3 Narxi 38,000
 43743;72000;Oyna Kodi : 48-15 Narxi 72,000
 43744;44000;Oyna Kodi : 48-8 Narxi 44,000
@@ -15509,16 +15509,16 @@
 43773;140000;Kod 63-3 Xitoy narhi 140,000
 43776;120000;Kod 63-1 Xitoy narhi 120,000
 43778;900000;Tuya tilla 6-4 Narhi 900.000
-43782;1250;Tilla ot 6-6 Narhi 1250.000
+43782;1250000;Tilla ot 6-6 Narhi 1250.000
 43784;680000;Kiyik uta guzal 6-32 Narhi 680.000
 43786;950000;Rameyo va juletta 6-10 Narhi 950.000
-43790;1200;Jirafa balali 6-31 Narhi 1200.000
-43793;2050;Jirafa balali 6-30 Narhi 2050.000
-43796;1250;Kirakadil 6-19 Narhi 1250.000
-43800;1250;Oltin baliq 6-15 Narhi 1250.000
-43802;1250;Oltin baliq 6-14 Narhi 1250.000
-43804;1250;Oltin baliq balali 6-13 Narhi 1250.000
-43806;1250;Bironza ot 6-6 Narhi 1250.000
+43790;1200000;Jirafa balali 6-31 Narhi 1200.000
+43793;2050000;Jirafa balali 6-30 Narhi 2050.000
+43796;1250000;Kirakadil 6-19 Narhi 1250.000
+43800;1250000;Oltin baliq 6-15 Narhi 1250.000
+43802;1250000;Oltin baliq 6-14 Narhi 1250.000
+43804;1250000;Oltin baliq balali 6-13 Narhi 1250.000
+43806;1250000;Bironza ot 6-6 Narhi 1250.000
 43810;0;Gelviy shar donasi Zararsiz 15.000 beramiz
 43824;65000;Organezir yosh qizlar uchun 😍 Sifati A’lo 👍🏻 O’lchami 30/30 sm Kod 4-3 Narxi 65.000 Instagram ❤️
 43827;75000;Organezir yosh qizlar uchun 😍 Sifati A’lo 👍🏻 O’lchami 40/35 sm Kod 4-6 Narxi 75.000 Instagram ❤️
@@ -16009,12 +16009,12 @@
 45123;198000;Shkatulka ND-367 Narhi 198,000 diotli
 45125;198000;Shkatulka D-364 Narhi 198,000 diotli
 45127;230000;Shkatulka D-368 Narhi 230,000 diotli
-45129;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
-45132;2300;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
+45129;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 1100,000
+45132;2300000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 1102 Narhi 2300,000
 45137;950000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 832 Narhi 950,000
 45140;850000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 830 Narhi 850,000
-45143;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
-45148;1100;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
+45143;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 807 Narhi 1100,000
+45148;1100000;Sovgalar uz: uy ofeslat uchun hovo tozalatgich 806 Narhi 1100,000
 45171;280000;al salah soat barcha funksiyalari bor Narhi 280.000
 45174;280000;al salah soat barcha funksiyalari bor Narhi 280.000
 45183;410000;al zuhur soat barcha funksiyalari bor Narhi 410.000
@@ -16692,19 +16692,19 @@
 47486;0;Илёсхон почта хизмати учун яна бир бор ташаккур. 🫡
 47488;210000;saidat asri kitobi turttalik narhi 210.000
 47490;950000;40EB MB-2553-9 razmer 40x38sm narxi:950,000
-47492;1130;50EB MB-2553-10 razmer 50x40sm narxi: 1130,000
-47494;1750;A3-30 MB-2553-13 razmer 45x38sm narxi: 1750,000
-47496;1690;A3-45 MB-2553-15 razmer 45x38sm narxi: 1690,000
-47498;2080;45 otpechatka MB-2553-17 razmer 45x38sm narxi: 2080,000
-47500;1000;D30 MB-2553-18 razmer 30x38sm narxi: 1000,000
-47502;1390;D40 MB-2553-19 razmer 40x38sm narxi: 1390,000
-47504;1790;D50 MB-2553-20 razmer 50x38sm narxi: 1790,000
-47506;1360;30 MB-2553-21 razmer 30x38sm narxi: 1360,000
-47508;1750;45 MB-2553-22 razmer 45x38sm narxi: 1750,000
-47510;1050;A3-30 MB-2553-23 razmer 30x37sm narxi: 1050,000
-47512;1880;G-42 MB-2553-25 razmer 42x38 narxi: 1880,000
-47514;2140;G-56 MB-2553-26 razmer 56x38sm narxi: 2140,000
-47516;1500;MB-2553-24 razmer 31x38sm narxi 1500,000
+47492;1130000;50EB MB-2553-10 razmer 50x40sm narxi: 1130,000
+47494;1750000;A3-30 MB-2553-13 razmer 45x38sm narxi: 1750,000
+47496;1690000;A3-45 MB-2553-15 razmer 45x38sm narxi: 1690,000
+47498;2080000;45 otpechatka MB-2553-17 razmer 45x38sm narxi: 2080,000
+47500;1000000;D30 MB-2553-18 razmer 30x38sm narxi: 1000,000
+47502;1390000;D40 MB-2553-19 razmer 40x38sm narxi: 1390,000
+47504;1790000;D50 MB-2553-20 razmer 50x38sm narxi: 1790,000
+47506;1360000;30 MB-2553-21 razmer 30x38sm narxi: 1360,000
+47508;1750000;45 MB-2553-22 razmer 45x38sm narxi: 1750,000
+47510;1050000;A3-30 MB-2553-23 razmer 30x37sm narxi: 1050,000
+47512;1880000;G-42 MB-2553-25 razmer 42x38 narxi: 1880,000
+47514;2140000;G-56 MB-2553-26 razmer 56x38sm narxi: 2140,000
+47516;1500000;MB-2553-24 razmer 31x38sm narxi 1500,000
 47518;300000;Temir seyf No 61-2 Narxi 300,000
 47521;200000;Temir seyf No 61-4 Narxi 200,000
 47531;98000;HOME DECOR KOD 44-3 XITOY RAZMER 23 CM narhi 98,000
@@ -17336,7 +17336,7 @@
 49198;310000;Svt gul 💐 No_42-2 5xil rangi bor buyi 80sm Narhi 310,000
 49203;245000;Svt gul 💐 No_42-5 5xil rangi bor buyi 70sm Narhi 245,000
 49208;215000;Svt gul 💐 No_42-6 5xil rangi bor buyi 55sm Narhi 215,000
-49216;1050;Svt gul 💐 No_42-7 4 xil rangi bor bo'yi 150 sm Narxi 1050,000 zangoriyam bor
+49216;1050000;Svt gul 💐 No_42-7 4 xil rangi bor bo'yi 150 sm Narxi 1050,000 zangoriyam bor
 49221;12000;gullar uchun gazoni uzida vazalar keldi kod 20-9 narhi 12.000
 49226;8500;gullar uchun gazoni uzida vazalar keldi kod 20-18 buyi10sm narhi 8.500
 49228;10000;gullar uchun gazoni uzida vazalar keldi kod 20-10 narhi 10.000
@@ -17630,13 +17630,13 @@
 50032;10000;Kapalak sumka No_25-11-46-1 Pochkada 10 ta Narhi 10.000
 50039;620000;Azon soat 5vaht azon chaqiradi Narhi 620.000 bulutusli ✅ ❤️ 🔥
 50041;0;Sevgi muhri ❤️ 20/30 sm 55,000 25/30sm 65,000 30/40 sm 85,000 sum
-50051;1400;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1400,000 urtacha koja
+50051;1400000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1400,000 urtacha koja
 50054;800000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 800,000 kichigi koja
-50057;1850;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1850,000
-50058;1900;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
-50059;1900;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
-50060;1900;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
-50061;3200;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3200,000
+50057;1850000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1850,000
+50058;1900000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
+50059;1900000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
+50060;1900000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 1900,000
+50061;3200000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 narhi 3200,000
 50064;10000;Oasis gul uchun pukak 😍 Narhi 10,000
 50065;0;🦋 Kapalak buketlar keldi! Bir-biridan chiroyli va noodatiy kapalak buketlarimiz do‘konimizga yetib keldi. Yaqinlaringizga ajoyib sovg‘a qilish uchun marhamat! 💐 88.833.00.77
 50074;0;💞 Romantik sovg‘a qidiryapsizmi? Uyga to‘ldiradigan chiroyli suvenirlarimiz yetib keldi. Sevgan insoningizni xursand qiladigan eng chiroyli sovg‘alar bizda! ❤️ Sena. 22.000 💣 💣 💣
@@ -17747,7 +17747,7 @@
 50467;85000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 52-2 Narxi 85,000
 50471;75000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 52-5 Narxi 75.000
 50474;85000;Bolajonlar uchun Yumshoq o’yinchoq Sifati A’lo 👍🏻 China maxsuloti 🇨🇳 52-3 Narxi 85,000
-50479;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+50479;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 50484;0;"Assalomu alaykum "" Turfa Sovg'alar Olami"" magazini xaridorlari va ishchi xodimlari Kelayotgan ulug' bayram Xayit ayyom barchangizga muborak bo'lsin 🥳 Ilohim bu bayramlarni ko'pini ko'rish barchamizga nasib qilsin 🤲 Ramaz"
 50485;230000;Sajda mehlik qalinkelinlarga kiyovlarga qudalarga dust va birodarlarga sovga qililar Narhi 230,000 kojali Sovgar olamida
 50489;330000;Sajda mehlik qalinkelinlarga kiyovlarga qudalarga dust va birodarlarga sovga qililar Narhi 330.000 Sovgalar olamida KOTTASI
@@ -17874,9 +17874,9 @@
 50874;680000;Kema Yog'ochli Kod: 25-11-18-1 Narx 680.000
 50876;365000;Kema Yog'ochli Kod: 25-11-18-2 Narx 365.000
 50878;315000;Kema Yog'ochli Kod: 25-11-18-3 Narx 315.000
-50880;1560;Kema Yog'ochli Kod: 25-11-18-4 Narx 1560.000
+50880;1560000;Kema Yog'ochli Kod: 25-11-18-4 Narx 1560.000
 50882;585000;Kema Yog'ochli Kod: 25-11-18-5 Narx 585.000
-50884;1050;Kema Yog'ochli Kod: 25-11-18-6 Narx 1050.000
+50884;1050000;Kema Yog'ochli Kod: 25-11-18-6 Narx 1050.000
 50886;310000;Kema Yog'ochli Kod: 25-11-18-7 Narx 310.000
 50888;365000;Kema Yog'ochli Kod: 25-11-18-9 Narx 365.000
 50890;410000;Kema Yog'ochli Kod: 25-11-18-8 Narxi 410.000
@@ -17897,18 +17897,18 @@
 50921;105000;Savat No_25-7-60-3 Narhi 105.000 3 tasi
 50923;120000;Savat No_25-7-60-1 Narhi 120.000 3 tasi
 50925;550000;Tilifon Kod 40-31 Narx 550,000
-50928;1070;Napolni Soat Kodi: 25-11-31-5 Bo'yi: 1.60sm Narxi 1070.000
-50930;1070;Napolni Soat Kodi: 25-11-31-6 Bo'yi: 1.60sm Narxi 1070.000
+50928;1070000;Napolni Soat Kodi: 25-11-31-5 Bo'yi: 1.60sm Narxi 1070.000
+50930;1070000;Napolni Soat Kodi: 25-11-31-6 Bo'yi: 1.60sm Narxi 1070.000
 50933;950000;Napolni Soat Kodi: 25-11-31-7 Bo'yi: 1.60sm Narxi 950.000
-50935;1120;Napolni Soat Kodi: 25-11-31-8 Bo'yi: 1.70sm Narxi 1120.000
-50938;1070;Napolni Soat Kodi: 25-11-31-4 Bo'yi: 1.60sm Narxi 1070.000
-50941;1000;Napolni Soat Kodi: 25-11-31-2 Bo'yi: 1.60sm Narxi 1000.000
-50943;1070;Napolni Soat Kodi: 25-11-31-1 Bo'yi: 1.60sm Narxi 1070.000
-50946;1000;Napolni Soat Kodi: 25-11-31-10 Narxi 1000.000
-50948;1000;Napolni Soat Kodi: 25-11-31-11 Narxi 1000.000
-50950;1225;Napolni Soat Kodi: 25-11-31-9 Narxi 1225.000
-50954;3150;Pat dekor svet kod 22-7 buyi 2.45sm buyi 200sm Narhi 3150.000
-50955;2950;Pat dekor svet kod 22-8 buyi 2.50sm Narhi 2950.000
+50935;1120000;Napolni Soat Kodi: 25-11-31-8 Bo'yi: 1.70sm Narxi 1120.000
+50938;1070000;Napolni Soat Kodi: 25-11-31-4 Bo'yi: 1.60sm Narxi 1070.000
+50941;1000000;Napolni Soat Kodi: 25-11-31-2 Bo'yi: 1.60sm Narxi 1000.000
+50943;1070000;Napolni Soat Kodi: 25-11-31-1 Bo'yi: 1.60sm Narxi 1070.000
+50946;1000000;Napolni Soat Kodi: 25-11-31-10 Narxi 1000.000
+50948;1000000;Napolni Soat Kodi: 25-11-31-11 Narxi 1000.000
+50950;1225000;Napolni Soat Kodi: 25-11-31-9 Narxi 1225.000
+50954;3150000;Pat dekor svet kod 22-7 buyi 2.45sm buyi 200sm Narhi 3150.000
+50955;2950000;Pat dekor svet kod 22-8 buyi 2.50sm Narhi 2950.000
 50956;66000;Suv bonka Kotta Kodi: 25-4-46-1/8 Narxi 66.000
 50964;35000;Suv bonka o'rtancha Kodi: 25-4-46-9/16 Narxi 35.000
 50972;20000;Suv bonka kichkina Kodi: 25-4-46-17/21 Narxi 20.000
@@ -17960,12 +17960,12 @@
 51076;53000;Bakal Kodi:25-11-19-3 Narxi 53.000
 51077;44000;Bakal Kodi:25-11-19-10 Narxi 44.000
 51078;43000;Bakal Kodi:25-11-19-7 Narxi 43.000
-51080;1125;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
+51080;1125000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
 51081;990000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-20 Narhi 990.000
-51082;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
+51082;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
 51083;930000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-17 Narhi 930.000
-51084;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
-51085;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
+51084;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
+51085;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
 51086;168000;39-10 Narhi 168.000
 51087;165000;39-9 Narhi 165.000
 51088;190000;39-2 Narhi 190.000
@@ -17985,10 +17985,10 @@
 51150;22000;Shisha Svt Kodi: 25-7-7-2 Narxi 22.000
 51158;33000;Shisha Svt Kodi: 25-7-7-8 Narxi 33.000
 51166;150000;fervet aparat sungi madel N 53-3 narhi 150.000
-51167;1400;fervet aparat sungi madel N 53-4 narhi 1400.000
+51167;1400000;fervet aparat sungi madel N 53-4 narhi 1400.000
 51169;800000;fervet aparat sungi madel N 21-2 narhi 800.000
 51170;800000;fervet aparat sungi madel N 21-1 narhi 800.000
-51172;1500;fervet aparat sungi madel N 53-5 narhi 1500.000
+51172;1500000;fervet aparat sungi madel N 53-5 narhi 1500.000
 51177;73000;Svetilnik Kodi:26-3-1-10 Narxi 73.000
 51178;42000;Svetilnik Kodi:26-3-1-11 Narxi 42.000
 51179;6000;Napolnitel No_25-9-19-1 Narhi 6.000
@@ -18029,7 +18029,7 @@
 51237;175000;Keramika vaza No_25-11-20-4 Boyi 23 sm Narhi 175.000
 51239;245000;Keramika vaza No_25-11-20-5 Boyi 25 sm Narhi 245.000
 51242;0;Assalomu alekum raxmat shukrona kunlari silar dekaratevni narsalarin bilan zur utti ballar Juda xursand bulishdi eng sifatli zur narsalar silarda 🥰 🥰 🥰 Alloh ishlaringa baraka bersin 🫶 🫶 🫶 🫶 🤩 🤩 🤩
-51243;1050;Nastolni Soat Kodi:25-1-1-1 Narxi 1050.000
+51243;1050000;Nastolni Soat Kodi:25-1-1-1 Narxi 1050.000
 51244;660000;Nastolni Soat Kodi:25-1-1-2 Narxi 660.000
 51245;18000;Mushuk Kodi : 25-7-5-2 Narxi 18.000
 51248;38000;Mushuk Kodi : 25-7-5-4 Narxi 38.000
@@ -18118,7 +18118,7 @@
 51447;238000;Ochiq diot arginal yangi model sifatida 👍 kod 43-3 Razmer 50-28 Narxi 238.000
 51450;258000;Open diot arginal yangi madel sifato 👍 kod 43-1 razmer 58-28 Narhi 258.000
 51452;950000;Gologramma ekran 3D kod 43-5 Narhi 950.000
-51453;1350;Gologramma ekran 3D kod 43-6 Narhi 1350.000
+51453;1350000;Gologramma ekran 3D kod 43-6 Narhi 1350.000
 51476;13000;Hidli shagam Kodi:25-11-6-13 Narxi 13.000
 51477;9000;Hidli shagam Kodi:25-11-6-12 Narxi 9.000
 51478;52000;Hidli shagam Kodi:25-11-6-9 Narxi 52.000
@@ -18333,12 +18333,12 @@
 52031;0;Chotki tushti gullarin raxmat 👍 guldi turishi 175.000 bugan
 52036;220000;MODEL : JOOD LITE RANGLARI: BLACK-QORA (18-20-22) RED-QIZIL (18-20-22) GREEN-YASHIL (18-20-22) CARAMEL (18-20-22) ULGURCHI NARXI :220.000 razmeri uzgaradi ichidan 3hil chiqadi 👍
 52041;650000;Weslamic iTasbeh Green Black tugagan Rose gold tugagan Narxi 650.000
-52047;1125;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
+52047;1125000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
 52048;990000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-20 Narhi 990.000
-52049;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
+52049;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
 52050;930000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-17 Narhi 930.000
-52051;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
-52052;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
+52051;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
+52052;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
 52055;38000;Shisha vaza No_26-3-16-9 Boyi 24 sm Narhi 38.000
 52057;38000;Shisha vaza No_26-3-16-7 Boyi 23.8 sm Narhi 38.000
 52060;38000;Shisha vaza No_26-3-16-8 Boyi 23.8 sm Narhi 38.000
@@ -18416,9 +18416,9 @@
 52235;156000;T-51-6 Organayzer Narxi: 156.000
 52237;182000;T-52-1 Pat svetilnik Narxi : 182.000
 52239;195000;T-52-3 Pat svetilnik Narxi :195.000
-52241;5700;T-56-14 Gramafon 165 sm Narxi : 5700.000
-52243;4400;T-56-17 Gramafon 145 sm Narxi : 4400.000
-52245;3380;T-67-4 Gramafon Narxi : 3380.000
+52241;5700000;T-56-14 Gramafon 165 sm Narxi : 5700.000
+52243;4400000;T-56-17 Gramafon 145 sm Narxi : 4400.000
+52245;3380000;T-67-4 Gramafon Narxi : 3380.000
 52251;45000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 45.000 ✔️ Malina
 52254;45000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 45.000 ✔️ Qulupnoy
 52255;45000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 45.000 ✔️ Malina
@@ -18437,7 +18437,7 @@
 52280;290000;Statuetka Kodi:26-37-13 Narxi 290.000
 52281;280000;Statuetka Kodi:26-37-14 Narxi 280.000
 52282;500000;Statuetka Kodi:26-37-15 Narxi 500.000
-52283;1350;Statuetka Kodi:26-37-19 Narxi 1350.000
+52283;1350000;Statuetka Kodi:26-37-19 Narxi 1350.000
 52284;340000;Statuetka Kodi:26-3-23-2 Narxi 340.000
 52285;385000;Statuetka Kodi:26-3-23-3 Narxi 385.000
 52286;405000;Statuetka Kodi:26-3-23-5 Narxi 405.000
@@ -18708,7 +18708,7 @@
 52846;73000;🖼️ Uyingizga nafislik baxsh etuvchi zamonaviy foto ramka! 🎁 Ajoyib sovg‘a uchun ideal tanlov. TUR-FA SOVG‘ALAR OLAMI Narhi 73.000 kod 100-11
 52847;110000;🖼️ Uyingizga nafislik baxsh etuvchi zamonaviy foto ramka! 🎁 Ajoyib sovg‘a uchun ideal tanlov. TUR-FA SOVG‘ALAR OLAMI Narhi 110.000 kod 100-12
 52848;150000;🖼️ Uyingizga nafislik baxsh etuvchi zamonaviy foto ramka! 🎁 Ajoyib sovg‘a uchun ideal tanlov. TUR-FA SOVG‘ALAR OLAMI kod 067 Narhi 150.000 Kod 100-13
-52849;6000;🖼️ Uyingizga nafislik baxsh etuvchi zamonaviy vadapat 🎁 Ajoyib sovg‘a uchun ideal tanlov. TUR-FA SOVG‘ALAR OLAMI Narhi 6000.000
+52849;6000000;🖼️ Uyingizga nafislik baxsh etuvchi zamonaviy vadapat 🎁 Ajoyib sovg‘a uchun ideal tanlov. TUR-FA SOVG‘ALAR OLAMI Narhi 6000.000
 52866;100000;Milliy Nabor Razmeri 35-30 Narxi 100.000
 52871;100000;Milliy Nabor Razmeri 35-30 Narxi 100.000
 52876;10000;Milliy Magnit Narxi 10.000
@@ -18726,10 +18726,10 @@
 52904;825000;Manzara daraht 👍 sifatli ishlangan ✅ buyi 2 metr Narhi 825.000
 52905;750000;Manzara daraht 👍 sifatli ishlangan ✅ buyi 2 metr Narhi 750.000
 52906;900000;Manzara daraht 👍 sifatli ishlangan ✅ buyi 2 metr Narhi 900.000
-52907;1150;Manzara daraht 👍 sifatli ishlangan ✅ buyi 160sm Narhi 1150.000
+52907;1150000;Manzara daraht 👍 sifatli ishlangan ✅ buyi 160sm Narhi 1150.000
 52908;880000;Manzara daraht 👍 sifatli ishlangan ✅ buyi 140sm Narhi 880.000
 52909;680000;Manzara gul daraht 👍 sifatli ishlangan ✅ buyi 150sm Narhi 680.000
-52911;1050;Manzara gul daraht 👍 sifatli ishlangan ✅ buyi 160sn Narhi 1050.000
+52911;1050000;Manzara gul daraht 👍 sifatli ishlangan ✅ buyi 160sn Narhi 1050.000
 52914;180000;Nastolni Lampa Kod: 25-11-44-6 Yopiq holatida: 29sm Ochiq holatida: 47sm Narxi 180.000
 52916;180000;Nastolni Lampa Kodi: 25-11-44-5 Bo'yi : 50sm Narxi 180.000
 52918;170000;Nastolni Lampa Kodi: 25-11-44-2 Bo'yi: 48sm Narxi 170.000
@@ -19183,11 +19183,11 @@
 53544;560000;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-13 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 560.000... so'm
 53545;890000;🎶 Retro uslubdagi Gramofon 📦 Kodi: 25-9-1-14 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 890.000... so'm
 53546;950000;🎶 Hashamatli retro Gramofon 📦 Kodi: 25-9-1-15 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 950.000... so'm
-53547;2280;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-16 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 2280.000... so'm
-53548;3360;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-17 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 3360.000... so'm
-53549;3500;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-20 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 3500.000... so'm
+53547;2280000;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-16 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 2280.000... so'm
+53548;3360000;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-17 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 3360.000... so'm
+53549;3500000;🕰 Hashamatli pol Soati 📦 Kodi: 25-9-1-20 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 3500.000... so'm
 53550;660000;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-34 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 660.000... so'm
-53551;1190;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-35 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 1190.000... so'm
+53551;1190000;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-35 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 1190.000... so'm
 53552;75000;💝 Sovg‘a Bakallar 📦 Kodi: 25-11-28-68 ✨ Bolalar uchun ajoyib sovg'a 🔥 Narxi: 75.000... so‘m
 53553;75000;💝 Sovg‘a Bakallar 📦 Kodi: 25-11-28-69 ✨ Bolalar uchun ajoyib sovg'a 🔥 Narxi: 75.000... so‘m
 53554;65000;💝 Sovg‘a Bakallar 📦 Kodi: 25-11-28-70 ✨ Bolalar uchun ajoyib sovg'a 🔥 Narxi: 65.000... so‘m
@@ -19312,8 +19312,8 @@
 53806;350000;NO'MERI 18/43 RAZMERI 70×140 Narhi 350.000
 53812;350000;NO'MERI 18-44 RAZMERI 70×140 Narhi 350.000
 53818;0;NO'MERI 18-45 KAROBKADA 6 DONA 6 XIL CHIQADI RAZMERI 70×140
-53826;1030;KAMIN KOD:27-1 RAZMER:121*13,5*35,5 Narhi 1030.000
-53828;1030;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
+53826;1030000;KAMIN KOD:27-1 RAZMER:121*13,5*35,5 Narhi 1030.000
+53828;1030000;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
 53829;620000;KAMIN KOD:27-3 RAZMER:99*12*28 Narhi 620.000
 53831;620000;KAMIN KOD:27-4 RAZMER:99*12*28 Narhi 620.000
 53832;650000;KAMIN KOD:27-5 RAZMER:101,6*13,2*28 Narhi 650.000
@@ -19729,10 +19729,10 @@
 54477;630000;✨ Dekorativ Kema 📦 Kodi:26-6-30-4 📏 Razmer:60sm 💰 Narxi.630.000so'm
 54478;460000;✨ Dekorativ Kema 📦 Kodi:26-6-30-5 📏 Razmer:60sm 💰 Narxi.460.000so'm
 54479;410000;✨ Dekorativ Kema 📦 Kodi:26-6-30-6 📏 Razmer:60sm 💰 Narxi.410.000so'm
-54480;1650;✨ Dekorativ Kema 📦 Kodi:26-6-30-7 📏 Razmer:100sm 💰 Narxi.1650.000so'm
+54480;1650000;✨ Dekorativ Kema 📦 Kodi:26-6-30-7 📏 Razmer:100sm 💰 Narxi.1650.000so'm
 54481;330000;✨ Dekorativ Kema 📦 Kodi:26-6-30-8 📏 Razmer:50sm 💰 Narxi.330.000so'm
 54482;330000;✨ Dekorativ Kema 📦 Kodi:26-6-30-9 📏 Razmer:50sm 💰 Narxi.330.000so'm
-54483;1250;✨ Dekorativ Kema 📦 Kodi:26-6-30-10 📏 Razmer:100sm 💰 Narxi 1250.000so'm
+54483;1250000;✨ Dekorativ Kema 📦 Kodi:26-6-30-10 📏 Razmer:100sm 💰 Narxi 1250.000so'm
 54484;250000;Gul pastafka No_26-6-3-21 Narhi 250.000
 54486;140000;Gul pastafka No_26-6-3-22 Narhi 140.000
 54488;290000;Gul pastafka No_26-6-31-9 Narhi 290.000
@@ -19870,18 +19870,18 @@
 54785;0;🎈 SHAR UCHUN TO‘PLAM ✨ Sharlarni tez, oson va chiroyli o‘rnatish hamda bezash uchun maxsus to‘plam! 💪 Qulay va mustahkam 🎈 Turli xil sharlar uchun mos 🎉 Tug‘ilgan kun | To‘y | Bayram | Fotozona dekorlari 🌟 Chiroyli shar 
 54786;0;🌫 FOG FLUID — KONSENTRAT ✨ Tuman mashinalari uchun maxsus suyuqlik — quyuq va barqaror tuman effekti! 💍 To‘ylar | 🎤 Konsertlar | 🎧 Klublar | 📸 Foto & Video 🔥 Sahna va tadbirlarga professional muhit va effekt qo‘shing! 📦 
 54787;0;🫧 BUBBLE SOLUTION — 1L ✨ Sifatli ko‘pik suyuqligi — katta va uzoq saqlanadigan pufakchalar uchun! 🎈 Tug‘ilgan kunlar | 💍 To‘ylar | 🎤 Shou & Konsertlar | 📸 Fotozona 💙 Bubble Machine qurilmalari uchun mos — bayramingizga y
-54788;1650;🫧 Pufakcha + 🌫 Tuman + 💡 LED yorug‘lik — barchasi bitta qurilmada! 🎂 Tug‘ilgan kunlar | 💍 To‘ylar | 🎊 Bayramlar | 🎧 Klub va sahna ✨ Tadbirga yanada kreativ va effektli muhit yarating! 📦 Kodi:26-6-22-1 💰 Narxi.1650.000so'
+54788;1650000;🫧 Pufakcha + 🌫 Tuman + 💡 LED yorug‘lik — barchasi bitta qurilmada! 🎂 Tug‘ilgan kunlar | 💍 To‘ylar | 🎊 Bayramlar | 🎧 Klub va sahna ✨ Tadbirga yanada kreativ va effektli muhit yarating! 📦 Kodi:26-6-22-1 💰 Narxi.1650.000so'
 54789;0;🦋 3D MANDALA WIND CHIME ✨ Shamol esganda aylanib, 3D kapalak effekti bilan chiroyli ko‘rinish beradi! 🏡 Uy | 🌿 Bog‘ | 🏢 Ofis | 🎁 Sovg‘a 💎 Nafis dekor • Oson o‘rnatiladi • Har qanday joyga mos 🌬 Shamol esganda makoningizg
 54790;0;shu dekaratsa patimiz 365.000 buldi
 54792;110000;umra stul Narhi 110.000
-54795;1120;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-10 narhi 1120.000
-54796;1200;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-11 narhi 1200.000
+54795;1120000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-10 narhi 1120.000
+54796;1200000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-11 narhi 1200.000
 54797;1400;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-12 narhi 1400.00
-54798;1650;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-13 narhi 1650.000
-54799;1180;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-14 narhi 1180.000
-54800;1750;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-15 narhi 1750.000
-54801;1650;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-16 narhi 1650.000
-54802;1850;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-17 narhi 1850.000
+54798;1650000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-13 narhi 1650.000
+54799;1180000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-14 narhi 1180.000
+54800;1750000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-15 narhi 1750.000
+54801;1650000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-16 narhi 1650.000
+54802;1850000;piknik nabor barchasi arginal narsalari ✅ eng zur sovgʻa 👍 kod 01-17 narhi 1850.000
 54803;30000;tok bargi sifat 🔥 N 12 dona 2,20sm buyi N11-16 Narhi 30.000 pachkasi
 54811;45000;Shisha svetilnik Kodi : 7-7 Narxi 45,000
 54816;23000;Svt shisha Kodi : 7-2 Bo’yi : 10 cm Narxi 23.000
@@ -19962,12 +19962,12 @@
 55028;785000;✨ Babl shar toldirish idishi 📦 Kodi:26-6-36-6 💰 Narxi.785.000so'm
 55033;600000;Azon soat besh vaht azon aytadi sifati 👍 razmeri 90/50sm Narhi 600.000 ✅ ✅
 55038;55000;110-22 Narxi : 55,000
-55039;1125;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
+55039;1125000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
 55040;990000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-20 Narhi 990.000
-55041;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
+55041;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
 55042;930000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-17 Narhi 930.000
-55043;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
-55044;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
+55043;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
+55044;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
 55045;190000;39-2 Narhi 190.000
 55049;210000;39-1 Narhi 210.000
 55052;190000;39-4 Narhi 190.000
@@ -19978,20 +19978,20 @@
 55063;250000;Gul vaza kod 23-22 Narhi 250.000
 55064;240000;Gul vaza kod 23-23 Narhi 240.000
 55065;240000;Gul vaza kod 23-24 Narhi 240.000
-55066;1050;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
+55066;1050000;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
 55069;950000;Nastolni soat Kodi : 22-6 Bo’yi : Eni : Narxi 950,000
-55071;1135;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
+55071;1135000;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
 55073;85000;Statuetka Kodi:25-11-40-1 Narxi 85.000
 55074;88000;Statuetka Kodi:25-11-40-2 Narxi 88.000
 55075;85000;Statuetka Kodi:25-11-40-3 Narxi 85.000
 55076;80000;Statuetka Kodi:25-11-40-4 Narxi 80.000
 55077;60000;Statuetka Kodi:25-11-40-5 Narxi 60.000
 55078;72000;Statuetka Kodi:25-11-40-6 Narxi 72.000
-55079;1000;Napolni Soat Kodi: 25-11-31-10 Narxi 1000.000
-55081;1000;Napolni Soat Kodi: 25-11-31-11 Narxi 1000.000
-55083;1050;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
+55079;1000000;Napolni Soat Kodi: 25-11-31-10 Narxi 1000.000
+55081;1000000;Napolni Soat Kodi: 25-11-31-11 Narxi 1000.000
+55083;1050000;32-5 Buyi 49 cn Diametr 47 cm narhi 1050,000
 55086;950000;Nastolni soat Kodi : 22-6 Bo’yi : Eni : Narxi 950,000
-55088;1135;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
+55088;1135000;Nastolni soat Kodi : 22-10 Bo’yi : Eni : Narxi 1135,000
 55091;0;🌸 SUN’IY ORXIDEYA — UYINGIZGA NAZOKAT VA HASHAMAT! 🌸 🤍 Nafis oq gullardan yaratilgan sun’iy orxideya kompozitsiyasi — interyeringizga o‘zgacha ko‘rk va zamonaviylik baxsh etadi. ✨ Afzalliklari: • 🌿 Tabiiy gullarga juda o
 55092;0;🌸 SUN’IY ORXIDEYA — UYINGIZGA NAZOKAT VA HASHAMAT! 🌸 🤍 Nafis oq gullardan yaratilgan sun’iy orxideya kompozitsiyasi — interyeringizga o‘zgacha ko‘rk va zamonaviylik baxsh etadi. ✨ Afzalliklari: • 🌿 Tabiiy gullarga juda o
 55095;0;🕌 QUR’ON LAVHI — qulay va nafis yechim Qur’on o‘qish va arab alifbosini o‘rganishda yanada qulaylik! 📖 Balandligi va burchagini moslashtirish mumkin bo‘lgan, mustahkam va chiroyli dizayndagi Qur’on lavhi. ✨ Qulay sozlana
@@ -20125,7 +20125,7 @@
 55278;450000;Ekiskulizip moshina 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-2 Narhi 450,000
 55282;440000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-3 Narhi 440,000
 55286;450000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-4 Narhi 450,000
-55291;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+55291;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 55295;840000;Kamputnitsa 😍 Juda antiqa ishlangan N 57-10 Narhi 840,000
 55307;400000;Dekor arginal hitoy 🇨🇳 Razmer 100*100 N_019-5 Narhi 400.000
 55308;330000;Dekor arginal hitoy 🇨🇳 Razmer 100*100 No_036-6 Narhi 330.000
@@ -20392,10 +20392,10 @@
 55631;42000;🔥 Kotta Shar Nabor 📦 Kodi:26-8-6/30 💰 Narxi.42.000 so'm
 55651;42000;🔥 Kotta Shar Nabor 📦 Kodi:26-8-6/30 💰 Narxi.42.000 so'm 🔥
 55662;900000;Akrel arginal ishlangan ✅ Razmer 120/80 Narhi 900.000
-55670;1000;Akrel arginal ishlangan ✅ Razmer 120/80 Narhi 1000.000
+55670;1000000;Akrel arginal ishlangan ✅ Razmer 120/80 Narhi 1000.000
 55680;750000;Akrel 3tali arginal ishlangan ✅ Razmer 140/60 Narhi 750.000
 55689;1000000;Akrel 3tali arginal ishlangan ✅ Razmer 160/80sm Narhi 1000000
-55697;1450;Akrel 3tali arginal ishlangan ✅ Razmer 160/120 sm Narhi 1450.000
+55697;1450000;Akrel 3tali arginal ishlangan ✅ Razmer 160/120 sm Narhi 1450.000
 55707;6000;Празрачни Somka 🛍️ Gullar va No odatiy sovg’alar uchun Ajoyib SOMKA ❗️ O’lchami 20sm 📏 Rangi qora pushti oq Kodi 53-1 Narhi 6,000
 55710;7000;Shaffof sumka 🛍️ Gullar va noodatiy sovg‘alar uchun Ajoyib SUMKA ❗️ O‘lchami 25sm 📏 Rangi oq, pushti, qora Kodi 53-2 Narxi 7,000
 55712;8000;Празрачни Somka 🛍️ Gullar va No odatiy sovg’alar uchun Ajoyib SOMKA ❗️ O’lchami 35sm 📏 Rangi oq qora pushti Kodi 53-3 Narhi 8,000
@@ -20474,12 +20474,12 @@
 55904;35000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 35.000 ✔️
 55905;35000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 35.000 ✔️
 55906;35000;Padarichniy hidli mevachali sovunlar juda chiroyli 💖 Narhi 35.000 ✔️
-55907;1125;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
+55907;1125000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-19 Narhi 1125.000
 55908;990000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-20 Narhi 990.000
-55909;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
+55909;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-18 Narhi 1050.000
 55910;930000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-17 Narhi 930.000
-55911;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
-55912;1050;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
+55911;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-16 Narhi 1050.000
+55912;1050000;Mehmonhona restarand kafe gastintsalar uchun mahsus Aravalar ❤️ sifat 🔥 N 23-21 Narhi 1050.000
 55913;0;New collection Shishali Muhammad No_ 24-12 38000
 55914;0;New collection Shishali Muhammad No_ 24-13 38000
 55915;0;New collection Shishali star 🌟 No_ 24-1 128000
@@ -20749,7 +20749,7 @@
 56377;365000;Svt gul 💐 No_42-1 5xil rangi bor buyi 80sm Narhi 365,000
 56380;310000;Svt gul 💐 No_42-2 5xil rangi bor buyi 80sm Narhi 310,000
 56381;370000;Svt gul 💐 No_42-3 5xil rangi bor buyi 80sm Narhi 370,000
-56384;1050;Svt gul 💐 No_42-7 4 xil rangi bor bo'yi 150 sm Narxi 1050,000 zangoriyam bor
+56384;1050000;Svt gul 💐 No_42-7 4 xil rangi bor bo'yi 150 sm Narxi 1050,000 zangoriyam bor
 56388;210000;Nabor vazamiz uta guzal 37-28 Narhi 210.000
 56389;210000;Nabor vazamiz uta guzal 37-25 Narhi 210.000
 56390;210000;Nabor vazamiz uta guzal 37-18 Narhi 210.000
@@ -20895,7 +20895,7 @@
 56810;560000;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-13 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 560.000... so'm
 56811;890000;🎶 Retro uslubdagi Gramofon 📦 Kodi: 25-9-1-14 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 890.000... so'm
 56812;950000;🎶 Hashamatli retro Gramofon 📦 Kodi: 25-9-1-15 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 950.000... so'm
-56813;1190;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-35 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 1190.000... so'm
+56813;1190000;☎️ Retro uslubdagi dekorativ Telefon 📦 Kodi: 25-9-1-35 ✨ Uy yoki ofis interyeriga o‘zgacha ko‘rk bag‘ishlaydi. 💰 Narxi 1190.000... so'm
 56814;50000;Siren osma 🌸 🌿 No_ 1ta bog'lamida 12dona boladi ❗️ ranglari ass toy va tadbirlar bezagi uchun ajoyib tanlov 🔥 Narhi 50.000 pochkasi
 56821;60000;🐰 Quyoncha shaklidagi dekorativ idish 📦 Kodi:26-4-3-1 ✨ Interyerga o‘zgacha ko‘rk beradi 💰 Narxi.60.000so'm
 56822;88000;🐰 Quyoncha shaklidagi dekorativ idish 📦 Kodi:26-4-3-2 ✨ Interyerga o‘zgacha ko‘rk beradi 💰 Narxi.88.000so'm
@@ -21259,26 +21259,26 @@
 57310;55000;🦁 Avtomobilingiz uchun salobatli bezak va yoqimli ifor! ✨ Arslon va oltinrang tanga dizayni. ☀️ Quyosh yorug‘ligida tangasi aylanadi. 🖤 🤍 Qora va kumushrang taglikli modellari mavjud. Madeli 18-4/037 Narhi 55.000
 57312;98000;Xonangizni yulduzli osmonga aylantiring! 🌌 ✨ 12 xil tasvirli USB proyektor — chiroq ham, ajoyib manzara ham! 💫 MADELI 18-12/075 Narhi 98.000 Arginali ✅
 57318;0;Assalom alaykim mijozlarimiz bugungi kun hammalaringa hayirli busin dukonimiz ochiq keloraslar ✅
-57321;5000;Nastolniy soat Kod 40-21 Boyi 1.50sm Narx 5000,000 🔥 🔥 🔥
-57322;1980;Nastolniy soat Kod 40-23 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
-57323;2180;✨ Napolni Soat 📦 Kodi:25-9-1-16 💰 Narxi.2180.000.so 'm
-57324;3160;✨ Napolni Soat 📦 Kodi:25-9-1-17 💰 Narxi.3160.000.so 'm
-57325;2990;✨ Napolni Soat 📦 Kodi:25-9-1-19 💰 Narxi.2990.000.so 'm
-57326;2990;✨ Napolni Soat 📦 Kodi:25-9-1-20 💰 Narxi.2990.000.so 'm
-57327;1900;✨ Napolni Soat 📦 Kodi:25-9-1-21 💰 Narxi.1900.000.so 'm
-57328;3300;✨ Napolni Soat 📦 Kodi:25-9-1-37 💰 Narxi.3300.000so'm
-57329;1100;✨ Nastolni soat 📦 Kodi:25-9-1-1 💰 Narxi.1100.000.so 'm
+57321;5000000;Nastolniy soat Kod 40-21 Boyi 1.50sm Narx 5000,000 🔥 🔥 🔥
+57322;1980000;Nastolniy soat Kod 40-23 Boyi 1.40 sm Narx 1980,000 😍 😍 😍
+57323;2180000;✨ Napolni Soat 📦 Kodi:25-9-1-16 💰 Narxi.2180.000.so 'm
+57324;3160000;✨ Napolni Soat 📦 Kodi:25-9-1-17 💰 Narxi.3160.000.so 'm
+57325;2990000;✨ Napolni Soat 📦 Kodi:25-9-1-19 💰 Narxi.2990.000.so 'm
+57326;2990000;✨ Napolni Soat 📦 Kodi:25-9-1-20 💰 Narxi.2990.000.so 'm
+57327;1900000;✨ Napolni Soat 📦 Kodi:25-9-1-21 💰 Narxi.1900.000.so 'm
+57328;3300000;✨ Napolni Soat 📦 Kodi:25-9-1-37 💰 Narxi.3300.000so'm
+57329;1100000;✨ Nastolni soat 📦 Kodi:25-9-1-1 💰 Narxi.1100.000.so 'm
 57330;630000;✨ Nastolni Soat 📦 Kodi:25-9-1-38 💰 Narxi.630.000.so 'm
 57331;630000;✨ Nastolni Soat 📦 Kodi:25-9-1-40 💰 Narxi.630.000.so 'm
 57332;630000;✨ Nastolni Soat 📦 Kodi:25-9-1-41 💰 Narxi.630.000.so 'm
-57333;1050;✨ Nastolni Soat 📦 Kodi:25-9-1-42 💰 Narxi.1050.000.so 'm
-57334;1350;✨ Nastolni Soat 📦 Kodi:25-9-1-9 💰 Narxi.1350.000.so 'm
+57333;1050000;✨ Nastolni Soat 📦 Kodi:25-9-1-42 💰 Narxi.1050.000.so 'm
+57334;1350000;✨ Nastolni Soat 📦 Kodi:25-9-1-9 💰 Narxi.1350.000.so 'm
 57335;860000;✨ Nastolni Soat 📦 Kodi:25-7-70-80 💰 Narxi.860.000.so 'm
-57336;1450;✨ Nastolni Soat 📦 Kodi:19-39 💰 Narxi.1450.000so'm
+57336;1450000;✨ Nastolni Soat 📦 Kodi:19-39 💰 Narxi.1450.000so'm
 57337;490000;✨ Nastolni Soat 📦 Kodi:54-22 💰 Narxi.490.000.so 'm
 57338;550000;✨ Nastolni Soat 📦 Kodi:54-24 💰 Narxi.550.000.so 'm
 57339;630000;✨ Nastolni Soat 📦 Kodi: 54-3 💰 Narxi.630.000.so 'm
-57340;1600;✨ Nastolni Soat 📦 Kodi: 54-8 💰 Narxi.1600.000.so 'm
+57340;1600000;✨ Nastolni Soat 📦 Kodi: 54-8 💰 Narxi.1600.000.so 'm
 57341;0;🕯️ Temirli shamdon — soatlar bilan juda chiroyli komplekt bo‘ladi ✨ 📏 Bo‘yi: 32 sm 🔖 №54-30 💰 470 000 so‘m
 57342;560000;✨ Nastolni Soat 📦 Kodi: 19-6 💰 Narxi.560.000.so 'm
 57343;790000;✨ Nastolni Soat 📦 Kodi: 19-27 💰 Narxi.790.000.so 'm
@@ -21361,7 +21361,7 @@
 57430;95000;✨ Kristalli stol chirog‘i 🔥 Nafis dizayn va yoqimli yoritish 📦 Kodi:26-7-26-6 💰 Narxi.95.000so'm
 57431;95000;✨ Kristalli stol chirog‘i 🔥 Nafis dizayn va yoqimli yoritish 📦 Kodi:26-7-26-8 💰 Narxi.95.000so'm
 57432;95000;✨ Kristalli stol chirog‘i 🔥 Nafis dizayn va yoqimli yoritish 📦 Kodi:26-7-26-9 💰 Narxi.95.000so'm
-57433;65000;✨ Zamonaviy LED oynasi 📦 Kodi: 26-3-3-7 💰 Narxi: 65.0000... so'm
+57433;0;✨ Zamonaviy LED oynasi 📦 Kodi: 26-3-3-7 💰 Narxi: 65.0000... so'm
 57434;650000;✨ Zamonaviy LED oynasi 📦 Kodi: 26-3-3-8 💰 Narxi: 650.000... so'm
 57435;680000;✨ Zamonaviy LED oynasi 📦 Kodi: 26-3-3-3 📏 Razmer: 160x50sm 💰 Narxi: 680.000 so'm
 57436;680000;✨ Zamonaviy LED oynasi 📦 Kodi: 26-3-3-4 📏 Razmer: 160x50sm 💰 Narxi: 680.000 so'm
@@ -21512,7 +21512,7 @@
 57693;110000;Kamin Svt 25-7-10-5 Sm 20 narhi 110,000
 57694;150000;Kamin Svt 25-7-10-4 Sm 30 narhi 150,000
 57695;185000;Kamin Svt 25-7-10-6 Sm 20*55 narhi 185,000
-57710;1030;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
+57710;1030000;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
 57713;620000;KAMIN KOD:27-4 RAZMER:99*12*28 Narhi 620.000
 57714;650000;KAMIN KOD:27-5 RAZMER:101,6*13,2*28 Narhi 650.000
 57715;650000;KAMIN KOD:27-6 RAZMER:99*12*28 Narhi 650.000
@@ -21676,7 +21676,7 @@
 57945;950000;Nomer K-9-8 Bo'yiga 56 cm Eniga 46 cm VENTILYATORLI PECHKA SIFATI JUDAYAM ZO'R TO'K SARFI 1kv Narhi 950.000
 57946;750000;Nomer K-13-6 Bo'yiga 46 cm Eniga 36 cm KAMEN PECHKA SIFATI JUDAYAM ZO'R TO'K SARFI 1kv Narhi 750.000
 57947;750000;Nomer K-13-6 Bo'yiga 46 cm Eniga 36 cm KAMEN PECHKA SIFATI JUDAYAM ZO'R TO'K SARFI 1kv Narhi 750.000
-57948;1030;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
+57948;1030000;KAMIN KOD:27-2 RAZMER:121*13,5*35,5 Narhi 1030.000
 57950;620000;KAMIN KOD:27-4 RAZMER:99*12*28 Narhi 620.000
 57951;650000;KAMIN KOD:27-5 RAZMER:101,6*13,2*28 Narhi 650.000
 57952;650000;KAMIN KOD:27-6 RAZMER:99*12*28 Narhi 650.000
@@ -21781,10 +21781,10 @@
 58121;595000;🌸 ✨ NAFIS DEVOR SOATI ✨ 🌸 🏡 Uyingizga o‘zgacha ko‘rk va hasham bag‘ishlaydi! 🔖 Kodi: 31-8 📏 Razmeri: 113/55 💰 Narxi: 595.000 👑 Go‘zallik va sifat — bizda!
 58122;742000;🌸 ✨ NAFIS DEVOR SOATI ✨ 🌸 🏡 Uyingizga o‘zgacha ko‘rk va hasham bag‘ishlaydi! 🔖 Kodi: 31-9 📏 Razmeri: 124/57 💰 Narxi: 742.000 👑 Go‘zallik va sifat — bizda!
 58123;700000;🕰️ Nafis devor soati 🤍 Oq qanotlar, oltin kapalaklar va qora siferblat uyg‘unligi — uyingiz uchun ajoyib bezak! ✨ 🔖 Kodi: 31-14 💰 Narxi: 700.000
-58124;2255;✨ SHOHONA DEKOR KOMPLEKTI ✨ 🌸 Nafis oyna va konsol stol 💎 Oltin rangli hashamatli dizayn 🏡 Uy va mehmonxona interyeri uchun ajoyib tanlov! 🔖 Kodi: 31-10oyna Kodi: 31-11 konsul 💰 Narhi: 💰 Narxi: 2255.000
-58125;2870;👑 SHOHONA OYNA VA KONSOL KOMPLEKTI 👑 🤍 Nafis oq patlar va nafis gullar uyg‘unligi ✨ Oltin rangli hashamatli bezak 🏡 Uy interyeriga o‘zgacha ko‘rk bag‘ishlaydi! 🔖 Kodi:31-12oyna Kod: 31-13 konsul 💰 Narxi: 💰 Narhi 2870.000
-58126;2535;🌸 HASHAMATLI DEKOR KOMPLEKT 🌸 ✨ Oyna + konsol stol 💛 Oltin rangli nafis naqshlar 🏡 Uy interyeriga hashamat bag‘ishlaydi. 🔖 Kodi: 31-15oyna Kodi. 31-16konsul 💰 Narxi: 💰 Narhi 2535.000
-58127;2815;🌸 NAFIS OYNA VA KONSOL KOMPLEKTI 🌸 ✨ Oltin va oq gullar uyg‘unligi 💎 Zamonaviy, hashamatli dizayn 🏡 Uyingizga o‘zgacha fayz va ko‘rk bag‘ishlaydi! 🔖 Kodi: 31-17 oyna Kodi. 31-18 konsul 💰 Narxi: 💰 Narhi 2815.000
+58124;2255000;✨ SHOHONA DEKOR KOMPLEKTI ✨ 🌸 Nafis oyna va konsol stol 💎 Oltin rangli hashamatli dizayn 🏡 Uy va mehmonxona interyeri uchun ajoyib tanlov! 🔖 Kodi: 31-10oyna Kodi: 31-11 konsul 💰 Narhi: 💰 Narxi: 2255.000
+58125;2870000;👑 SHOHONA OYNA VA KONSOL KOMPLEKTI 👑 🤍 Nafis oq patlar va nafis gullar uyg‘unligi ✨ Oltin rangli hashamatli bezak 🏡 Uy interyeriga o‘zgacha ko‘rk bag‘ishlaydi! 🔖 Kodi:31-12oyna Kod: 31-13 konsul 💰 Narxi: 💰 Narhi 2870.000
+58126;2535000;🌸 HASHAMATLI DEKOR KOMPLEKT 🌸 ✨ Oyna + konsol stol 💛 Oltin rangli nafis naqshlar 🏡 Uy interyeriga hashamat bag‘ishlaydi. 🔖 Kodi: 31-15oyna Kodi. 31-16konsul 💰 Narxi: 💰 Narhi 2535.000
+58127;2815000;🌸 NAFIS OYNA VA KONSOL KOMPLEKTI 🌸 ✨ Oltin va oq gullar uyg‘unligi 💎 Zamonaviy, hashamatli dizayn 🏡 Uyingizga o‘zgacha fayz va ko‘rk bag‘ishlaydi! 🔖 Kodi: 31-17 oyna Kodi. 31-18 konsul 💰 Narxi: 💰 Narhi 2815.000
 58129;88000;✨ Juftlik Likopcha Krujka 📦 Kodi:26-7-27-3 💰 Narxi.88.000so'm
 58135;0;🦸‍♂️ CAPTAIN AMERICA 🔹 Bolajonlar uchun ajoyib sovg‘a! 🔹 Chiroyli dizayn va sifatli ishlov 🔹 Qulf va kalitli maxsus quticha 🎁 Sovg‘a uchun ham, shaxsiy buyumlarni saqlash uchun ham ajoyib tanlov! 📩 Buyurtma uchun murojaa
 58142;0;🐻 WINNIE THE POOH KAPILKASI ❤️ 🔸 Bolajonlar uchun ajoyib va yoqimli dizayn! 🔸 Pul yig‘ish uchun chiroyli kapilka 🔸 Sovg‘a uchun ham zo‘r 📩 Buyurtma uchun murojaat qiling! +998888330077 👑 TURFA SOVG‘ALAR OLAMI Narhi 23.00
@@ -22016,7 +22016,7 @@
 58602;450000;Ekiskulizip moshina 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-2 Narhi 450,000
 58606;440000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-3 Narhi 440,000
 58610;450000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-4 Narhi 450,000
-58615;1150;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
+58615;1150000;Ekiskulizip motasikil 👍 Ofeslarga Matiryali temir Sovgaga zur N 61-5 Narhi 1150,000
 58619;840000;Kamputnitsa 😍 Juda antiqa ishlangan N 57-10 Narhi 840,000
 58627;0;Optom mijozlarimiz uchun do'koning to'liq abzori katta video . Video Linki 📱 https://youtu.be/sCWI8l6UpI4 https://youtu.be/sCWI8l6UpI4
 58640;15000;🎁 BAXMAL FUTLYAR ✨ Nafis va zamonaviy dizayn! 💎 Zargarlik buyumlari uchun ideal. 🔹 Kodi: 100-1 💰 Narxi: 15.000so‘m
