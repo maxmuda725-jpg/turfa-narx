@@ -22,7 +22,7 @@ jobs:
       - name: Rasmi yo'q tovarlarga Telegram kanalidan rasm topish
         id: kanal
         continue-on-error: true
-        timeout-minutes: 60
+        timeout-minutes: 30
         env:
           GITHUB_TOKEN: ${{ github.token }}
           TG_RASM: ${{ inputs.tg_rasm || '60' }}

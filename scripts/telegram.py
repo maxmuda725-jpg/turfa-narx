@@ -15,7 +15,7 @@ KANAL = os.environ.get("TG_KANAL", "Sovgalar_optom_quqon")
 POSTLAR, NATIJA = "baza/telegram_postlar.csv", "baza/telegram.csv"
 SAHIFA, RASM = int(os.environ.get("TG_SAHIFA", "60")), int(os.environ.get("TG_RASM", "60"))
 SINOV = os.environ.get("TG_SINOV") == "1"
-QADAM, HAR_TOVARGA = 18, 3
+QADAM, HAR_TOVARGA = 18, 2
 
 KOD = re.compile(r"(?<![\w.,-])[a-zа-я]{0,3}\d+(?:-[a-z0-9]+)+(?![\w-])|(?<![\w.,-])\d{4,6}(?![\w.,-])", re.I)
 SUZ = re.compile(r"[a-zа-яё]{3,}")
@@ -156,36 +156,57 @@ def rasm_havolalari(post):
 def kochirish(mos, rows):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import urllib.parse
-    from rasm_arxiv import find_asset, gh, target_release
-    bor = natija_oqi()
-    qoldiq = lambda r: float(r["qoldiq"] or 0) > 0
-    kerak = sorted((r for r in rows if not r["rasm"] and r["kod"] in mos and r["kod"] not in bor), key=lambda r: not qoldiq(r))[:RASM]
-    rel = target_release() if kerak else None
-    yangi = 0
-    for r in kerak:
-        sku, olindi = r["kod"], []
-        for post in mos[sku][:2]:
-            for u in rasm_havolalari(post):
-                if len(olindi) >= HAR_TOVARGA: break
-                d = get(u)
-                if not d or len(d) < 3000: continue
-                nom = f"tg_{re.sub(r'[^A-Za-z0-9-]', '', sku)}_{post}_{len(olindi) + 1}.jpg"
-                yukla = lambda: gh("POST", "", raw=d, ctype="image/jpeg", base=rel["upload_url"].split("{")[0] + "?" + urllib.parse.urlencode({"name": nom}))
-                st, a = yukla()
-                if st == 422:
-                    a = find_asset(nom)
-                    if a is None:
-                        rel = target_release(); st, a = yukla()
-                        if st >= 300: a = None
-                elif st >= 300: a = None
-                if a: olindi.append([sku, post, a["browser_download_url"], a["id"]])
-            if olindi: break
-        if olindi: bor[sku] = olindi; yangi += 1
-        time.sleep(.3)
-    with open(NATIJA, "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f, delimiter=";", lineterminator="\n"); w.writerow(["kod", "post", "havola", "asset_id"])
-        for s in sorted(bor): w.writerows(bor[s])
-    print(f"Kanaldan rasm olindi: {yangi} ta tovar, jami {len(bor)}")
+    from rasm_arxiv import REPO, gh, target_release
+    natija = natija_oqi()
+    kerak = sorted((r for r in rows if not r["rasm"] and r["kod"] in mos and r["kod"] not in natija),
+                   key=lambda r: not float(r["qoldiq"] or 0) > 0)[:RASM]
+    toza = lambda sku: re.sub(r"[^A-Za-z0-9-]", "", sku)
+    bor = collections.defaultdict(list)          # avval yuklangan, lekin ro'yxatga yozilmay qolganlari
+    if kerak:
+        for rl in gh("GET", f"/repos/{REPO}/releases?per_page=100")[1]:
+            if not re.fullmatch(r"rasmlar-\d+", str(rl.get("tag_name", ""))): continue
+            for sah in range(1, 11):
+                aa = gh("GET", f"/repos/{REPO}/releases/{rl['id']}/assets?per_page=100&page={sah}")[1]
+                for x in aa:
+                    m = re.fullmatch(r"tg_(.+)_(\d+)_\d+\.jpg", x["name"])
+                    if m: bor[m[1]].append([m[2], x["browser_download_url"], x["id"]])
+                if len(aa) < 100: break
+    rel, soni, yangi, xato = None, 0, 0, 0
+
+    def yukla(nom, d):
+        """GitHub ko'p yuklashda vaqtincha to'xtatib qo'yadi — kutib qayta uriniladi."""
+        nonlocal rel, soni
+        for urinish in range(3):
+            try:
+                if rel is None or soni % 50 == 0: rel = target_release()   # reliz to'lsa yangisiga o'tadi
+                st, a = gh("POST", "", raw=d, ctype="image/jpeg",
+                           base=rel["upload_url"].split("{")[0] + "?" + urllib.parse.urlencode({"name": nom}))
+                if st < 300: soni += 1; return a
+                print("Yuklanmadi:", nom, st, str(a)[:150])
+            except Exception as e:
+                print("Yuklanmadi:", nom, type(e).__name__)
+            rel = None; time.sleep(20 * (urinish + 1))
+        return None
+
+    try:
+        for r in kerak:
+            sku = r["kod"]; olindi = [[sku, *x] for x in bor.get(toza(sku), [])[:HAR_TOVARGA]]
+            for post in mos[sku][:2]:
+                if olindi: break
+                for u in rasm_havolalari(post)[:HAR_TOVARGA]:
+                    d = get(u)
+                    if not d or len(d) < 3000: continue
+                    a = yukla(f"tg_{toza(sku)}_{post}_{len(olindi) + 1}.jpg", d)
+                    if a: olindi.append([sku, post, a["browser_download_url"], a["id"]])
+                    else: xato += 1
+                    time.sleep(.8)
+            if olindi: natija[sku] = olindi; yangi += 1
+            if xato >= 3: print("GitHub hozir qabul qilmayapti — qolgani keyingi ishda"); break
+    finally:                                      # nima bo'lsa ham olinganlari yozib qo'yiladi
+        with open(NATIJA, "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, delimiter=";", lineterminator="\n"); w.writerow(["kod", "post", "havola", "asset_id"])
+            for s in sorted(natija): w.writerows(natija[s])
+        print(f"Kanaldan rasm olindi: {yangi} ta tovar, jami {len(natija)}, navbatda edi {len(kerak)}")
 
 
 def main():
