@@ -49,6 +49,7 @@ $U shot 01c-profil-past
 adb shell input swipe 540 700 540 1700 300; sleep 1
 check $U has "Qidiruv"
 check $U has "Rasm bilan topish"
+check $U has "Shtrix-kod skaneri"
 end
 
 step "2. Qidiruv: vaza"
@@ -156,6 +157,19 @@ check $U tap "Qidiruv"
 check $U tap "Kod yoki nom"; sleep 1
 adb shell input text "tugagan"; sleep 1
 adb shell input keyevent 111
+end
+
+step "11c. Shtrix-kod bilan qidirish"
+check $U tap "Qidiruv"
+check $U tap "Kod yoki nom"; sleep 1
+adb shell input text "2000000044552"; sleep 2
+adb shell input keyevent 111
+$U shot 22-shtrix-qidiruv
+check $U has "Joynamoz idish"
+check $U has "Shtrix-kodni skanerlash"
+check $U tap "Shtrix-kodni skanerlash"; sleep 5
+$U shot 23-skaner
+adb shell input keyevent 4; sleep 2; adb shell input keyevent 4; sleep 1
 end
 
 step "12. Oddiy xodim: kategoriya/polka o'zgartirish yashirin"

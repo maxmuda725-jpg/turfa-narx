@@ -446,6 +446,7 @@ class MainActivity : Activity() {
     // Tovarga rasm yuklash (hamma telefonga)
     private val REQ_UP_CAM = 79
     private val REQ_UP_GAL = 80   // Diqqat: REQ_ raqamlari takrorlanmasin — rasm boshqa funksiyaga ketib qoladi
+    private val REQ_BAR_CAM = 81  // shtrix-kod rasmi (Google skaneri ishlamagan telefonda)
     private var upProduct: Product? = null
     private var upPending: File? = null
     private var upDone: ((Int) -> Unit)? = null   // kod ro'yxatidan kelinganda: yuklangach shu chaqiriladi
@@ -632,6 +633,7 @@ class MainActivity : Activity() {
         searchRow.addView(field, LinearLayout.LayoutParams(0, dp(52), 1f))
         searchRow.addView(pill("📷", INK, Color.WHITE, 22f) { photoMenu() }.apply { contentDescription = "Rasm bilan qidirish" },
             LinearLayout.LayoutParams(dp(54), dp(52)).apply { leftMargin = dp(8) })
+        searchRow.addView(barBtn(INK, Color.WHITE), LinearLayout.LayoutParams(dp(54), dp(52)).apply { leftMargin = dp(8) })
         head.addView(searchRow, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(12) })
         screen.addView(head)
         headView = head
@@ -759,6 +761,61 @@ class MainActivity : Activity() {
             }.show()
     }
 
+    // ---------------------------------------------------------------- shtrix-kod skaneri
+    private val BAR = "|||"
+    private fun barIcon(fg: Int, back: android.graphics.drawable.Drawable, h: Int, v: Int) =
+        android.graphics.drawable.LayerDrawable(arrayOf(back, Shtrix.Icon(fg))).apply { setLayerInset(1, h, v, h, v) }
+
+    private fun barBtn(fg: Int, bg: Int) = pill("", fg, bg) { barScan() }.apply {
+        background = barIcon(fg, box(bg, 22), dp(14), dp(13)); contentDescription = "Shtrix-kodni skanerlash"
+    }
+
+    private fun barScan() {
+        hideKb(search)
+        Shtrix.live(this, ok = { if (!isFinishing) barFound(it) }, fail = {
+            if (!isFinishing) AlertDialog.Builder(this).setTitle("Skaner ochilmadi")
+                .setMessage("Birinchi marta internet kerak bo'lishi mumkin. Hozircha shtrix-kodni yaqindan rasmga oling, ilova uni o'zi o'qiydi.")
+                .setPositiveButton("📷 Rasmga olish") { _, _ -> openCamera(REQ_BAR_CAM) }
+                .setNegativeButton("Yopish", null).show()
+        })
+    }
+
+    private fun barPhoto(uri: Uri) {
+        val wait = AlertDialog.Builder(this).setMessage("Shtrix-kod o'qilmoqda…").setCancelable(false).show()
+        Thread {
+            val codes = try { Shtrix.fromPhoto(InputImage.fromBitmap(Visual.bitmap(this, uri, 1600), 0)) } catch (_: Throwable) { emptyList() }
+            main.post {
+                if (isFinishing) return@post
+                wait.dismiss()
+                val c = codes.firstOrNull { Shtrix.find(all, it).isNotEmpty() } ?: codes.firstOrNull()
+                if (c != null) barFound(c)
+                else AlertDialog.Builder(this).setTitle("Shtrix-kod o'qilmadi")
+                    .setMessage("Kod tiniq va to'liq tushsin: yaqinroq keling, yorug' joyda oling.")
+                    .setPositiveButton("📷 Qayta olish") { _, _ -> openCamera(REQ_BAR_CAM) }
+                    .setNegativeButton("Yopish", null).show()
+            }
+        }.start()
+    }
+
+    /** Topilsa — tovar ro'yxatda ochiladi (polkaga joylash rejimi saqlanadi), bo'lmasa kod ko'rsatiladi. */
+    private fun barFound(code: String) {
+        val hits = Shtrix.find(all, code)
+        if (hits.isEmpty()) {
+            AlertDialog.Builder(this).setTitle("Bazada yo'q")
+                .setMessage("Shtrix-kod: $code\n\nBu kodli tovar topilmadi. Yangi tovar bo'lsa, 🔄 bilan bazani yangilab ko'ring.")
+                .setPositiveButton("Qayta skanerlash") { _, _ -> barScan() }
+                .setNegativeButton("Yopish", null).show()
+            return
+        }
+        photoHits = null; photoVec = null; photoUri = null; photoCodes = emptyList(); photoCodeDoubt = false; shelfRows = null
+        favMode = false; catSel = null; noPhotoMode = false; polkaView = null; clearSpecial(); searchOpen = true
+        if (kassaScreen.visibility == View.VISIBLE) showKassa(false)
+        val q = hits[0].barcode
+        if (search.text.toString() != q) search.setText(q) else refresh()
+        search.setSelection(search.text.length)
+        listView.setSelection(0)
+    }
+
     /** Kategoriya chiplari: faqat tovari bor kategoriyalar; tanlangani yashil. */
     private fun fillChips() {
         val sig = "${all.size}|${catSel?.first}|${Cats.cats.size}"
@@ -861,6 +918,7 @@ class MainActivity : Activity() {
         }
         sbar.addView(TextView(this).apply { text = "🔍  Kod yoki nom yozing…"; textSize = 16f; setTextColor(MUTED) }, LinearLayout.LayoutParams(0, -2, 1f))
         sbar.addView(pill("📷", Color.WHITE, GREEN, 20f) { photoPick() }.apply { contentDescription = "Rasm bilan qidirish" }, LinearLayout.LayoutParams(dp(50), dp(44)))
+        sbar.addView(barBtn(Color.WHITE, GREEN), LinearLayout.LayoutParams(dp(50), dp(44)).apply { leftMargin = dp(6) })
         wrap.addView(pop(sbar), LinearLayout.LayoutParams(-1, dp(56)).apply { setMargins(dp(8), dp(12), dp(8), 0) })
 
         // Asosiy ro'yxat (Telegram sozlamalari kabi)
@@ -868,6 +926,7 @@ class MainActivity : Activity() {
         val groups = listOf(
             listOf(
                 Row("📷", GREEN, "Rasm bilan topish", "Tovar yoki yozilgan kod", "") { photoPick() },
+                Row(BAR, Color.parseColor("#0F766E"), "Shtrix-kod skaneri", "Yorliqdagi chiziqli kod", "") { barScan() },
                 Row("🏷", RED, "Kod chiqarish", "Yorliq ro'yxati", if (kodN > 0) "$kodN" else "") { kodList() },
                 Row("💰", Color.parseColor("#F59E0B"), "Puliga mos tovar", "Mijoz: «100 mingga nima bor?»", "") { priceMenu() },
             ),
@@ -892,7 +951,8 @@ class MainActivity : Activity() {
                 }
                 press(row)
                 row.addView(TextView(this).apply {
-                    text = r.icon; textSize = 19f; gravity = Gravity.CENTER; background = box(r.color, 12)
+                    text = if (r.icon == BAR) "" else r.icon; textSize = 19f; gravity = Gravity.CENTER
+                    background = if (r.icon == BAR) barIcon(Color.WHITE, box(r.color, 12), dp(9), dp(11)) else box(r.color, 12)
                 }, LinearLayout.LayoutParams(dp(40), dp(40)).apply { rightMargin = dp(14) })
                 val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
                 col.addView(TextView(this).apply { text = r.title; textSize = 16f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD })
@@ -953,7 +1013,7 @@ class MainActivity : Activity() {
         }
         if (!Regex("^\\d{1,3}([ .,]?\\d{3})+$").matches(t)) return null
         val v = t.filter { it.isDigit() }.toLongOrNull() ?: return null
-        return v.takeIf { it >= 1000 && it % 500 == 0L }   // 4339 kabi kodlar narx emas
+        return v.takeIf { it in 1000L..100_000_000L && it % 500 == 0L }   // 4339 kabi kodlar va 13 xonali shtrix-kodlar narx emas
     }
 
     private fun openSpecial(kind: String?, range: Pair<Long, Long>? = null, alt: Product? = null) {
@@ -1608,13 +1668,14 @@ class MainActivity : Activity() {
         val uri = when (requestCode) {
             REQ_GALLERY, REQ_PHOTO_GAL, REQ_SHELF_GAL -> data?.data
             REQ_KOD_CAM -> camUri ?: FileProvider.getUriForFile(this, "$packageName.files", File(File(cacheDir, "cam"), "tovar.jpg"))
-            REQ_CAMERA, REQ_PHOTO_CAM, REQ_TEACH, REQ_SHELF_CAM -> camUri
+            REQ_CAMERA, REQ_PHOTO_CAM, REQ_TEACH, REQ_SHELF_CAM, REQ_BAR_CAM -> camUri
             else -> null
         } ?: return
         when (requestCode) {
             REQ_PHOTO_CAM, REQ_PHOTO_GAL -> photoSearch(uri)
             REQ_SHELF_CAM, REQ_SHELF_GAL -> shelfSearch(uri)
             REQ_KOD_CAM -> kodPhotoSave(uri)
+            REQ_BAR_CAM -> barPhoto(uri)
             REQ_TEACH -> teachFor?.let { teachSave(it, uri) }
             else -> recognize(uri)
         }
