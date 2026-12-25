@@ -56,6 +56,8 @@ android {
 }
 dependencies {
     implementation("com.google.mlkit:text-recognition:16.0.1")
+    implementation("com.google.mlkit:barcode-scanning:17.3.0")                    // shtrix-kod: rasmdan (internetsiz)
+    implementation("com.google.android.gms:play-services-code-scanner:16.1.0")   // shtrix-kod: jonli skaner
     implementation("com.google.mediapipe:tasks-vision:0.10.14")
     implementation("androidx.core:core:1.13.1")
 }
