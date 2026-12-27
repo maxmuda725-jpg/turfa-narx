@@ -24,6 +24,9 @@ SIDE = 640      # ilovada ham shu o'lcham
 CROP = os.environ.get("EMBED_CROP") == "1"   # har rasmdan yana "tovarning o'zi" qirqimi (#q) — fon kamroq ta'sir qiladi
 DETECTOR = os.environ.get("EMBED_DETECTOR", "detector.tflite")
 CHUNK = 64
+# Kanal rasmlari (scripts/kanal.py): rasmi BOR tovarlarga ham qo'shiladi, faqat qidiruv uchun (ilovada ko'rsatilmaydi).
+# Rasm saqlanmaydi, faqat vektori: havolasi "tg:<post>:<n>".
+KANAL = int(os.environ.get("EMBED_KANAL", "0"))   # bir ishda ko'pi bilan nechta tovar
 
 
 def read_bin(path):
@@ -68,6 +71,16 @@ def fetch(url):
         return url, None
 
 
+def ochish(url, data):
+    """Yuklab olingan bayt -> massiv (fetch bilan bir xil tayyorlanadi)."""
+    try:
+        img = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert("RGB")
+        img.thumbnail((SIDE, SIDE))
+        return url, np.ascontiguousarray(np.asarray(img, dtype=np.uint8))
+    except Exception:
+        return url, None
+
+
 def main_crop(arr, det):
     """Rasmdagi asosiy buyumni (markazga yaqin, katta) qirqib olish. Ilovadagi Shelf.mainCrop bilan bir xil."""
     h, w = arr.shape[:2]
@@ -104,6 +117,17 @@ def main():
     old_dim, old = read_bin(OUT)
     known = {url: vec for _, url, vec in old}
     todo = sorted({u for _, u in items if u not in known or (CROP and u + "#q" not in known)})
+    kanal = {}
+    if KANAL:
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import kanal as K
+            juft, kanal = K.navbat(rows, known, KANAL)      # juft: [(key, "tg:post:n")], kanal: {"tg:post:n": bayt}
+            items += juft
+            todo += sorted(kanal)
+        except Exception as e:
+            sys.exit(f"Kanal rasmlari: {type(e).__name__}: {e}")   # yarim fayl yozilmasin, eskisi qoladi
+    olish = lambda u: ochish(u, kanal[u]) if u in kanal else fetch(u)
     print(f"Rasmli tovar: {len({k for k, _ in items})}, rasm: {len(items)}, oldin hisoblangan: {len(known)}, yangi: {len(todo)}")
 
     dim = old_dim
@@ -120,7 +144,7 @@ def main():
         done = 0
         with ThreadPoolExecutor(16) as pool:
             for i in range(0, len(todo), CHUNK):
-                for url, arr in pool.map(fetch, todo[i:i + CHUNK]):
+                for url, arr in pool.map(olish, todo[i:i + CHUNK]):
                     if arr is None:
                         continue
                     v = vec(arr)

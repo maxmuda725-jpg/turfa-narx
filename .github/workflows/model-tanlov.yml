@@ -31,6 +31,9 @@ jobs:
       - name: Fonni olib tashlash sinovi
         if: inputs.diag == 'fon'
         run: python3 scripts/model_tanlov.py --fon
+      - name: Kanal rasmlari sinovi
+        if: inputs.diag == 'kanal'
+        run: python3 scripts/kanal_sinov.py
       - name: Natijani diag tarmog'iga
         if: inputs.diag != 'no'
         run: |

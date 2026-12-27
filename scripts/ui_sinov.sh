@@ -159,6 +159,19 @@ adb shell input text "tugagan"; sleep 1
 adb shell input keyevent 111
 end
 
+step "11d. Kunlik rasmga olish ro'yxati"
+check $U tap "Qidiruv"
+adb shell input swipe 540 1800 540 500 300; sleep 1
+adb shell input swipe 540 1800 540 500 300; sleep 1
+check $U tap "Bugun rasmga olish"
+$U shot 24-rasmga-olish
+check $U has "📸 Bugun rasmga olinadigan: 50 ta"
+check $U tap "📸 Rasmga olish"
+$U shot 25-rasm-oynasi
+check $U has "🖼 Galereyadan"
+adb shell input keyevent 4; sleep 1
+end
+
 step "11c. Shtrix-kod bilan qidirish"
 check $U tap "Qidiruv"
 check $U tap "Kod yoki nom"; sleep 1

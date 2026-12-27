@@ -935,6 +935,7 @@ class MainActivity : Activity() {
                 Row("🎁", Color.parseColor("#DB2777"), "Yangi kelgan", "Oxirgi 20 kun", if (newN > 0) "$newN" else "") { openSpecial("new") },
                 Row("📍", Color.parseColor("#7C3AED"), "Polkalar", "Qaysi tovar qayerda", "") { polkaMenu() },
                 Row("⭐", Color.parseColor("#CA8A04"), "Sevimlilar", if (favs.isEmpty()) "Tez topiladiganlar" else "${favs.size} ta", "") { toggleFavMode() },
+                Row("📸", Color.parseColor("#0369A1"), "Bugun rasmga olish", "Ko'p sotiladigan, lekin rasmi yo'q", shootDone().let { if (it > 0) "✓ $it" else "" }) { openSpecial("shoot") },
                 Row("🚫", Color.parseColor("#64748B"), "Rasmi yo'qlar", "${group(noPhoto.toLong())} ta — rasmga oling", "") { openNoPhoto() },
             ),
         )
@@ -1038,6 +1039,7 @@ class MainActivity : Activity() {
             return "💰 ${priceLabel(lo, hi)}lik tovarlar" + (cat?.let { " · ${it.second ?: it.first}" } ?: "") to list
         }
         return when (special) {
+            "shoot" -> "📸 Bugun rasmga olinadigan" to shootList()
             "hot" -> {
                 val byCode = all.groupBy { it.code }
                 "🔥 Ko'p sotiladi (30 kun)" to Hot.codes().flatMap { byCode[it].orEmpty() }.distinctBy { it.key }
@@ -1100,6 +1102,19 @@ class MainActivity : Activity() {
     // Bosh ekran raqamlari: baza o'zgarganda bir marta hisoblanadi (har chizishda emas — sekin telefonda qotmasin)
     private var homeStatsKey: Any? = null
     private var homeStatsVal = 0 to 0
+    // ---------------------------------------------------------------- 📸 kunlik rasmga olish ro'yxati
+    private val SHOOT_N = 50
+    /** Do'konda bor, lekin rasmi yo'q tovarlar: avval ko'p sotiladigan, keyin yangi, keyin kategoriya bo'yicha. Yuklangani darrov tushib qoladi. */
+    private fun shootList(): List<Product> {
+        val hot = Hot.codes().withIndex().associate { it.value to it.index }
+        return all.filter { it.photo.isBlank() && Search.stockRank(it) == 0 && myPhoto(it) == null }
+            .sortedWith(compareBy<Product>({ hot[it.code] ?: Int.MAX_VALUE }, { if (isNew(it)) 0 else 1 }, { Cats.of(it).first }, { it.nameLower }))
+            .take(SHOOT_N)
+    }
+    private fun shootPrefs() = getSharedPreferences("rasmga", MODE_PRIVATE)
+    private fun shootDone(): Int = shootPrefs().let { if (it.getString("kun", "") == today) it.getInt("soni", 0) else 0 }
+    private fun shootCount() { val n = shootDone() + 1; shootPrefs().edit().putString("kun", today).putInt("soni", n).apply() }
+
     private fun homeStats(): Pair<Int, Int> {
         if (homeStatsKey !== all) {
             homeStatsVal = all.count { it.photo.isBlank() } to all.mapTo(HashSet()) { Cats.of(it).first }.size
@@ -1243,6 +1258,9 @@ class MainActivity : Activity() {
         }, LinearLayout.LayoutParams(0, dp(48), 1f))
         card.addView(addRow, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
 
+        if (special == "shoot") card.addView(pill("📸 Rasmga olish", Color.WHITE, Color.parseColor("#0369A1"), 16f) { uploadFor(p) },
+            LinearLayout.LayoutParams(-1, dp(50)).apply { topMargin = dp(10) })
+
         polkaAdd?.let { target ->
             val here = target in locs
             card.addView(pill(if (here) "✓ ${Polka.label(target)} da — olib tashlash" else "📍 ${Polka.label(target)} ga qo'yish",
@@ -1274,7 +1292,7 @@ class MainActivity : Activity() {
                 background = box(tint(Color.parseColor("#F2A900"), 34), 12)
                 setOnClickListener { favMode = false; refresh() }
             }
-            if (t.startsWith("💰") || t.startsWith("🔥") || t.startsWith("🆕") || t.startsWith("🔁")) {
+            if (t.startsWith("💰") || t.startsWith("📸") || t.startsWith("🔥") || t.startsWith("🆕") || t.startsWith("🔁")) {
                 background = box(tint(GREEN, 30), 12); setTextColor(GREEN)
                 setOnClickListener { clearSpecial(); refresh() }
             }
@@ -3112,10 +3130,12 @@ class MainActivity : Activity() {
             shown = listOf<Any>("$title: ${res.size} ta   ✕ yopish") + res
             info.text = when {
                 base.isEmpty() -> when {
+                    special == "shoot" -> "Do'konda bor hamma tovarning rasmi bor 👏"
                     special == "hot" -> "Ro'yxat hali yuklanmagan — internetni yoqib 🔄 ni bosing"
                     special == "new" -> "Oxirgi 20 kunda yangi tovar qo'shilmagan"
                     else -> "Mos tovar topilmadi"
                 }
+                special == "shoot" && q.isBlank() -> "Bugun bu telefonda: ${shootDone()} ta tovar. Tovarning o'zini oddiy suratga oling: 2–3 tomondan, bezaksiz, AI ishlatmang."
                 q.isBlank() -> if (priceRange != null) "Faqat do'konda bor tovarlar. Bitta turini ko'rish uchun tepadagi tugmani bosing (masalan 🏺 Vazalar)" else "Ichidan qidirish uchun yozing"
                 res.isEmpty() -> "Topilmadi: \"${q.trim()}\""
                 else -> "Topildi: ${res.size} ta"
@@ -3393,6 +3413,7 @@ class MainActivity : Activity() {
                     }
                 } catch (e: Exception) { lastErr = "Internet yo'q yoki server javob bermadi" }
             }
+            if (sent.isNotEmpty() && p.photo.isBlank() && myPhoto(p) == null) shootCount()
             if (sent.isNotEmpty()) {   // kartada darrov ko'rinsin (baza yangilanguncha) — HAMMA yuklangan rasmlar
                 val dir = File(filesDir, "myphoto").apply { mkdirs() }
                 val paths = ArrayList<String>()
@@ -3415,7 +3436,7 @@ class MainActivity : Activity() {
             }
             main.post {
                 wait.dismiss()
-                if (ok > 0) adapter.notifyDataSetChanged()
+                if (ok > 0) { if (special == "shoot") refresh() else adapter.notifyDataSetChanged() }
                 if (unauthorized) {
                     if (BuildConfig.RASM_APP_KEY.isBlank()) prefs().edit().remove("key").apply()
                     alert("Ruxsat yo'q", if (BuildConfig.RASM_APP_KEY.isBlank()) "Ulanish kaliti noto'g'ri. Qayta yuklab, to'g'ri kalitni kiriting."
