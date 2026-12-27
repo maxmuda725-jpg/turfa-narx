@@ -15,9 +15,9 @@ jobs:
         with: { python-version: '3.11' }
       - name: O'rnatish
         run: |
-          pip install -q "mediapipe==0.10.14" "numpy<2" pillow
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q transformers
+          pip install -q "mediapipe==0.10.21" "numpy<2" pillow
+          [ "${{ inputs.diag }}" = kanal ] || pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          [ "${{ inputs.diag }}" = kanal ] || pip install -q transformers
           curl -fsSL -o small.tflite https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/latest/mobilenet_v3_small.tflite
           curl -fsSL -o detector.tflite https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/latest/efficientdet_lite0.tflite
           curl -fsSL -o magic.tflite https://storage.googleapis.com/mediapipe-models/interactive_segmenter/magic_touch/float32/latest/magic_touch.tflite
