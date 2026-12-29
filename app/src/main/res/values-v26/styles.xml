@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Qora "gologramma" ko'rinishi. values va values-v26 bir xil, faqat shrift 26 dan boshlab -->
+    <style name="Gologramma" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#FF5A1F</item>
+        <item name="android:colorPrimary">#08090B</item>
+        <item name="android:colorPrimaryDark">#08090B</item>
+        <item name="android:windowBackground">@color/fon</item>
+        <item name="android:colorBackground">@color/karta</item>
+        <item name="android:colorBackgroundFloating">@color/karta</item>
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#A9B0BB</item>
+        <item name="android:statusBarColor">#08090B</item>
+        <item name="android:navigationBarColor">#08090B</item>
+        <item name="android:alertDialogTheme">@style/GologrammaOyna</item>
+        <item name="android:fontFamily">@font/manrope_semi</item>
+    </style>
+    <style name="GologrammaOyna" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#FF5A1F</item>
+        <item name="android:colorBackgroundFloating">@color/karta</item>
+        <item name="android:colorBackground">@color/karta</item>
+        <item name="android:textColorPrimary">#F5F7FA</item>
+        <item name="android:textColorSecondary">#A9B0BB</item>
+        <item name="android:fontFamily">@font/manrope_semi</item>
+    </style>
+</resources>

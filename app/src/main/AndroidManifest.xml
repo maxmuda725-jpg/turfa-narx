@@ -6,7 +6,7 @@
         android:label="Narxlar"
         android:icon="@drawable/ic_launcher"
         android:allowBackup="false"
-        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        android:theme="@style/Gologramma">
         <activity
             android:name=".MainActivity"
             android:exported="true"
