@@ -176,6 +176,30 @@ $U shot 24-kod-yana-hammasi
 check $U has "Turi: Hammasi, 7 ta, tanlangan"
 end
 
+step "11d. Telegram katalogi"
+adb shell am force-stop $PKG
+adb shell am start -n $PKG/.MainActivity; sleep 6; dismiss
+check $U tap "Katalog"; sleep 4
+$U shot 25-katalog-internetsiz
+check $U has "Katalog ochilmadi"
+# Faqat o'qiladigan ochiq sayt: internet shu qadam uchun yoqiladi (ilova allaqachon ochiq, serverga yozilmaydi)
+adb shell svc wifi enable; adb shell svc data enable; sleep 12
+check $U tap "Katalog ochilmadi"; sleep 15
+$U shot 26-katalog-ochildi
+check $U has "Bakallar"
+check $U tap "Narxlarga qaytish"
+check $U tap "Kod yoki nom"; sleep 1
+adb shell input text "26-4-25-5"; sleep 2; adb shell input keyevent 111
+$U shot 27-katalogdagi-tovar
+check $U tap "Boshqa amallar"
+check $U has "📖 Katalogda"
+check $U tap "📖 Katalogda"; sleep 15
+$U shot 28-tovar-katalogda
+check $U has "Kanaldagi postni"
+check $U tap "Narxlarga qaytish"
+adb shell svc wifi disable; adb shell svc data disable
+end
+
 step "12. Oddiy xodim: kategoriya/polka o'zgartirish yashirin"
 sed -i 's/<boolean name="owner" value="true" \/>/<boolean name="owner" value="false" \/>/' /tmp/xodim.xml
 adb shell am force-stop $PKG

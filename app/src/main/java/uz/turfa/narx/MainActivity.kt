@@ -506,6 +506,7 @@ class MainActivity : Activity() {
         Cats.loadOverrides(this)
         Polka.load(this)
         Hot.load(this)
+        Katalog.load(this)
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(BG); fitsSystemWindows = true }
         val content = FrameLayout(this)
         searchScreen = buildSearch()
@@ -745,6 +746,7 @@ class MainActivity : Activity() {
     private fun moreMenu() {
         val items = arrayListOf<Pair<String, () -> Unit>>(
             "🧮 Kassa (hisoblash)" to { showKassa(true) },
+            "📖 Katalog" to { openKatalog() },
             "⭐ Sevimlilar" to { showKassa(false); if (!favMode) toggleFavMode() },
             "🏷 Kod chiqarish ro'yxati" to { kodList() },
             "📸 Tovarga rasm yuklash" to { uploadStart() },
@@ -922,6 +924,7 @@ class MainActivity : Activity() {
         val groups = listOf(
             listOf(
                 Row("📷", GREEN, "Rasm bilan topish", "Tovar yoki yozilgan kod", "") { photoPick() },
+                Row("📖", Color.parseColor("#A80F3A"), "Katalog", "Telegram kanaldagi hamma tovarlar", "") { openKatalog() },
                 Row("🏷", RED, "Kod chiqarish", "Yorliq ro'yxati", if (kodN > 0) "$kodN" else "") { kodList() },
                 Row("💰", Color.parseColor("#F59E0B"), "Puliga mos tovar", "Mijoz: «100 mingga nima bor?»", "") { priceMenu() },
             ),
@@ -964,6 +967,63 @@ class MainActivity : Activity() {
             wrap.addView(card, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(8), dp(12), dp(8), 0) })
         }
         return wrap
+    }
+
+    // ---------------------------------------------------------------- 📖 Telegram katalogi (ilova ichida)
+    /** Katalog saytini ilova ichida ochadi; p berilsa — aynan shu tovar. Telegram va telefon havolalari o'z ilovasida ochiladi. */
+    @android.annotation.SuppressLint("SetJavaScriptEnabled")
+    private fun openKatalog(p: Product? = null) {
+        hideKb(search)
+        val start = Katalog.url(p)
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(Color.WHITE); fitsSystemWindows = true }
+        val wv = android.webkit.WebView(this)
+        val d = object : android.app.Dialog(this, android.R.style.Theme_Material_Light_NoActionBar) {
+            @Deprecated("Deprecated in Java")
+            override fun onBackPressed() { if (wv.visibility == View.VISIBLE && wv.canGoBack()) wv.goBack() else dismiss() }
+        }
+        val bar = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+            setBackgroundColor(GREEN); setPadding(dp(8), dp(6), dp(16), dp(6))
+        }
+        bar.addView(pill("←", Color.WHITE, Color.argb(50, 255, 255, 255), 22f) { d.dismiss() }.apply { contentDescription = "Narxlarga qaytish" },
+            LinearLayout.LayoutParams(dp(52), dp(46)).apply { rightMargin = dp(12) })
+        bar.addView(TextView(this).apply {
+            text = "📖 Katalog"; textSize = 19f; setTextColor(Color.WHITE); typeface = Typeface.DEFAULT_BOLD
+        }, LinearLayout.LayoutParams(0, -2, 1f))
+        root.addView(bar)
+        val status = TextView(this).apply {
+            text = "⏳ Katalog ochilmoqda…"; textSize = 17f; gravity = Gravity.CENTER; setTextColor(MUTED); setPadding(dp(24), dp(24), dp(24), dp(24))
+        }
+        val body = FrameLayout(this)
+        body.addView(wv, -1, -1); body.addView(status, -1, -1)
+        root.addView(body, LinearLayout.LayoutParams(-1, 0, 1f))
+        var failed = false
+        fun go() { failed = false; status.text = "⏳ Katalog ochilmoqda…"; status.setOnClickListener(null); status.visibility = View.VISIBLE; wv.visibility = View.INVISIBLE; wv.loadUrl(start) }
+        wv.settings.javaScriptEnabled = true
+        wv.settings.domStorageEnabled = true
+        wv.settings.allowFileAccess = false
+        wv.webViewClient = object : android.webkit.WebViewClient() {
+            override fun shouldOverrideUrlLoading(view: android.webkit.WebView, req: android.webkit.WebResourceRequest): Boolean {
+                val u = req.url
+                if (u.scheme == "https" && u.host == Katalog.HOST) return false
+                if (u.scheme in listOf("https", "http", "tel", "tg")) try { startActivity(Intent(if (u.scheme == "tel") Intent.ACTION_DIAL else Intent.ACTION_VIEW, u)) }
+                    catch (_: Exception) { toast("Buni ochadigan ilova topilmadi") }
+                return true
+            }
+            override fun onReceivedError(view: android.webkit.WebView, req: android.webkit.WebResourceRequest, e: android.webkit.WebResourceError) {
+                if (!req.isForMainFrame) return
+                failed = true; wv.visibility = View.INVISIBLE; status.visibility = View.VISIBLE
+                status.text = "Katalog ochilmadi.\nInternetni yoqib, shu yerga bosing."
+                status.setOnClickListener { go() }
+            }
+            override fun onPageFinished(view: android.webkit.WebView, url: String?) {
+                if (!failed) { status.visibility = View.GONE; wv.visibility = View.VISIBLE }
+            }
+        }
+        d.setContentView(root)
+        d.setOnDismissListener { wv.stopLoading(); body.removeView(wv); wv.destroy() }
+        d.show()
+        go()
     }
 
     // ---------------------------------------------------------------- 💰 🔥 🆕 🔁 maxsus ro'yxatlar
@@ -2760,6 +2820,10 @@ class MainActivity : Activity() {
         }
         labels += "🏷 Kod chiqarish ro'yxatiga qo'shish"
         actions += { kodAddProduct(p) }
+        if (Katalog.post(p) != null) {
+            labels += "📖 Katalogda ko'rish"
+            actions += { openKatalog(p) }
+        }
         labels += "📸 Rasmini o'rgatish (hamma telefonga)"
         actions += { uploadFor(p) }
         val cur = Cats.of(p)
@@ -3225,6 +3289,7 @@ class MainActivity : Activity() {
             try { Cats.downloadOverrides(applicationContext, appKey()) } catch (_: Exception) {}
             try { Polka.download(applicationContext, appKey()) } catch (_: Exception) {}
             try { Hot.download(applicationContext) } catch (_: Exception) {}
+            try { Katalog.download(applicationContext) } catch (_: Exception) {}
             try { if (Fon.download(applicationContext)) main.post { Fon.bitmap(this)?.let { bannerImg.setImageBitmap(it) } } } catch (_: Exception) {}
             main.post {
                 busy = false
@@ -3455,6 +3520,7 @@ class MainActivity : Activity() {
     private fun allPhotos(p: Product): List<String> {
         val hidden = hiddenPhotos()
         return (myPhotos(p) + p.photos + listOf(p.photo)).filter { it.isNotBlank() && it !in hidden }.distinct()
+            .ifEmpty { listOfNotNull(Katalog.photo(p)?.takeIf { it !in hidden }) }   // rasmi yo'q bo'lsa — katalogdagi rasmi
     }
 
     /** O'chirilgan rasmlar: baza yangilanguncha (30 daqiqa) ham darrov ko'rinmasin. */
@@ -3478,6 +3544,10 @@ class MainActivity : Activity() {
         when {
             url.startsWith("file:") -> AlertDialog.Builder(this).setMessage("Bu rasm faqat shu telefonda turibdi. O'chirilsinmi?")
                 .setPositiveButton("🗑 O'chirish") { _, _ -> hideLocal(); toast("🗑 O'chirildi") }.setNegativeButton("Yo'q", null).show()
+            Katalog.isPhoto(url) -> AlertDialog.Builder(this).setTitle("Bu rasm katalogdan olingan")
+                .setMessage("Kanaldagi post rasmi. Boshqa tovarniki bo'lsa, ilovada yashirib qo'yish mumkin (katalogda qoladi).")
+                .setPositiveButton("🙈 Yashirish") { _, _ -> hideLocal(); toast("Yashirildi (shu telefonda)") }
+                .setNegativeButton("Yo'q", null).show()
             isBillzPhoto(url) -> AlertDialog.Builder(this).setTitle("Bu rasm Billz'da turibdi")
                 .setMessage("Uni Billz'ning o'zidan o'chirish kerak: Billz → Tovarlar → ${p.name} → rasm → o'chirish. Keyin 30 daqiqada ilovadan ham yo'qoladi.\n\nHozircha ilovada yashirib turaymi?")
                 .setPositiveButton("🙈 Yashirish") { _, _ -> hideLocal(); toast("Yashirildi (shu telefonda)") }
