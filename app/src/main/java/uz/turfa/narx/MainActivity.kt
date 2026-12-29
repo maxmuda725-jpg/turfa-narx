@@ -646,7 +646,7 @@ class MainActivity : Activity() {
             isHorizontalScrollBarEnabled = false; addView(chipRow)
         }
         screen.addView(chipScroll)
-        typeRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(dp(12), dp(4), dp(12), dp(4)) }
+        typeRow = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(12), dp(10), dp(4), 0) }
         typeScroll = android.widget.HorizontalScrollView(this).apply {
             isHorizontalScrollBarEnabled = false; visibility = View.GONE; addView(typeRow)
         }
@@ -807,9 +807,13 @@ class MainActivity : Activity() {
         if (groups.size < 2) { typeSel = null; return found }
         if (groups.none { it.first == typeSel }) typeSel = null
         typeRow.removeAllViews()
+        // Hammasi birdan ko'rinsin: 3 qatorgacha teriladi, sig'maganlari 3-qatorda yonga suriladi
+        val width = resources.displayMetrics.widthPixels - dp(24)
+        var line = LinearLayout(this); var used = 0
+        typeRow.addView(line)
         fun chip(label: String, n: Int, value: String?) {
             val on = typeSel == value
-            typeRow.addView(TextView(this).apply {
+            val v = TextView(this).apply {
                 text = "$label  $n"; textSize = 15f; typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
                 setTextColor(if (on) Color.WHITE else BLUE)
                 background = box(if (on) BLUE else tint(BLUE, 26), 20)
@@ -819,11 +823,17 @@ class MainActivity : Activity() {
                     typeSel = if (on) null else value
                     hideKb(search); refresh(); listView.setSelection(0)
                 }
-            }, LinearLayout.LayoutParams(-2, dp(42)).apply { rightMargin = dp(8) })
+            }
+            v.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED)
+            val w = v.measuredWidth
+            if (used > 0 && used + w > width && typeRow.childCount < 3) { line = LinearLayout(this); used = 0; typeRow.addView(line) }
+            used += w + dp(8)
+            line.addView(v, LinearLayout.LayoutParams(-2, dp(42)).apply { rightMargin = dp(8); bottomMargin = dp(6) })
         }
         chip("Hammasi", found.size, null)
         for ((t, l) in groups) chip(t, l.size, t)
         typeScroll.visibility = View.VISIBLE
+        chipScroll.visibility = View.GONE   // umumiy kategoriyalar o'rniga — joy tejaladi (ular pastki menyuda ham bor)
         return typeSel?.let { t -> found.filter { typeOf(it) == t } } ?: found
     }
 
