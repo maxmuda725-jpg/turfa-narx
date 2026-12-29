@@ -365,6 +365,9 @@ object Img {
     private fun file(ctx: Context, url: String, big: Boolean) =
         File(File(ctx.cacheDir, "img").apply { mkdirs() }, (if (big) "b" else "s") + url.hashCode().toUInt())
 
+    /** Katta rasm fayli, agar telefonda saqlangan bo'lsa. */
+    fun bigFile(ctx: Context, url: String): File? = file(ctx, url, true).takeIf { it.length() > 0 }
+
     fun forget(ctx: Context, url: String) {
         mem.remove("s:$url"); mem.remove("b:$url")
         file(ctx, url, false).delete(); file(ctx, url, true).delete()
@@ -405,12 +408,18 @@ object Img {
 }
 
 class MainActivity : Activity() {
-    private val GREEN = Color.parseColor("#1E5F49")   // TURFA emblemasi yashili
-    private val BLUE = Color.parseColor("#1F4E9E")
-    private val ORANGE = Color.parseColor("#B26A00")
-    private val RED = Color.parseColor("#C62828")
-    private val INK = Color.parseColor("#1A1A1A")
-    private val BG = Color.parseColor("#F4F5F7")
+    // "Gologramma" ranglari (Gologramma.kt): qora fon, to'q sariq — amal, havorang — tanlangan va ma'lumot
+    private val GREEN = Holo.HAVO
+    private val BLUE = Holo.HAVO
+    private val ORANGE = Color.parseColor("#FFB35C")   // ogohlantirish
+    private val RED = Holo.OLOV                        // asosiy amal
+    private val INK = Holo.OQ
+    private val BG = Holo.FON
+    private val CARD = Holo.KARTA
+    private val DARK = Holo.FON                        // yorqin fon ustidagi yozuv
+    private val BOLD: Typeface by lazy { androidx.core.content.res.ResourcesCompat.getFont(this, R.font.manrope_bold) ?: Typeface.DEFAULT_BOLD }
+    private val DISP: Typeface by lazy { androidx.core.content.res.ResourcesCompat.getFont(this, R.font.oxanium_bold) ?: BOLD }
+    private val DISPX: Typeface by lazy { androidx.core.content.res.ResourcesCompat.getFont(this, R.font.oxanium_black) ?: BOLD }
 
     private val main = Handler(Looper.getMainLooper())
     private var busy = false
@@ -418,6 +427,7 @@ class MainActivity : Activity() {
     private var all: List<Product> = emptyList()
     private var shown: List<Any> = emptyList()   // Product yoki String (bo'lim sarlavhasi)
     private var similarOpen = false
+    private var typeSel: String? = null         // qidiruv natijasidan tanlangan tur ("🥂 Bakal"); null = hammasi
     private var lastQuery = ""
 
     // Kassa (faqat hisob-kitob, Billz'ga hech narsa yuborilmaydi)
@@ -466,13 +476,11 @@ class MainActivity : Activity() {
     private var special: String? = null
     private var priceRange: Pair<Long, Long>? = null
     private var altFor: Product? = null
-    private lateinit var banner: View
-    private lateinit var bannerImg: ImageView
-    private lateinit var titleRow: View
     private lateinit var headView: View
     private lateinit var chipScroll: View
+    private lateinit var typeRow: LinearLayout  // qidiruv natijasidagi turlar: Hammasi 10 · Bakal 2 · Tarelka 1…
+    private lateinit var typeScroll: android.widget.HorizontalScrollView
     private var searchOpen = false
-    private var homeAnimated = false
     private val emblem: Bitmap? by lazy { try { assets.open("emblema.png").use { BitmapFactory.decodeStream(it) } } catch (_: Exception) { null } }
     private lateinit var listView: ListView
     private var lastModeKey = ""
@@ -503,6 +511,7 @@ class MainActivity : Activity() {
         Cats.loadOverrides(this)
         Polka.load(this)
         Hot.load(this)
+        Katalog.load(this)
         val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(BG); fitsSystemWindows = true }
         val content = FrameLayout(this)
         searchScreen = buildSearch()
@@ -510,9 +519,7 @@ class MainActivity : Activity() {
         content.addView(searchScreen, -1, -1)
         content.addView(kassaScreen, -1, -1)
         root.addView(content, LinearLayout.LayoutParams(-1, 0, 1f))
-        root.addView(buildNav())
         setContentView(root)
-        navMark(false)
         refresh(); updateCart()
         login { update(silent = true); checkAppUpdate(silent = true) }
     }
@@ -521,11 +528,13 @@ class MainActivity : Activity() {
     override fun onBackPressed() {
         when {
             kassaScreen.visibility == View.VISIBLE -> showKassa(false)
+            padView.visibility == View.VISIBLE && search.text.isNotBlank() -> padShow(false)
             photoHits != null -> closePhoto()
             shelfRows != null -> { shelfRows = null; refresh() }
             polkaAdd != null -> polkaAddMenu()
             polkaView != null -> { polkaView = null; refresh() }
             special != null || priceRange != null || altFor != null -> { clearSpecial(); refresh() }
+            typeSel != null && typeScroll.visibility == View.VISIBLE -> { typeSel = null; refresh() }
             searchOpen && search.text.isBlank() -> { searchOpen = false; hideKb(search); refresh() }
             favMode -> { favMode = false; refresh() }
             catSel != null -> { catSel = null; refresh() }
@@ -536,42 +545,71 @@ class MainActivity : Activity() {
 
     // ---------------------------------------------------------------- yordamchilar
     private fun dp(v: Int) = (v * resources.displayMetrics.density).toInt()
-    private fun box(color: Int, radius: Int = 12) =
-        GradientDrawable().apply { setColor(color); cornerRadius = dp(radius).toFloat() }
+    /** Burchagi kesilgan fon (radius — kesim o'lchami). */
+    private fun box(color: Int, radius: Int = 12) = CutDrawable(color, dp(radius.coerceIn(5, 14)).toFloat())
     private fun tint(c: Int, a: Int = 28) = Color.argb(a, Color.red(c), Color.green(c), Color.blue(c))
     private fun toast(m: String) = Toast.makeText(this, m, Toast.LENGTH_SHORT).show()
-    private fun hideKb(v: View) =
+    private fun hideKb(v: View) {
         (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(v.windowToken, 0)
+        if (::padView.isInitialized) padView.visibility = View.GONE
+    }
 
     private fun pill(text: String, fg: Int, bg: Int, size: Float = 15f, onClick: () -> Unit) =
         Button(this).apply {
             this.text = text; textSize = size; isAllCaps = false
-            setTextColor(fg); typeface = Typeface.DEFAULT_BOLD
-            background = box(bg, 22); minWidth = 0; minimumWidth = 0
+            setTextColor(fg); typeface = BOLD
+            background = box(bg, 11); minWidth = 0; minimumWidth = 0; stateListAnimator = null
             setPadding(dp(14), 0, dp(14), 0)
             setOnClickListener { onClick() }
         }
+
+    /** Belgi + yozuvli keng tugma. */
+    private fun ikonBtn(icon: String?, label: String, fg: Int, bg: Int, size: Float = 16f, onClick: () -> Unit) = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER; background = box(bg, 12)
+        setPadding(dp(10), 0, dp(10), 0); contentDescription = label; isClickable = true
+        if (icon != null) addView(ImageView(context).apply { setImageDrawable(Holo.Ikon(icon, fg, dp(20), 2.2f)) }, LinearLayout.LayoutParams(dp(20), dp(20)).apply { rightMargin = dp(7) })
+        addView(TextView(context).apply { text = label; textSize = size; setTextColor(fg); typeface = BOLD; maxLines = 1; importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO })
+        setOnClickListener { onClick() }
+    }
+
+    /** Faqat belgili kvadrat tugma. */
+    private fun ikonKv(icon: String, desc: String, fg: Int = INK, bg: Int = CHIP, w: Float = 2f, fill: Boolean = false, onClick: () -> Unit) = ImageView(this).apply {
+        setImageDrawable(Holo.Ikon(icon, fg, dp(23), w, fill)); scaleType = ImageView.ScaleType.CENTER
+        background = box(bg, 11); contentDescription = desc; setOnClickListener { onClick() }
+    }
+
+    /** To'liq ekranli oyna (tovar, kod ro'yxati, menyu). */
+    private fun ekran(view: View): android.app.Dialog = android.app.Dialog(this, R.style.Gologramma).apply {
+        val root = FrameLayout(this@MainActivity).apply { setBackgroundColor(BG); fitsSystemWindows = true; addView(view, FrameLayout.LayoutParams(-1, -1)) }
+        setContentView(root)
+    }
+
+    private fun sum(v: String) = v.removeSuffix(" so'm")
 
     private fun topBar(): LinearLayout = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
         setPadding(dp(16), dp(10), dp(10), dp(10))
-        setBackgroundColor(GREEN)
+        setBackgroundColor(BG)
     }
 
     private fun title(t: String) = TextView(this).apply {
-        text = t; setTextColor(Color.WHITE); textSize = 20f; typeface = Typeface.DEFAULT_BOLD
+        text = t; setTextColor(INK); textSize = 23f; typeface = DISP
     }
 
     // ---------------------------------------------------------------- qidiruv ekrani (yangi dizayn)
-    private val LINE = Color.parseColor("#E3E6EA")
-    private val MUTED = Color.parseColor("#5A6270")
-    private val CHIP = Color.parseColor("#EEF0F3")
+    private val LINE = Holo.TUGMA
+    private val MUTED = Holo.KUL
+    private val CHIP = Holo.TUGMA
     private lateinit var subTitle: TextView
-    private lateinit var clearBtn: TextView
+    private lateinit var clearBtn: View
+    private lateinit var homeHost: android.widget.ScrollView
+    private lateinit var padView: View
+    private lateinit var sortRow: LinearLayout
+    private var faqatBor = false        // qidiruv: faqat do'konda borlari
+    private var arzonOldin = false      // qidiruv: arzoni tepada
     private lateinit var chipRow: LinearLayout
     private var chipSig = ""
-    private val navItems = ArrayList<TextView>()
 
     /** Ro'yxatdagi maxsus qatorlar: bosh ekran plitkalari va rasm natijasining 1-o'rni. */
     private object HomeTiles
@@ -580,59 +618,38 @@ class MainActivity : Activity() {
     private fun buildSearch(): View {
         val screen = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
 
-        // Bosh ekranda: do'kon rasmi (banner, tiniq — ustiga hech narsa yozilmaydi)
-        banner = FrameLayout(this).apply { setBackgroundColor(GREEN) }
-        bannerImg = ImageView(this).apply {
-            scaleType = ImageView.ScaleType.CENTER_CROP; contentDescription = "TUR-FA do'koni"
-            Fon.bitmap(this@MainActivity)?.let { setImageBitmap(it) }
-            setOnClickListener { if (isOwner()) ownerMenu() }
-        }
-        (banner as FrameLayout).addView(bannerImg, FrameLayout.LayoutParams(-1, -1))
-        screen.addView(banner, LinearLayout.LayoutParams(-1, dp(170)))
-        banner.visibility = View.GONE
+        // Bosh ekran alohida joyda: qidiruv boshlansa yashirinadi
+        homeHost = android.widget.ScrollView(this).apply { isFillViewport = true; isVerticalScrollBarEnabled = false; visibility = View.GONE }
+        screen.addView(homeHost, LinearLayout.LayoutParams(-1, 0, 1f))
+        subTitle = TextView(this)
+        refreshBtn = pill("🔄", INK, CHIP, 18f) { update(silent = false) }   // holat ko'rsatkichi (Yana menyusida)
 
-        // Yashil sarlavha: nom + baza holati + 🔄, ostida qidiruv va 📷
+        // Sarlavha: orqaga · yozish joyi · kamera
         val head = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL; setBackgroundColor(GREEN)
-            setPadding(dp(16), dp(12), dp(16), dp(14))
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+            setPadding(dp(16), dp(14), dp(16), dp(8))
         }
-        val row1 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        val titles = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        titles.addView(TextView(this).apply {
-            text = "TUR-FA narxlar"; textSize = 21f; setTextColor(Color.WHITE); typeface = Typeface.DEFAULT_BOLD
-            setOnClickListener { if (isOwner()) ownerMenu() }
-        })
-        subTitle = TextView(this).apply { textSize = 12f; setTextColor(Color.argb(220, 255, 255, 255)) }
-        titles.addView(subTitle)
-        row1.addView(titles, LinearLayout.LayoutParams(0, -2, 1f))
-        refreshBtn = pill("🔄", Color.WHITE, Color.argb(46, 255, 255, 255), 18f) { update(silent = false); checkAppUpdate(silent = true); verifyAccess() }
-            .apply { setOnLongClickListener { checkAppUpdate(silent = false); true }; contentDescription = "Bazani yangilash" }
-        row1.addView(refreshBtn, LinearLayout.LayoutParams(dp(48), dp(44)))
-        head.addView(row1)
-        titleRow = row1
-
-        val searchRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        head.addView(ikonKv(Holo.ORQA, "Bosh ekran") { hideKb(search); goHome() }, LinearLayout.LayoutParams(dp(48), dp(52)).apply { rightMargin = dp(9) })
         val field = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-            background = box(Color.WHITE, 14); setPadding(dp(12), 0, dp(6), 0)
+            background = box(INK, 14); setPadding(dp(18), 0, dp(6), 0)
         }
-        field.addView(TextView(this).apply { text = "🔍"; textSize = 17f }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
         search = EditText(this).apply {
-            hint = "Kod yoki nom: 43-25, vaza…"; textSize = 18f; isSingleLine = true
+            hint = "Kod yoki nom"; textSize = 22f; isSingleLine = true
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
-            background = null; setPadding(0, dp(12), 0, dp(12)); setTextColor(INK)
+            background = null; setPadding(0, dp(10), 0, dp(10)); setTextColor(DARK); setHintTextColor(Color.parseColor("#6A717C")); typeface = DISP
+            showSoftInputOnFocus = false
+            setOnClickListener { padShow(true) }
         }
         field.addView(search, LinearLayout.LayoutParams(0, -2, 1f))
-        clearBtn = TextView(this).apply {
-            text = "✕"; textSize = 15f; gravity = Gravity.CENTER; setTextColor(MUTED)
-            background = box(LINE, 14); visibility = View.GONE; contentDescription = "Tozalash"
+        clearBtn = ImageView(this).apply {
+            setImageDrawable(Holo.Ikon(Holo.YOP, DARK, dp(22), 2.2f)); scaleType = ImageView.ScaleType.CENTER
+            visibility = View.GONE; contentDescription = "Tozalash"
             setOnClickListener { search.setText("") }
         }
-        field.addView(clearBtn, LinearLayout.LayoutParams(dp(30), dp(30)))
-        searchRow.addView(field, LinearLayout.LayoutParams(0, dp(52), 1f))
-        searchRow.addView(pill("📷", INK, Color.WHITE, 22f) { photoMenu() }.apply { contentDescription = "Rasm bilan qidirish" },
-            LinearLayout.LayoutParams(dp(54), dp(52)).apply { leftMargin = dp(8) })
-        head.addView(searchRow, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(12) })
+        field.addView(clearBtn, LinearLayout.LayoutParams(dp(42), dp(46)))
+        head.addView(field, LinearLayout.LayoutParams(0, dp(56), 1f))
+        head.addView(ikonKv(Holo.KAMERA, "Rasm bilan qidirish", DARK, RED) { photoMenu() }, LinearLayout.LayoutParams(dp(50), dp(52)).apply { leftMargin = dp(9) })
         screen.addView(head)
         headView = head
 
@@ -642,9 +659,19 @@ class MainActivity : Activity() {
             isHorizontalScrollBarEnabled = false; addView(chipRow)
         }
         screen.addView(chipScroll)
+        typeRow = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(12), dp(10), dp(4), 0) }
+        typeScroll = android.widget.HorizontalScrollView(this).apply {
+            isHorizontalScrollBarEnabled = false; visibility = View.GONE; addView(typeRow)
+        }
+        screen.addView(typeScroll)
 
-        info = TextView(this).apply { textSize = 13f; setTextColor(MUTED); setPadding(dp(16), dp(4), dp(16), dp(2)) }
-        screen.addView(info)
+        // Holat yozuvi, o'ngda: Bori · Arzoni oldin
+        val infoRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; setPadding(dp(16), dp(4), dp(16), dp(4)) }
+        info = TextView(this).apply { textSize = 13f; setTextColor(MUTED) }
+        infoRow.addView(info, LinearLayout.LayoutParams(0, -2, 1f))
+        sortRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; visibility = View.GONE }
+        infoRow.addView(sortRow)
+        screen.addView(infoRow)
 
         adapter = object : BaseAdapter() {
             override fun getCount() = shown.size
@@ -655,7 +682,7 @@ class MainActivity : Activity() {
                     is Product -> productRow(r)
                     is TopHit -> productRow(r.p, top = true)
                     is ShelfObj -> shelfObjView(r)
-                    HomeTiles -> homeView()
+                    HomeTiles -> View(this@MainActivity)   // bosh ekran homeHost ichida
                     else -> sectionHeader(r as String)
                 }
         }
@@ -667,16 +694,23 @@ class MainActivity : Activity() {
             setOnTouchListener { v, _ -> hideKb(v); false }
         }
         screen.addView(list, LinearLayout.LayoutParams(-1, 0, 1f))
+        padView = buildPad().apply { visibility = View.GONE }
 
         kassaBar = TextView(this).apply {
-            textSize = 14f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+            textSize = 14f; setTextColor(INK); typeface = BOLD
             gravity = Gravity.CENTER_VERTICAL
             background = box(CHIP, 14)
             setPadding(dp(14), dp(9), dp(14), dp(9))
             setOnClickListener { showKassa(true) }
         }
-        screen.addView(kassaBar, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(12), dp(4), dp(12), dp(8)) })
+        screen.addView(kassaBar, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(16), dp(4), dp(16), dp(8)) })
+        screen.addView(padView)
 
+        // Harfli klaviatura baribir ochilsa — raqamlisi yashirinadi
+        screen.viewTreeObserver.addOnGlobalLayoutListener {
+            val f = android.graphics.Rect(); screen.getWindowVisibleDisplayFrame(f)
+            if (padView.visibility == View.VISIBLE && screen.rootView.height - f.bottom > screen.rootView.height / 5) padView.visibility = View.GONE
+        }
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
             override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
@@ -688,42 +722,46 @@ class MainActivity : Activity() {
         return screen
     }
 
-    /** Pastki menyu: 🔍 Qidiruv · 🗂 Kategoriya · 📍 Polka · 🏷 Kod · ☰ Yana (kassa — Yana ichida va kartadagi 🧮) */
-    private fun buildNav(): View {
-        val nav = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL; setBackgroundColor(Color.WHITE)
-            setPadding(dp(4), dp(4), dp(4), dp(6))
-        }
-        fun item(icon: String, label: String, onClick: () -> Unit) {
-            val t = TextView(this).apply {
-                text = "$icon\n$label"; textSize = 12f; gravity = Gravity.CENTER; setTextColor(MUTED)
-                typeface = Typeface.DEFAULT_BOLD; setPadding(0, dp(6), 0, dp(6))
-                setLineSpacing(dp(2).toFloat(), 1f)
-                setOnClickListener { onClick() }
+    /** Kod yozish uchun katta raqamli klaviatura; nom uchun — "Harf bilan yozish". */
+    private fun buildPad(): View {
+        val pad = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(CARD); setPadding(dp(14), dp(10), dp(14), dp(10)) }
+        fun key(t: String) { search.text.replace(search.selectionStart.coerceAtLeast(0), search.selectionEnd.coerceAtLeast(0), t) }
+        for (line in listOf("123<", "456-", "7890")) {
+            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            for (ch in line) {
+                val k: View = if (ch == '<') ikonKv(Holo.OCHIR, "O'chirish", RED) {
+                    val e = search.selectionEnd; val b = search.selectionStart
+                    if (b != e) search.text.delete(minOf(b, e), maxOf(b, e)) else if (e > 0) search.text.delete(e - 1, e)
+                }.apply { setOnLongClickListener { search.setText(""); true } }
+                else TextView(this).apply {
+                    text = if (ch == '-') "–" else ch.toString(); textSize = 24f; typeface = DISP; gravity = Gravity.CENTER
+                    setTextColor(if (ch == '-') RED else INK); background = box(CHIP, 9); contentDescription = if (ch == '-') "Chiziqcha" else "Raqam $ch"
+                    setOnClickListener { key(ch.toString()) }
+                }
+                row.addView(k, LinearLayout.LayoutParams(0, dp(50), 1f).apply { setMargins(dp(4), dp(3), dp(4), dp(3)) })
             }
-            navItems += t
-            nav.addView(t, LinearLayout.LayoutParams(0, -2, 1f))
+            pad.addView(row)
         }
-        item("🔍", "Qidiruv") { goHome() }
-        item("🗂", "Kategoriya") { showKassa(false); catMenu() }
-        item("📍", "Polka") { showKassa(false); polkaMenu() }
-        item("🏷", "Kod") { showKassa(false); kodList() }
-        item("☰", "Yana") { moreMenu() }
-        val wrap = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        wrap.addView(View(this).apply { setBackgroundColor(LINE) }, LinearLayout.LayoutParams(-1, dp(1)))
-        wrap.addView(nav)
-        return wrap
+        pad.addView(ikonBtn(null, "Harf bilan yozish", DARK, INK, 16f) {
+            padShow(false); search.requestFocus()
+            (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).showSoftInput(search, 0)
+        }, LinearLayout.LayoutParams(-1, dp(48)).apply { setMargins(dp(4), dp(3), dp(4), dp(2)) })
+        return pad
     }
 
-    private fun navMark(kassa: Boolean) {
-        navItems.forEachIndexed { i, t -> t.setTextColor(if (i == 0 && !kassa) GREEN else if (i == 3) RED else MUTED) }
-        navKod()
+    private fun padShow(on: Boolean) {
+        if (!::padView.isInitialized) return
+        padView.visibility = if (on) View.VISIBLE else View.GONE
+        if (!on) return
+        // Harfli klaviatura kechikib chiqib, ikkalasi birga turib qolmasin
+        fun ime() { if (padView.visibility == View.VISIBLE) (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(search.windowToken, 0) }
+        ime(); for (t in longArrayOf(120, 350, 700)) padView.postDelayed({ ime() }, t)
     }
 
-    private fun navKod() {
-        val n = try { kodLoad().size } catch (_: Exception) { 0 }
-        if (navItems.size > 3) navItems[3].text = if (n > 0) "🏷\nKod · $n" else "🏷\nKod"
-    }
+    /** Kassa yoki kod soni o'zgarsa, bosh ekrandagi raqamlar yangilanadi. */
+    private fun navKod() { if (::homeHost.isInitialized && homeHost.visibility == View.VISIBLE) showHome() }
+
+    private fun showHome() { homeHost.removeAllViews(); homeHost.addView(homeView()) }
 
     /** Hamma rejimlarni yopib, toza qidiruvga qaytaradi (polkaga joylash rejimi saqlanadi). */
     private fun goHome() {
@@ -734,21 +772,52 @@ class MainActivity : Activity() {
     }
 
     private fun moreMenu() {
-        val items = arrayListOf<Pair<String, () -> Unit>>(
-            "🧮 Kassa (hisoblash)" to { showKassa(true) },
-            "⭐ Sevimlilar" to { showKassa(false); if (!favMode) toggleFavMode() },
-            "🏷 Kod chiqarish ro'yxati" to { kodList() },
-            "📸 Tovarga rasm yuklash" to { uploadStart() },
-            "🚫 Rasmi yo'q tovarlar" to { showKassa(false); openNoPhoto() },
-            "🖼 Yuklangan rasmlar" to { rasmlarList() },
-            "📁 Rasmlar papkasi (ZIP)" to { zipMenu() },
-            "📋 Ro'yxatni rasmdan o'qish" to { scanMenu() },
-            "🔄 Bazani yangilash" to { update(silent = false); verifyAccess() },
-            "⬆️ Ilovani yangilash" to { checkAppUpdate(silent = false) },
+        val (noPhoto, _) = homeStats()
+        val newN = all.count { isNew(it) }
+        val items = arrayListOf<Triple<String, String, () -> Unit>>(
+            Triple("🗂", "Kategoriyalar") { showKassa(false); catMenu() },
+            Triple("📍", "Polkalar") { showKassa(false); polkaMenu() },
+            Triple("💰", "Puliga mos tovar") { priceMenu() },
+            Triple("🔥", "Ko'p sotiladi") { openSpecial("hot") },
+            Triple("🆕", "Yangi kelgan" + if (newN > 0) " · $newN" else "") { openSpecial("new") },
+            Triple("🧮", "Kassa (hisoblash)") { showKassa(true) },
+            Triple("📸", "Tovarga rasm yuklash") { uploadStart() },
+            Triple("🚫", "Rasmi yo'qlar · ${group(noPhoto.toLong())}") { showKassa(false); openNoPhoto() },
+            Triple("🖼", "Yuklangan rasmlar") { rasmlarList() },
+            Triple("📁", "Rasmlar papkasi") { zipMenu() },
+            Triple("📋", "Ro'yxatni rasmdan o'qish") { scanMenu() },
+            Triple("🔄", "Bazani yangilash") { toast("⏳ Baza yangilanmoqda…"); update(silent = false); verifyAccess() },
+            Triple("⬆️", "Ilovani yangilash") { checkAppUpdate(silent = false) },
         )
-        if (isOwner()) items += "👤 Egasi menyusi" to { ownerMenu() }
-        AlertDialog.Builder(this).setTitle("☰ Yana")
-            .setItems(items.map { it.first }.toTypedArray()) { _, i -> items[i].second() }.show()
+        if (isOwner()) items += Triple("👤", "Egasi menyusi") { ownerMenu() }
+        val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(16), dp(14), dp(16), dp(16)) }
+        lateinit var d: android.app.Dialog
+        col.addView(ekranBar("Yana") { d.dismiss() })
+        col.addView(TextView(this).apply {
+            text = "Baza: ${baseDate()} · ${group(all.size.toLong())} tovar"; textSize = 13f; setTextColor(MUTED)
+        }, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(4), dp(8), 0, dp(8)) })
+        items.chunked(2).forEach { pair ->
+            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            pair.forEachIndexed { i, (icon, label, act) ->
+                row.addView(LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL; background = box(CARD, 14); setPadding(dp(14), dp(12), dp(10), dp(12)); contentDescription = label
+                    addView(TextView(context).apply { text = icon; textSize = 22f })
+                    addView(TextView(context).apply { text = label; textSize = 14f; setTextColor(INK); typeface = BOLD; maxLines = 2; minLines = 2; gravity = Gravity.BOTTOM },
+                        LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
+                    setOnClickListener { d.dismiss(); act() }
+                }, LinearLayout.LayoutParams(0, -2, 1f).apply { if (i == 0) rightMargin = dp(10) })
+            }
+            if (pair.size == 1) row.addView(View(this), LinearLayout.LayoutParams(0, 1, 1f))
+            col.addView(row, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(10) })
+        }
+        d = ekran(android.widget.ScrollView(this).apply { addView(col) }); d.show()
+    }
+
+    /** To'liq ekranli oynalar sarlavhasi: ← nomi. */
+    private fun ekranBar(name: String, back: () -> Unit) = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+        addView(ikonKv(Holo.ORQA, "Orqaga") { back() }, LinearLayout.LayoutParams(dp(48), dp(48)).apply { rightMargin = dp(14) })
+        addView(TextView(context).apply { text = name; textSize = 25f; setTextColor(INK); typeface = DISP; maxLines = 1 }, LinearLayout.LayoutParams(0, -2, 1f))
     }
 
     /** Rasm bilan qidirish: kamera yoki galereya (to'liq menyu — 📷 tugmasida). */
@@ -770,12 +839,9 @@ class MainActivity : Activity() {
             val n = counts[c] ?: continue
             val on = catSel?.first == c
             chipRow.addView(TextView(this).apply {
-                text = c; textSize = 14f; typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
-                setTextColor(if (on) Color.WHITE else INK)
-                background = GradientDrawable().apply {
-                    setColor(if (on) GREEN else Color.WHITE); cornerRadius = dp(18).toFloat()
-                    if (!on) setStroke(dp(1), Color.parseColor("#D5D9DE"))
-                }
+                text = c; textSize = 14f; typeface = BOLD; gravity = Gravity.CENTER
+                setTextColor(if (on) DARK else INK)
+                background = box(if (on) GREEN else CARD, 10)
                 setPadding(dp(14), 0, dp(14), 0)
                 contentDescription = "$c, $n ta"
                 setOnClickListener { if (on) { catSel = null; refresh() } else openCat(c, null) }
@@ -783,149 +849,333 @@ class MainActivity : Activity() {
         }
     }
 
+    private fun sortChips() {
+        sortRow.removeAllViews(); sortRow.visibility = View.VISIBLE
+        fun chip(label: String, on: Boolean, act: () -> Unit) = sortRow.addView(TextView(this).apply {
+            text = label; textSize = 13f; typeface = BOLD; gravity = Gravity.CENTER; setTextColor(if (on) DARK else INK)
+            background = box(if (on) GREEN else CARD, 8); setPadding(dp(11), 0, dp(11), 0); contentDescription = label + if (on) ", yoqilgan" else ""
+            setOnClickListener { act(); hideKb(search); refresh(); listView.setSelection(0) }
+        }, LinearLayout.LayoutParams(-2, dp(36)).apply { leftMargin = dp(7) })
+        chip("Bori", faqatBor) { faqatBor = !faqatBor }
+        chip("Arzoni oldin", arzonOldin) { arzonOldin = !arzonOldin }
+    }
+
+    /** Tovar turi: bo'lim aniq bo'lsa o'sha ("🥂 Bakal"), bo'lmasa kategoriya nomi ("💐 Gullar"). */
+    private fun typeOf(p: Product): String {
+        val (c, sub) = Cats.of(p)
+        return if (sub == null || sub == Cats.OTHER_SUB) c else c.substringBefore(' ') + " " + sub
+    }
+
+    /**
+     * Bir kod ko'p tovarda bo'lsa (31-10 — bakal, soat, lampa…) natijani turi bo'yicha qisqartirish tugmalari.
+     * Tanlangan tur bo'yicha qisqartirilgan ro'yxatni qaytaradi. Bitta tur bo'lsa — tugmalar chiqmaydi.
+     */
+    private fun byType(found: List<Product>): List<Product> {
+        val groups = found.groupBy { typeOf(it) }.toList().sortedByDescending { it.second.size }
+        if (groups.size < 2) { typeSel = null; return found }
+        if (groups.none { it.first == typeSel }) typeSel = null
+        typeRow.removeAllViews()
+        // Hammasi birdan ko'rinsin: 3 qatorgacha teriladi, sig'maganlari 3-qatorda yonga suriladi
+        val width = resources.displayMetrics.widthPixels - dp(24)
+        var line = LinearLayout(this); var used = 0
+        typeRow.addView(line)
+        fun chip(label: String, n: Int, value: String?) {
+            val on = typeSel == value
+            val v = TextView(this).apply {
+                text = "$label  $n"; textSize = 15f; typeface = BOLD; gravity = Gravity.CENTER
+                setTextColor(if (on) DARK else INK)
+                background = box(if (on) BLUE else CARD, 10)
+                setPadding(dp(14), 0, dp(14), 0)
+                contentDescription = "Turi: $label, $n ta" + if (on) ", tanlangan" else ""
+                setOnClickListener {
+                    typeSel = if (on) null else value
+                    hideKb(search); refresh(); listView.setSelection(0)
+                }
+            }
+            v.measure(View.MeasureSpec.UNSPECIFIED, View.MeasureSpec.UNSPECIFIED)
+            val w = v.measuredWidth
+            if (used > 0 && used + w > width && typeRow.childCount < 3) { line = LinearLayout(this); used = 0; typeRow.addView(line) }
+            used += w + dp(8)
+            line.addView(v, LinearLayout.LayoutParams(-2, dp(42)).apply { rightMargin = dp(8); bottomMargin = dp(6) })
+        }
+        chip("Hammasi", found.size, null)
+        for ((t, l) in groups) chip(t, l.size, t)
+        typeScroll.visibility = View.VISIBLE
+        chipScroll.visibility = View.GONE   // umumiy kategoriyalar o'rniga — joy tejaladi (ular pastki menyuda ham bor)
+        return typeSel?.let { t -> found.filter { typeOf(it) == t } } ?: found
+    }
+
     /** Bosh ekran — "profil": do'kon rasmi muqova, emblema avatar, raqamlar, katta tugmalar ro'yxati. */
     private fun homeView(): View {
-        val wrap = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(0, 0, 0, dp(12)) }
-        val anim = !homeAnimated; homeAnimated = true
-        var delay = 0L
-        fun pop(v: View): View {
-            if (anim) { v.alpha = 0f; v.translationY = dp(18).toFloat()
-                v.animate().alpha(1f).translationY(0f).setStartDelay(delay).setDuration(380)
-                    .setInterpolator(android.view.animation.DecelerateInterpolator(2f)).start(); delay += 55 }
-            return v
-        }
-        fun press(v: View) = v.setOnTouchListener { x, e ->
-            when (e.action) {
-                android.view.MotionEvent.ACTION_DOWN -> x.animate().scaleX(0.97f).scaleY(0.97f).setDuration(90).start()
-                android.view.MotionEvent.ACTION_UP, android.view.MotionEvent.ACTION_CANCEL -> x.animate().scaleX(1f).scaleY(1f).setDuration(140).start()
-            }
-            false
-        }
-
-        // Muqova + emblema
-        val top = FrameLayout(this)
-        val cover = ImageView(this).apply {
-            scaleType = ImageView.ScaleType.CENTER_CROP; contentDescription = "TUR-FA do'koni"
-            Fon.bitmap(this@MainActivity)?.let { setImageBitmap(it) } ?: setBackgroundColor(GREEN)
-            background = box(GREEN, 22); clipToOutline = true
-            setOnClickListener { if (isOwner()) ownerMenu() }
-        }
-        top.addView(cover, FrameLayout.LayoutParams(-1, dp(200)).apply { setMargins(0, dp(4), 0, 0) })
-        val av = ImageView(this).apply {
-            scaleType = ImageView.ScaleType.CENTER_CROP; contentDescription = "TUR-FA emblemasi"
-            emblem?.let { setImageBitmap(it) }
-            background = GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(GREEN); setStroke(dp(5), BG) }
-            setPadding(dp(5), dp(5), dp(5), dp(5))
-            clipToOutline = true
-            outlineProvider = object : android.view.ViewOutlineProvider() {
-                override fun getOutline(v: View, o: android.graphics.Outline) { o.setOval(0, 0, v.width, v.height) }
-            }
-            elevation = dp(4).toFloat()
-        }
-        top.addView(av, FrameLayout.LayoutParams(dp(108), dp(108), Gravity.CENTER_HORIZONTAL or Gravity.TOP).apply { topMargin = dp(150) })
-        if (anim) { av.scaleX = 0.6f; av.scaleY = 0.6f; av.alpha = 0f
-            av.animate().scaleX(1f).scaleY(1f).alpha(1f).setDuration(450).setInterpolator(android.view.animation.OvershootInterpolator(1.6f)).start() }
-        wrap.addView(top, LinearLayout.LayoutParams(-1, dp(262)))
-
-        wrap.addView(pop(TextView(this).apply {
-            text = "TUR-FA"; textSize = 26f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
-        }))
-        wrap.addView(pop(TextView(this).apply {
-            text = "sovg'alar · gullar · o'yinchoqlar"; textSize = 13f; setTextColor(MUTED); gravity = Gravity.CENTER
-        }))
-
-        // Raqamlar
-        val (noPhoto, _) = homeStats()
-        val newN = all.count { isNew(it) }
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), dp(14), dp(18), dp(16)); clipToPadding = false; clipChildren = false }
         val kodN = try { kodLoad().size } catch (_: Exception) { 0 }
-        val stats = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL; background = box(Color.WHITE, 18); setPadding(0, dp(12), 0, dp(12))
-        }
-        fun stat(n: String, label: String, color: Int, act: () -> Unit) {
-            val c = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; setOnClickListener { act() } }
-            c.addView(TextView(this).apply { text = n; textSize = 20f; setTextColor(color); typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER })
-            c.addView(TextView(this).apply { text = label; textSize = 12f; setTextColor(MUTED); gravity = Gravity.CENTER })
-            if (stats.childCount > 0) stats.addView(View(this).apply { setBackgroundColor(LINE) }, LinearLayout.LayoutParams(dp(1), -1))
-            stats.addView(c, LinearLayout.LayoutParams(0, -2, 1f))
-        }
-        stat(group(all.size.toLong()), "tovar", INK) { catMenu() }
-        stat(group(newN.toLong()), "yangi keldi", RED) { openSpecial("new") }
-        stat(group(kodN.toLong()), "kod ro'yxatda", GREEN) { kodList() }
-        wrap.addView(pop(stats), LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(8), dp(16), dp(8), 0) })
 
-        // Qidiruv qatori (bosilsa — klaviatura bilan qidiruv)
-        val sbar = LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-            background = box(Color.WHITE, 18); setPadding(dp(16), 0, dp(6), 0)
-            setOnClickListener { openSearch() }; contentDescription = "Kod yoki nom yozing"
-        }
-        sbar.addView(TextView(this).apply { text = "🔍  Kod yoki nom yozing…"; textSize = 16f; setTextColor(MUTED) }, LinearLayout.LayoutParams(0, -2, 1f))
-        sbar.addView(pill("📷", Color.WHITE, GREEN, 20f) { photoPick() }.apply { contentDescription = "Rasm bilan qidirish" }, LinearLayout.LayoutParams(dp(50), dp(44)))
-        wrap.addView(pop(sbar), LinearLayout.LayoutParams(-1, dp(56)).apply { setMargins(dp(8), dp(12), dp(8), 0) })
+        // Emblema va nom · Kassa · Yana
+        val head = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+        head.addView(CutImage(this, 0f).apply {
+            scaleType = ImageView.ScaleType.CENTER_CROP; emblem?.let { setImageBitmap(it) }; contentDescription = "TUR-FA emblemasi"
+            setOnClickListener { if (isOwner()) ownerMenu() }
+        }, LinearLayout.LayoutParams(dp(42), dp(42)).apply { rightMargin = dp(12) })
+        val names = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        names.addView(TextView(this).apply { text = "TURFA narxlar"; textSize = 20f; setTextColor(INK); typeface = DISP; maxLines = 1 })
+        names.addView(TextView(this).apply { text = "Baza: ${baseDate()}"; textSize = 11f; setTextColor(MUTED); maxLines = 1 })
+        head.addView(names, LinearLayout.LayoutParams(0, -2, 1f))
+        val kassa = FrameLayout(this)
+        val dona = cart.values.sumOf { it.count }
+        kassa.addView(ikonKv(Holo.SUMKA, "Kassa, $dona dona") { showKassa(true) }, FrameLayout.LayoutParams(-1, -1))
+        if (dona > 0) kassa.addView(TextView(this).apply {
+            text = if (dona > 99) "99+" else "$dona"; textSize = 10f; setTextColor(DARK); typeface = BOLD; gravity = Gravity.CENTER
+            background = GradientDrawable().apply { setColor(RED); cornerRadius = dp(9).toFloat() }; minWidth = dp(18); setPadding(dp(4), 0, dp(4), 0)
+        }, FrameLayout.LayoutParams(-2, dp(18), Gravity.TOP or Gravity.END).apply { setMargins(0, dp(3), dp(3), 0) })
+        head.addView(kassa, LinearLayout.LayoutParams(dp(48), dp(48)).apply { rightMargin = dp(8) })
+        head.addView(ikonKv(Holo.MENYU, "Yana") { moreMenu() }, LinearLayout.LayoutParams(dp(48), dp(48)))
+        root.addView(head)
 
-        // Asosiy ro'yxat (Telegram sozlamalari kabi)
-        data class Row(val icon: String, val color: Int, val title: String, val sub: String, val badge: String, val act: () -> Unit)
-        val groups = listOf(
-            listOf(
-                Row("📷", GREEN, "Rasm bilan topish", "Tovar yoki yozilgan kod", "") { photoPick() },
-                Row("🏷", RED, "Kod chiqarish", "Yorliq ro'yxati", if (kodN > 0) "$kodN" else "") { kodList() },
-                Row("💰", Color.parseColor("#F59E0B"), "Puliga mos tovar", "Mijoz: «100 mingga nima bor?»", "") { priceMenu() },
-            ),
-            listOf(
-                Row("🔥", Color.parseColor("#EA580C"), "Ko'p sotiladi", "Oxirgi 30 kun", "") { openSpecial("hot") },
-                Row("🎁", Color.parseColor("#DB2777"), "Yangi kelgan", "Oxirgi 20 kun", if (newN > 0) "$newN" else "") { openSpecial("new") },
-                Row("📍", Color.parseColor("#7C3AED"), "Polkalar", "Qaysi tovar qayerda", "") { polkaMenu() },
-                Row("⭐", Color.parseColor("#CA8A04"), "Sevimlilar", if (favs.isEmpty()) "Tez topiladiganlar" else "${favs.size} ta", "") { toggleFavMode() },
-                Row("🚫", Color.parseColor("#64748B"), "Rasmi yo'qlar", "${group(noPhoto.toLong())} ta — rasmga oling", "") { openNoPhoto() },
-            ),
-        )
-        for (g in groups) {
-            val card = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; background = box(Color.WHITE, 18); clipToOutline = true }
-            g.forEachIndexed { i, r ->
-                val row = LinearLayout(this).apply {
-                    orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-                    setPadding(dp(14), dp(12), dp(14), dp(12)); isClickable = true; isFocusable = true
-                    setOnClickListener { r.act() }; contentDescription = r.title
-                    val tv = android.util.TypedValue()
-                    theme.resolveAttribute(android.R.attr.selectableItemBackground, tv, true)
-                    foreground = getDrawable(tv.resourceId)
-                }
-                press(row)
-                row.addView(TextView(this).apply {
-                    text = r.icon; textSize = 19f; gravity = Gravity.CENTER; background = box(r.color, 12)
-                }, LinearLayout.LayoutParams(dp(40), dp(40)).apply { rightMargin = dp(14) })
-                val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-                col.addView(TextView(this).apply { text = r.title; textSize = 16f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD })
-                col.addView(TextView(this).apply { text = r.sub; textSize = 12f; setTextColor(if (r.icon == "🚫") RED else MUTED) })
-                row.addView(col, LinearLayout.LayoutParams(0, -2, 1f))
-                if (r.badge.isNotEmpty()) row.addView(TextView(this).apply {
-                    text = r.badge; textSize = 13f; setTextColor(Color.WHITE); typeface = Typeface.DEFAULT_BOLD
-                    background = box(r.color, 11); setPadding(dp(9), dp(2), dp(9), dp(2))
-                }, LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(8) })
-                row.addView(TextView(this).apply { text = "›"; textSize = 22f; setTextColor(Color.parseColor("#B0B6BE")) })
-                card.addView(pop(row))
-                if (i < g.lastIndex) card.addView(View(this).apply { setBackgroundColor(Color.parseColor("#F1F2F4")) },
-                    LinearLayout.LayoutParams(-1, dp(1)).apply { leftMargin = dp(68) })
+        // Doira: rasm bilan topish
+        root.addView(HoloRing(this).apply {
+            contentDescription = "Rasm bilan topish"; setOnClickListener { photoPick() }; minimumHeight = dp(210)
+        }, LinearLayout.LayoutParams(-1, 0, 1f).apply { setMargins(-dp(18), 0, -dp(18), 0) })
+        root.addView(TextView(this).apply { text = "Rasm bilan toping"; textSize = 28f; setTextColor(INK); typeface = DISP; gravity = Gravity.CENTER; setOnClickListener { photoPick() } })
+        root.addView(TextView(this).apply { text = "Doirani bosing: kamera yoki galereya"; textSize = 14f; setTextColor(MUTED); gravity = Gravity.CENTER },
+            LinearLayout.LayoutParams(-1, -2).apply { setMargins(0, dp(2), 0, dp(12)) })
+
+        // Qidiruv
+        root.addView(LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(INK, 14); setPadding(dp(20), 0, dp(16), 0)
+            contentDescription = "Kod yoki nom yozing"; setOnClickListener { openSearch() }
+            addView(ImageView(context).apply { setImageDrawable(Holo.Ikon(Holo.QIDIR, DARK, dp(24), 2.4f)) }, LinearLayout.LayoutParams(dp(24), dp(24)).apply { rightMargin = dp(12) })
+            addView(TextView(context).apply { text = "Kod, nom yoki shtrix-kod"; textSize = 16f; setTextColor(Color.parseColor("#4A505A")); typeface = BOLD; importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO })
+        }, LinearLayout.LayoutParams(-1, dp(58)))
+
+        // Sevimlilar · Katalog
+        fun tile(name: String, icons: List<String>, act: () -> Unit) = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL; background = box(CARD, 14); setPadding(dp(14), dp(10), dp(10), dp(12)); contentDescription = name; setOnClickListener { act() }
+            val row = LinearLayout(context).apply { orientation = LinearLayout.HORIZONTAL }
+            icons.forEach { row.addView(ImageView(context).apply { setImageDrawable(Holo.Belgi(it)) }, LinearLayout.LayoutParams(dp(46), dp(46))) }
+            addView(row, LinearLayout.LayoutParams(-1, 0, 1f))
+            addView(TextView(context).apply { text = name; textSize = 21f; setTextColor(INK); typeface = DISP; importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO })
+        }
+        val r1 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        r1.addView(tile("Sevimlilar", listOf("yurak")) { toggleFavMode() }, LinearLayout.LayoutParams(0, -1, 1f).apply { rightMargin = dp(10) })
+        r1.addView(tile("Katalog", listOf("vaza", "sham", "shar")) { openKatalog() }, LinearLayout.LayoutParams(0, -1, 1f))
+        root.addView(r1, LinearLayout.LayoutParams(-1, dp(104)).apply { topMargin = dp(10) })
+
+        // Ikkita tovar: ko'p sotiladigani, bo'lmasa — yangi kelgani
+        val top2 = homeTop()
+        if (top2.size == 2) {
+            val r2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+            top2.forEachIndexed { i, p ->
+                val t = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(CARD, 12); setPadding(dp(10), 0, dp(8), 0); setOnClickListener { openTovar(p) } }
+                t.addView(CutImage(this, dp(8).toFloat()).apply { scaleType = ImageView.ScaleType.CENTER_CROP; Img.load(this@MainActivity, allPhotos(p).first(), this) },
+                    LinearLayout.LayoutParams(dp(50), dp(50)).apply { rightMargin = dp(9) })
+                val c = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+                c.addView(TextView(this).apply { text = p.name; textSize = 12f; setTextColor(MUTED); maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END })
+                c.addView(TextView(this).apply { text = group(p.unitPrice(false)); textSize = 21f; setTextColor(INK); typeface = DISP; maxLines = 1 })
+                t.addView(c, LinearLayout.LayoutParams(0, -2, 1f))
+                r2.addView(t, LinearLayout.LayoutParams(0, -1, 1f).apply { if (i == 0) rightMargin = dp(10) })
             }
-            wrap.addView(card, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(8), dp(12), dp(8), 0) })
+            root.addView(r2, LinearLayout.LayoutParams(-1, dp(72)).apply { topMargin = dp(10) })
         }
-        return wrap
+
+        // Kod chiqarish
+        val kod = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = CutDrawable(RED, dp(18).toFloat()); setPadding(dp(22), 0, dp(22), 0)
+            contentDescription = "Kod chiqarish"; setOnClickListener { kodList() }
+        }
+        val kc = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        kc.addView(TextView(this).apply { text = "Kod chiqarish"; textSize = 23f; setTextColor(DARK); typeface = DISPX; importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO })
+        kc.addView(TextView(this).apply { text = if (kodN > 0) "$kodN xil tovar kutmoqda" else "Ro'yxat bo'sh"; textSize = 13f; setTextColor(DARK); typeface = BOLD })
+        kod.addView(kc, LinearLayout.LayoutParams(0, -2, 1f))
+        kod.addView(ImageView(this).apply { background = Holo.Shtrix(DARK) }, LinearLayout.LayoutParams(dp(88), dp(46)))
+        root.addView(kod, LinearLayout.LayoutParams(-1, dp(82)).apply { topMargin = dp(10) })
+        return root
+    }
+
+    private var homeTopKey: Any? = null
+    private var homeTopVal: List<Product> = emptyList()
+    private fun homeTop(): List<Product> {
+        if (homeTopKey === all && homeTopVal.size == 2) return homeTopVal
+        fun ok(p: Product) = Search.stockRank(p) == 0 && allPhotos(p).isNotEmpty() && p.unitPrice(false) > 0
+        val byCode = all.associateBy { it.code }
+        homeTopVal = Hot.codes().mapNotNull { byCode[it] }.filter { ok(it) }.take(2)
+        if (homeTopVal.size < 2) homeTopVal = all.sortedByDescending { it.added }.asSequence().filter { ok(it) }.take(2).toList()
+        homeTopKey = all
+        return homeTopVal
+    }
+
+    // ---------------------------------------------------------------- tovar ekrani
+    private fun openTovar(p: Product) {
+        hideKb(search)
+        lateinit var d: android.app.Dialog
+        val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        // Sahna
+        val pics = allPhotos(p)
+        val stage = FrameLayout(this)
+        stage.addView(HoloStage(this, withVase = pics.isEmpty()), FrameLayout.LayoutParams(-1, -1))
+        if (pics.isNotEmpty()) stage.addView(CutImage(this, dp(20).toFloat()).apply {
+            scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CARD); contentDescription = if (pics.size > 1) "Tovar rasmi, ${pics.size} ta" else "Tovar rasmi"
+            Img.load(this@MainActivity, pics[0], this, big = true); setOnClickListener { showPhoto(p, 0) }
+        }, FrameLayout.LayoutParams(dp(212), dp(212), Gravity.CENTER_HORIZONTAL or Gravity.TOP).apply { topMargin = dp(70) })
+        if (pics.size > 1) stage.addView(badge("${pics.size} ta rasm", DARK, GREEN), FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL or Gravity.BOTTOM).apply { bottomMargin = dp(6) })
+        val bar = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        bar.addView(ikonKv(Holo.ORQA, "Orqaga") { d.dismiss() }, LinearLayout.LayoutParams(dp(48), dp(48)))
+        bar.addView(View(this), LinearLayout.LayoutParams(0, 1, 1f))
+        val heart = ikonKv(Holo.YURAKCHA, "Sevimli") {}
+        fun heartMark() { val on = p.key in favs; heart.setImageDrawable(Holo.Ikon(Holo.YURAKCHA, if (on) RED else INK, dp(23), 2f, on)); heart.contentDescription = if (on) "Sevimlilardan olib tashlash" else "Sevimlilarga qo'shish" }
+        heart.setOnClickListener { toggleFav(p); heartMark() }; heartMark()
+        bar.addView(ikonKv(Holo.NUQTA, "Boshqa amallar", w = 3.4f) { productMenu(p) }, LinearLayout.LayoutParams(dp(48), dp(48)).apply { rightMargin = dp(8) })
+        bar.addView(heart, LinearLayout.LayoutParams(dp(48), dp(48)))
+        stage.addView(bar, FrameLayout.LayoutParams(-1, -2).apply { setMargins(dp(18), dp(14), dp(18), 0) })
+        col.addView(stage, LinearLayout.LayoutParams(-1, dp(340)))
+
+        val body = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), dp(6), dp(18), dp(18)) }
+        body.addView(TextView(this).apply { text = p.name; textSize = 18f; setTextColor(INK); typeface = BOLD })
+        body.addView(TextView(this).apply { text = p.code; textSize = 12f; setTextColor(MUTED) })
+        body.addView(TextView(this).apply {
+            text = sum(p.donaText); textSize = if (p.donaList.size > 1) 32f else 54f; setTextColor(INK); typeface = DISPX; includeFontPadding = false
+        }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(8) })
+        body.addView(TextView(this).apply { text = "Optom  ${sum(p.optomText)}"; textSize = 22f; setTextColor(GREEN); typeface = DISP },
+            LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(4) })
+        if (p.donaList.size > 1 || p.optomList.size > 1) body.addView(TextView(this).apply { text = "Do'konga qarab farq qiladi, kassadan aniqlang"; textSize = 13f; setTextColor(ORANGE) })
+
+        // Qoldiq va joyi (qoldiq SONI faqat egasiga)
+        val n = p.qty.toDoubleOrNull()?.toLong()
+        val locs = Polka.of(p)
+        fun info(label: String, v: String, c: Int, act: (() -> Unit)?) = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(CARD, 10); setPadding(dp(14), 0, dp(14), 0)
+            addView(TextView(context).apply { text = label; textSize = 14f; setTextColor(INK); typeface = BOLD }, LinearLayout.LayoutParams(0, -2, 1f))
+            addView(TextView(context).apply { text = v; textSize = 18f; setTextColor(c); typeface = DISP; maxLines = 1 })
+            if (act != null) setOnClickListener { act() }
+        }
+        val r1 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        r1.addView(info("Do'konda", when { n == null -> "—"; n <= 0 -> "Tugagan"; isOwner() -> group(n); else -> "Bor" }, if (n != null && n > 0) GREEN else RED, null),
+            LinearLayout.LayoutParams(0, dp(52), 1f).apply { rightMargin = dp(10) })
+        r1.addView(info("Polka", if (locs.isEmpty()) "—" else locs[0], if (locs.isEmpty()) MUTED else GREEN,
+            if (locs.isNotEmpty()) ({ d.dismiss(); openPolka(locs[0]) }) else if (isOwner()) ({ polkaEdit(p) }) else null), LinearLayout.LayoutParams(0, dp(52), 1f))
+        body.addView(r1, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(14) })
+
+        // O'xshashlari
+        val near = (Search.similar(all, shopCode(p), listOf(p)).second + alternatives(p)).filter { it.key != p.key && Search.stockRank(it) == 0 && allPhotos(it).isNotEmpty() }.distinctBy { it.key }.take(3)
+        if (near.isNotEmpty()) {
+            val r2 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(CARD, 12); setPadding(dp(14), dp(8), dp(10), dp(8)) }
+            r2.addView(TextView(this).apply { text = "O'xshash\ntovarlar"; textSize = 14f; setTextColor(INK); typeface = BOLD }, LinearLayout.LayoutParams(0, -2, 1f))
+            near.forEach { q ->
+                r2.addView(CutImage(this, dp(9).toFloat()).apply {
+                    scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CHIP); contentDescription = "O'xshash: ${q.name}"
+                    Img.load(this@MainActivity, allPhotos(q)[0], this); setOnClickListener { d.dismiss(); openTovar(q) }
+                }, LinearLayout.LayoutParams(dp(58), dp(58)).apply { leftMargin = dp(6) })
+            }
+            body.addView(r2, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
+        }
+        if (Search.stockRank(p) == 2) body.addView(ikonBtn(null, "O'rniga borini ko'rsat", GREEN, CARD, 15f) { d.dismiss(); openSpecial(null, null, p) },
+            LinearLayout.LayoutParams(-1, dp(48)).apply { topMargin = dp(10) })
+
+        body.addView(ikonBtn(Holo.YORLIQ, "Kod chiqarishga qo'shish", DARK, RED, 16f) { kodAddProduct(p) }, LinearLayout.LayoutParams(-1, dp(58)).apply { topMargin = dp(10) })
+        val r3 = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
+        r3.addView(ikonBtn(Holo.YUBOR, "Mijozga", DARK, INK, 16f) { mijozga(p) }, LinearLayout.LayoutParams(0, dp(56), 1f).apply { rightMargin = dp(10) })
+        if (p.donaList.isNotEmpty()) {
+            lateinit var kb: LinearLayout
+            fun label() { val c = cart[p.key]?.count ?: 0; (kb.getChildAt(1) as TextView).text = if (c > 0) "Kassada ${group(c)}" else "Kassaga" }
+            kb = ikonBtn(Holo.SUMKA, "Kassaga", INK, CHIP, 16f) {
+                val ci = cart.getOrPut(p.key) { CartItem(p, 0) }; ci.count += 1
+                rememberPhoto(p); updateCart(); label(); toast("🧮 Hisobga qo'shildi: ${group(ci.count)} ta")
+            }
+            label(); r3.addView(kb, LinearLayout.LayoutParams(0, dp(56), 1f))
+        }
+        body.addView(r3, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
+        col.addView(body)
+        d = ekran(android.widget.ScrollView(this).apply { isFillViewport = true; isVerticalScrollBarEnabled = false; addView(col) })
+        d.show()
+    }
+
+    /** Mijozga yuborish: rasmi, nomi va dona narxi (optom narx va qoldiq yuborilmaydi). */
+    private fun mijozga(p: Product) {
+        val text = p.name + "\nNarxi: " + p.donaText
+        val url = allPhotos(p).firstOrNull()
+        Thread {
+            val uri = try { url?.let { Img.bigFile(this, it) }?.let { f ->
+                val out = File(File(cacheDir, "share").apply { mkdirs() }, "tovar.jpg"); f.copyTo(out, overwrite = true)
+                FileProvider.getUriForFile(this, "$packageName.files", out)
+            } } catch (_: Exception) { null }
+            main.post {
+                val i = Intent(Intent.ACTION_SEND).putExtra(Intent.EXTRA_TEXT, text)
+                if (uri != null) i.setType("image/jpeg").putExtra(Intent.EXTRA_STREAM, uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION) else i.type = "text/plain"
+                try { startActivity(Intent.createChooser(i, "Mijozga yuborish")) } catch (_: Exception) { toast("Yuborish uchun ilova topilmadi") }
+            }
+        }.start()
+    }
+
+    // ---------------------------------------------------------------- 📖 Telegram katalogi (ilova ichida)
+    /** Katalog saytini ilova ichida ochadi; p berilsa — aynan shu tovar. Telegram va telefon havolalari o'z ilovasida ochiladi. */
+    @android.annotation.SuppressLint("SetJavaScriptEnabled")
+    private fun openKatalog(p: Product? = null) {
+        hideKb(search)
+        val start = Katalog.url(p)
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(BG); fitsSystemWindows = true }
+        val wv = android.webkit.WebView(this)
+        val d = object : android.app.Dialog(this, R.style.Gologramma) {
+            @Deprecated("Deprecated in Java")
+            override fun onBackPressed() { if (wv.visibility == View.VISIBLE && wv.canGoBack()) wv.goBack() else dismiss() }
+        }
+        val bar = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
+            setBackgroundColor(BG); setPadding(dp(16), dp(8), dp(16), dp(8))
+        }
+        bar.addView(ikonKv(Holo.ORQA, "Narxlarga qaytish") { d.dismiss() }, LinearLayout.LayoutParams(dp(48), dp(48)).apply { rightMargin = dp(14) })
+        bar.addView(TextView(this).apply {
+            text = "Katalog"; textSize = 25f; setTextColor(INK); typeface = DISP
+        }, LinearLayout.LayoutParams(0, -2, 1f))
+        root.addView(bar)
+        val status = TextView(this).apply {
+            text = "⏳ Katalog ochilmoqda…"; textSize = 17f; gravity = Gravity.CENTER; setTextColor(MUTED); setPadding(dp(24), dp(24), dp(24), dp(24))
+        }
+        val body = FrameLayout(this)
+        body.addView(wv, -1, -1); body.addView(status, -1, -1)
+        root.addView(body, LinearLayout.LayoutParams(-1, 0, 1f))
+        var failed = false
+        fun go() { failed = false; status.text = "⏳ Katalog ochilmoqda…"; status.setOnClickListener(null); status.visibility = View.VISIBLE; wv.visibility = View.INVISIBLE; wv.loadUrl(start) }
+        wv.settings.javaScriptEnabled = true
+        wv.settings.domStorageEnabled = true
+        wv.settings.allowFileAccess = false
+        wv.webViewClient = object : android.webkit.WebViewClient() {
+            override fun shouldOverrideUrlLoading(view: android.webkit.WebView, req: android.webkit.WebResourceRequest): Boolean {
+                val u = req.url
+                if (u.scheme == "https" && u.host == Katalog.HOST) return false
+                if (u.scheme in listOf("https", "http", "tel", "tg")) try { startActivity(Intent(if (u.scheme == "tel") Intent.ACTION_DIAL else Intent.ACTION_VIEW, u)) }
+                    catch (_: Exception) { toast("Buni ochadigan ilova topilmadi") }
+                return true
+            }
+            override fun onReceivedError(view: android.webkit.WebView, req: android.webkit.WebResourceRequest, e: android.webkit.WebResourceError) {
+                if (!req.isForMainFrame) return
+                failed = true; wv.visibility = View.INVISIBLE; status.visibility = View.VISIBLE
+                status.text = "Katalog ochilmadi.\nInternetni yoqib, shu yerga bosing."
+                status.setOnClickListener { go() }
+            }
+            override fun onPageFinished(view: android.webkit.WebView, url: String?) {
+                if (!failed) { status.visibility = View.GONE; wv.visibility = View.VISIBLE }
+            }
+        }
+        d.setContentView(root)
+        d.setOnDismissListener { wv.stopLoading(); body.removeView(wv); wv.destroy() }
+        d.show()
+        go()
     }
 
     // ---------------------------------------------------------------- 💰 🔥 🆕 🔁 maxsus ro'yxatlar
     /** Bosh ekran (profil) ochiq bo'lsa — yashil sarlavha, chiplar yashiriladi; profil ro'yxat ichida. */
     private fun setBanner(on: Boolean) {
         val v = if (on) View.GONE else View.VISIBLE
-        if (headView.visibility != v) headView.visibility = v
-        if (chipScroll.visibility != v) chipScroll.visibility = v
-        if (!on) homeAnimated = false
+        headView.visibility = v; chipScroll.visibility = v; listView.visibility = v
+        homeHost.visibility = if (on) View.VISIBLE else View.GONE
+        if (on) { padShow(false); kassaBar.visibility = View.GONE; showHome() }
+        else { if (homeHost.childCount > 0) homeHost.removeAllViews(); kassaBar.visibility = if (cart.isEmpty()) View.GONE else View.VISIBLE }
     }
 
     /** Profil ekranidagi qidiruv qatori bosilganda: sarlavha chiqadi, klaviatura ochiladi. */
     private fun openSearch() {
         searchOpen = true; refresh()
         search.requestFocus()
-        (getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager).showSoftInput(search, InputMethodManager.SHOW_IMPLICIT)
+        padShow(true)
     }
 
     private val today: String
@@ -1049,144 +1299,68 @@ class MainActivity : Activity() {
     }
 
     private fun badge(t: String, fg: Int, bg: Int) = TextView(this).apply {
-        text = t; textSize = 12f; setTextColor(fg); typeface = Typeface.DEFAULT_BOLD
+        text = t; textSize = 12f; setTextColor(fg); typeface = BOLD
         background = box(bg, 8); setPadding(dp(8), dp(3), dp(8), dp(3))
         isSingleLine = true; ellipsize = android.text.TextUtils.TruncateAt.END
     }
 
     private fun productRow(p: Product, top: Boolean = false): View {
+        val gone = Search.stockRank(p) == 2
         val card = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = GradientDrawable().apply {
-                setColor(if (Search.stockRank(p) == 2) Color.parseColor("#E9EAEC") else Color.WHITE)   // tugagan — kulrang (kassaga baribir qo'shiladi)
-                cornerRadius = dp(18).toFloat()
-                if (top) setStroke(dp(2), GREEN)
-            }
-            setPadding(dp(12), dp(12), dp(12), dp(12))
+            background = if (top) CutDrawable(CARD, dp(14).toFloat(), GREEN, dp(2).toFloat()) else box(CARD, 14)
+            setPadding(dp(10), dp(10), dp(12), dp(10))
+            setOnClickListener { openTovar(p) }
         }
-        if (top) card.addView(badge("1-o'rin · eng o'xshash", Color.WHITE, GREEN),
-            LinearLayout.LayoutParams(-2, -2).apply { bottomMargin = dp(8) })
-
+        if (top) card.addView(badge("1-o'rin · eng o'xshash", DARK, GREEN), LinearLayout.LayoutParams(-2, -2).apply { bottomMargin = dp(8) })
         val head = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         val pics = allPhotos(p)
-        val photoUrl = pics.firstOrNull().orEmpty()
-        if (photoUrl.isNotBlank()) {
-            val iv = ImageView(this).apply {
-                scaleType = ImageView.ScaleType.CENTER_CROP
-                background = box(Color.parseColor("#E9EEF2"), 14)
-                clipToOutline = true
-                setOnClickListener { showPhoto(p, 0) }
-                contentDescription = if (pics.size > 1) "Tovar rasmi, ${pics.size} ta" else "Tovar rasmi"
-            }
-            Img.load(this, photoUrl, iv)
-            head.addView(iv, LinearLayout.LayoutParams(dp(92), dp(92)).apply { rightMargin = dp(12) })
-        } else {
-            head.addView(TextView(this).apply {
-                text = Cats.of(p).first.substringBefore(' ').ifBlank { "📦" }; textSize = 34f; gravity = Gravity.CENTER
-                background = box(Color.parseColor("#E9EEF2"), 14); alpha = 0.75f
-                contentDescription = "Rasmi yo'q"
-            }, LinearLayout.LayoutParams(dp(92), dp(92)).apply { rightMargin = dp(12) })
-        }
-        val titleBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-        head.addView(titleBox, LinearLayout.LayoutParams(0, -2, 1f))
-        val fav = p.key in favs
-        head.addView(TextView(this).apply {
-            text = if (fav) "★" else "☆"; textSize = 26f; gravity = Gravity.CENTER
-            setTextColor(if (fav) Color.parseColor("#F2A900") else Color.parseColor("#B8BEC6"))
-            setOnClickListener { toggleFav(p) }
-            contentDescription = if (fav) "Sevimlilardan olib tashlash" else "Sevimlilarga qo'shish"
-        }, LinearLayout.LayoutParams(dp(40), dp(40)))
-        card.addView(head)
-        if (pics.size > 1) {
-            // Hamma rasmlari: kichik ko'rinishda, bosilsa kattalashadi
-            val strip = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-            pics.forEachIndexed { i, u ->
-                strip.addView(ImageView(this).apply {
-                    scaleType = ImageView.ScaleType.CENTER_CROP
-                    background = box(Color.parseColor("#E9EEF2"), 10); clipToOutline = true
-                    contentDescription = "Rasm ${i + 1}"
-                    setOnClickListener { showPhoto(p, i) }
-                    Img.load(this@MainActivity, u, this)
-                }, LinearLayout.LayoutParams(dp(56), dp(56)).apply { rightMargin = dp(6) })
-            }
-            strip.addView(TextView(this).apply {
-                text = "📷 ${pics.size} ta"; textSize = 13f; setTextColor(MUTED); typeface = Typeface.DEFAULT_BOLD
-                gravity = Gravity.CENTER_VERTICAL; setPadding(dp(4), 0, dp(8), 0)
-            }, LinearLayout.LayoutParams(-2, dp(56)))
-            card.addView(android.widget.HorizontalScrollView(this).apply {
-                isHorizontalScrollBarEnabled = false; addView(strip)
-            }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(8) })
-        }
+        if (pics.isNotEmpty()) head.addView(CutImage(this, dp(11).toFloat()).apply {
+            scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CHIP); if (gone) alpha = 0.5f
+            contentDescription = if (pics.size > 1) "Tovar rasmi, ${pics.size} ta" else "Tovar rasmi"
+            Img.load(this@MainActivity, pics[0], this); setOnClickListener { showPhoto(p, 0) }
+        }, LinearLayout.LayoutParams(dp(96), dp(96)).apply { rightMargin = dp(12) })
+        else head.addView(ImageView(this).apply {
+            setImageDrawable(Holo.Belgi("vaza")); setPadding(dp(18), dp(10), dp(18), dp(10)); background = box(BG, 11); contentDescription = "Rasmi yo'q"; if (gone) alpha = 0.5f
+        }, LinearLayout.LayoutParams(dp(96), dp(96)).apply { rightMargin = dp(12) })
 
-        titleBox.addView(TextView(this).apply {
-            text = p.name; textSize = 17f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
-        })
-        titleBox.addView(TextView(this).apply { text = p.code; textSize = 12f; setTextColor(MUTED) },
-            LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(2) })
-        val marks = listOfNotNull(if (Hot.isHot(p)) "🔥 Ko'p sotiladi" else null, if (isNew(p)) "🆕 Yangi" else null)
-        if (marks.isNotEmpty()) titleBox.addView(TextView(this).apply {
-            text = marks.joinToString("  ·  "); textSize = 12f; typeface = Typeface.DEFAULT_BOLD
-            setTextColor(Color.parseColor("#B54708"))
-        }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(3) })
-        val badges = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        if (p.qty.isNotBlank()) {
-            val n = p.qty.toDoubleOrNull()?.toLong() ?: 0
-            // Qoldiq SONI faqat egasiga; sotuvchilar faqat "Bor" / "Tugagan" ni ko'radi
-            badges.addView(if (n > 0) badge(if (isOwner()) "✅ Bor · ${group(n)} ta" else "✅ Bor", Color.parseColor("#0B6B52"), Color.parseColor("#E3F3EE"))
-                else badge("❌ Tugagan", Color.parseColor("#B42318"), Color.parseColor("#FDECEA")),
-                LinearLayout.LayoutParams(-2, -2).apply { rightMargin = dp(6) })
-        }
+        val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; minimumHeight = dp(96) }
+        col.addView(TextView(this).apply { text = p.name; textSize = 15f; setTextColor(INK); typeface = BOLD; maxLines = 2; ellipsize = android.text.TextUtils.TruncateAt.END })
         val locs = Polka.of(p)
-        if (locs.isNotEmpty()) badges.addView(badge("📍 " + Polka.labels(locs), BLUE, Color.parseColor("#E6EDF8")).apply {
-            setOnClickListener { openPolka(locs[0]) }
-        }, LinearLayout.LayoutParams(0, -2, 1f))
-        if (badges.childCount > 0) titleBox.addView(badges, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(6) })
-
-        val prices = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-        prices.addView(priceBox("DONA", p.donaText, p.donaList.size > 1, Color.parseColor("#0B6B52")),
-            LinearLayout.LayoutParams(0, -2, 1f).apply { rightMargin = dp(4) })
-        prices.addView(priceBox("OPTOM", p.optomText, p.optomList.size > 1, BLUE),
-            LinearLayout.LayoutParams(0, -2, 1f).apply { leftMargin = dp(4) })
-        card.addView(prices, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
+        val n = p.qty.toDoubleOrNull()?.toLong() ?: 0
+        // Qoldiq SONI faqat egasiga; sotuvchilar faqat "Bor" / "Tugagan" ni ko'radi
+        val marks = listOfNotNull(
+            if (p.qty.isBlank()) null else if (n > 0) (if (isOwner()) "Bor · ${group(n)} ta" else "Bor") else "Tugagan",
+            if (locs.isNotEmpty()) "📍 " + Polka.labels(locs) else null,
+            if (Hot.isHot(p)) "🔥" else null, if (isNew(p)) "🆕" else null)
+        col.addView(TextView(this).apply {
+            text = marks.joinToString("  "); textSize = 13f; setTextColor(if (gone) RED else GREEN); typeface = BOLD; maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END
+        }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(1) })
+        col.addView(View(this), LinearLayout.LayoutParams(1, 0, 1f))
+        val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.BOTTOM }
+        val price = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        price.addView(TextView(this).apply { text = sum(p.donaText); textSize = if (p.donaList.size > 1) 16f else 25f; setTextColor(INK); typeface = DISP; includeFontPadding = false })
+        price.addView(TextView(this).apply { text = "optom ${sum(p.optomText)}"; textSize = 14f; setTextColor(GREEN); typeface = DISP }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(2) })
+        row.addView(price, LinearLayout.LayoutParams(0, -2, 1f))
+        row.addView(ikonBtn(Holo.YORLIQ, "Kodga", DARK, RED, 14f) { kodAddProduct(p) }.apply { contentDescription = "Kod chiqarish ro'yxatiga qo'shish" }, LinearLayout.LayoutParams(-2, dp(44)))
+        col.addView(row, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(4) })
+        head.addView(col, LinearLayout.LayoutParams(0, -2, 1f))
+        card.addView(head)
         if (p.donaList.size > 1 || p.optomList.size > 1) card.addView(TextView(this).apply {
-            text = "Do'konga qarab farq qiladi, kassadan aniqlang"
-            textSize = 12f; setTextColor(ORANGE); setPadding(0, dp(6), 0, 0)
+            text = "Do'konga qarab farq qiladi, kassadan aniqlang"; textSize = 12f; setTextColor(ORANGE); setPadding(0, dp(6), 0, 0)
         })
 
         // Rasm natijasining 1-o'rni: "✅ Shu tovar" darrov ko'rinadi
         if (top && photoVec != null && p.key !in photoShared) card.addView(
-            pill(if (p.key in photoLearned) "📤 Shu rasmni hamma telefonga o'rgatish" else "✅ Shu tovar (hamma telefonga o'rgat)", Color.WHITE, GREEN, 15f) {
+            pill(if (p.key in photoLearned) "📤 Shu rasmni hamma telefonga o'rgatish" else "✅ Shu tovar (hamma telefonga o'rgat)", DARK, GREEN, 15f) {
                 rememberPhoto(p); sharePhoto(p)
             }, LinearLayout.LayoutParams(-1, dp(48)).apply { topMargin = dp(10) })
 
-        // Tugagan: o'rniga do'konda bor o'xshashini taklif qilish
-        if (Search.stockRank(p) == 2 && altFor?.key != p.key) card.addView(
-            pill("🔁 O'rniga boshqasini ko'rsat (do'konda bor)", GREEN, tint(GREEN, 26), 15f) { openSpecial(null, null, p) },
-            LinearLayout.LayoutParams(-1, dp(46)).apply { topMargin = dp(10) })
-
-        // Amallar: ⋯ · 🧮 (kassa — faqat hisoblash) · 🏷 Kodga qo'shish (asosiy)
-        val inCart = cart[p.key]?.count ?: 0
-        val addRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        addRow.addView(pill("⋯", INK, CHIP, 22f) { productMenu(p) }.apply { contentDescription = "Boshqa amallar" },
-            LinearLayout.LayoutParams(dp(52), dp(48)).apply { rightMargin = dp(8) })
-        if (p.donaList.isNotEmpty()) addRow.addView(
-            pill(if (inCart > 0) "🧮${group(inCart)}" else "🧮", INK, CHIP, 17f) {
-                val ci = cart.getOrPut(p.key) { CartItem(p, 0) }
-                ci.count += 1
-                rememberPhoto(p)
-                toast("🧮 Hisobga qo'shildi: ${group(ci.count)} ta")
-                updateCart(); adapter.notifyDataSetChanged()
-            }.apply { contentDescription = "Hisobga (kassaga) qo'shish" },
-            LinearLayout.LayoutParams(dp(if (inCart > 0) 72 else 52), dp(48)).apply { rightMargin = dp(8) })
-        addRow.addView(pill("🏷  Kodga qo'shish", Color.WHITE, RED, 16f) { kodAddProduct(p) }.apply {
-            contentDescription = "Kod chiqarish ro'yxatiga qo'shish"
-        }, LinearLayout.LayoutParams(0, dp(48), 1f))
-        card.addView(addRow, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
-
-        polkaAdd?.let { target ->
+        val target0 = polkaAdd
+        target0?.let { target ->
             val here = target in locs
             card.addView(pill(if (here) "✓ ${Polka.label(target)} da — olib tashlash" else "📍 ${Polka.label(target)} ga qo'yish",
-                if (here) BLUE else Color.WHITE, if (here) tint(BLUE, 30) else BLUE, 16f) { polkaPlace(p, target, remove = here) },
+                if (here) BLUE else DARK, if (here) tint(BLUE, 30) else BLUE, 16f) { polkaPlace(p, target, remove = here) },
                 LinearLayout.LayoutParams(-1, dp(50)).apply { topMargin = dp(10) })
         }
 
@@ -1199,7 +1373,7 @@ class MainActivity : Activity() {
 
     private fun sectionHeader(t: String): View {
         val tv = TextView(this).apply {
-            text = t; textSize = 15f; typeface = Typeface.DEFAULT_BOLD
+            text = t; textSize = 15f; typeface = BOLD
             setTextColor(if (t.startsWith("🔍")) BLUE else INK)
             setPadding(dp(12), dp(14), dp(12), dp(8))
             if (t.startsWith("🚫")) {
@@ -1211,7 +1385,7 @@ class MainActivity : Activity() {
                 setOnClickListener { catSel = null; refresh() }
             }
             if (t.startsWith("⭐")) {
-                background = box(tint(Color.parseColor("#F2A900"), 34), 12)
+                background = box(tint(ORANGE, 34), 12)
                 setOnClickListener { favMode = false; refresh() }
             }
             if (t.startsWith("💰") || t.startsWith("🔥") || t.startsWith("🆕") || t.startsWith("🔁")) {
@@ -1227,7 +1401,7 @@ class MainActivity : Activity() {
                 setOnClickListener { if (polkaAdd != null) polkaAddMenu() else { polkaView = null; refresh() } }
             }
             if (t.startsWith("↔️")) {
-                background = box(Color.parseColor("#FFF3DC"), 12); setTextColor(Color.parseColor("#8A5200"))
+                background = box(tint(ORANGE, 40), 12); setTextColor(ORANGE)
             }
             if (t == "Boshqa o'xshashlari" || t == "Rasmga o'xshashlari") { setTextColor(MUTED); textSize = 14f }
             if (t.startsWith("🔤")) { background = box(tint(GREEN, 30), 12); setTextColor(GREEN) }
@@ -1245,47 +1419,33 @@ class MainActivity : Activity() {
         return wrap
     }
 
-    private fun priceBox(label0: String, v: String, two: Boolean, color: Int): View =
-        LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            background = box(tint(color, 22), 12)
-            setPadding(dp(12), dp(8), dp(12), dp(8))
-            addView(TextView(context).apply {
-                text = if (two) "$label0 · ⚠️ 2 xil narx" else label0
-                textSize = 11f; setTextColor(color); typeface = Typeface.DEFAULT_BOLD; letterSpacing = 0.04f
-            })
-            addView(TextView(context).apply {
-                text = v; textSize = if (two) 16f else 21f; setTextColor(color); typeface = Typeface.DEFAULT_BOLD
-            })
-        }
-
     // ---------------------------------------------------------------- kassa ekrani
     private fun buildKassa(): View {
         val screen = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(BG) }
 
         val top = topBar()
-        top.addView(pill("← Orqaga", GREEN, Color.WHITE) { showKassa(false) }, LinearLayout.LayoutParams(-2, dp(44)))
+        top.addView(pill("← Orqaga", GREEN, CHIP) { showKassa(false) }, LinearLayout.LayoutParams(-2, dp(44)))
         top.addView(title("  Kassa").apply { gravity = Gravity.START }, LinearLayout.LayoutParams(0, -2, 1f))
-        top.addView(pill("Tozalash", RED, Color.WHITE) { clearCart() }, LinearLayout.LayoutParams(-2, dp(44)))
+        top.addView(pill("Tozalash", RED, CHIP) { clearCart() }, LinearLayout.LayoutParams(-2, dp(44)))
         screen.addView(top)
 
         // DONA / OPTOM almashtirgich
         val modeRow = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
-            background = box(Color.WHITE, 26)
+            background = box(CARD, 12)
             setPadding(dp(4), dp(4), dp(4), dp(4))
         }
-        donaBtn = pill("DONA narx", Color.WHITE, GREEN, 17f) { setMode(false) }
-        optomBtn = pill("OPTOM narx", BLUE, Color.WHITE, 17f) { setMode(true) }
+        donaBtn = pill("DONA narx", DARK, GREEN, 17f) { setMode(false) }
+        optomBtn = pill("OPTOM narx", INK, CARD, 17f) { setMode(true) }
         modeRow.addView(donaBtn, LinearLayout.LayoutParams(0, dp(48), 1f))
         modeRow.addView(optomBtn, LinearLayout.LayoutParams(0, dp(48), 1f))
         screen.addView(modeRow, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(12), dp(12), dp(12), dp(6)) })
-        screen.addView(pill("📷 Ro'yxatni rasmdan qo'shish", INK, Color.WHITE, 16f) { scanMenu() },
+        screen.addView(pill("📷 Ro'yxatni rasmdan qo'shish", INK, CHIP, 16f) { scanMenu() },
             LinearLayout.LayoutParams(-1, dp(48)).apply { setMargins(dp(12), dp(2), dp(12), dp(6)) })
 
         emptyCart = TextView(this).apply {
             text = "Kassa bo'sh.\nMahsulotni qidirib, \"＋ Kassaga\" tugmasini bosing."
-            textSize = 16f; setTextColor(Color.GRAY); gravity = Gravity.CENTER
+            textSize = 16f; setTextColor(MUTED); gravity = Gravity.CENTER
             setPadding(dp(24), dp(40), dp(24), dp(40))
         }
         screen.addView(emptyCart)
@@ -1305,20 +1465,20 @@ class MainActivity : Activity() {
         // JAMI
         val totalBox = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = box(INK, 18)
+            background = box(CARD, 14)
             setPadding(dp(18), dp(14), dp(18), dp(16))
         }
-        totalSub = TextView(this).apply { textSize = 13f; setTextColor(Color.parseColor("#BBBBBB")) }
-        totalText = TextView(this).apply { textSize = 30f; setTextColor(Color.WHITE); typeface = Typeface.DEFAULT_BOLD }
+        totalSub = TextView(this).apply { textSize = 13f; setTextColor(MUTED) }
+        totalText = TextView(this).apply { textSize = 32f; setTextColor(INK); typeface = DISPX }
         totalBox.addView(totalSub); totalBox.addView(totalText)
         totalBox.addView(TextView(this).apply {
             text = "Hisob-kitob. Billz'ga faqat \"📤 Billz'ga qoralama\" bosilganda yuboriladi."
-            textSize = 11f; setTextColor(Color.parseColor("#999999")); setPadding(0, dp(4), 0, 0)
+            textSize = 11f; setTextColor(MUTED); setPadding(0, dp(4), 0, 0)
         })
         screen.addView(totalBox, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(12), dp(4), dp(12), dp(6)) })
-        screen.addView(pill("🖨 Chop etish / PDF", INK, Color.WHITE, 17f) { printCart() },
+        screen.addView(pill("🖨 Chop etish / PDF", INK, CHIP, 17f) { printCart() },
             LinearLayout.LayoutParams(-1, dp(52)).apply { setMargins(dp(12), 0, dp(12), dp(8)) })
-        screen.addView(pill("📤 Billz'ga qoralama (Turfa)", Color.WHITE, Color.parseColor("#6A1B9A"), 17f) { sendToBillz() }
+        screen.addView(pill("📤 Billz'ga qoralama (Turfa)", DARK, RED, 17f) { sendToBillz() }
             .apply { setOnLongClickListener { askKey {}; true } },
             LinearLayout.LayoutParams(-1, dp(52)).apply { setMargins(dp(12), 0, dp(12), dp(12)) })
         return screen
@@ -1327,14 +1487,14 @@ class MainActivity : Activity() {
     private fun cartRow(ci: CartItem): View {
         val p = ci.p
         val unit = p.unitPrice(optomMode)
-        val color = if (optomMode) BLUE else GREEN
+        val color = if (optomMode) RED else GREEN
         val card = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            background = box(Color.WHITE, 14)
+            background = box(CARD, 14)
             setPadding(dp(14), dp(12), dp(14), dp(12))
         }
         card.addView(TextView(this).apply {
-            text = p.name; textSize = 16f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+            text = p.name; textSize = 16f; setTextColor(INK); typeface = BOLD
         })
         val note = when {
             optomMode && p.noOptom() -> "  · optom narx yo'q, dona olindi"
@@ -1343,23 +1503,23 @@ class MainActivity : Activity() {
         }
         card.addView(TextView(this).apply {
             text = "${fmt(unit)} × ${group(ci.count)}$note"
-            textSize = 13f; setTextColor(if (note.isEmpty()) Color.GRAY else ORANGE)
+            textSize = 13f; setTextColor(if (note.isEmpty()) MUTED else ORANGE)
         })
 
         val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
-        val minus = pill("−", INK, Color.parseColor("#EEEEEE"), 22f) {
+        val minus = pill("−", INK, CHIP, 22f) {
             ci.count -= 1
             if (ci.count <= 0) cart.remove(p.key)
             updateCart()
         }
-        val count = pill(group(ci.count), INK, Color.WHITE, 18f) { askCount(ci) }
-        val plus = pill("+", Color.WHITE, INK, 22f) { ci.count += 1; updateCart() }
+        val count = pill(group(ci.count), INK, CHIP, 18f) { askCount(ci) }
+        val plus = pill("+", DARK, INK, 22f) { ci.count += 1; updateCart() }
         row.addView(minus, LinearLayout.LayoutParams(dp(48), dp(44)))
         row.addView(count, LinearLayout.LayoutParams(dp(72), dp(44)))
         row.addView(plus, LinearLayout.LayoutParams(dp(48), dp(44)))
         row.addView(TextView(this).apply {
             text = fmt(unit * ci.count); textSize = 19f; setTextColor(color)
-            typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.END
+            typeface = BOLD; gravity = Gravity.END
         }, LinearLayout.LayoutParams(0, -2, 1f))
         card.addView(row, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(8) })
 
@@ -1370,10 +1530,10 @@ class MainActivity : Activity() {
 
     private fun setMode(optom: Boolean) {
         optomMode = optom
-        donaBtn.setTextColor(if (optom) GREEN else Color.WHITE)
-        donaBtn.background = box(if (optom) Color.WHITE else GREEN, 22)
-        optomBtn.setTextColor(if (optom) Color.WHITE else BLUE)
-        optomBtn.background = box(if (optom) BLUE else Color.WHITE, 22)
+        donaBtn.setTextColor(if (optom) INK else DARK)
+        donaBtn.background = box(if (optom) CARD else GREEN, 11)
+        optomBtn.setTextColor(if (optom) DARK else INK)
+        optomBtn.background = box(if (optom) RED else CARD, 11)
         updateCart()
         toast(if (optom) "Hamma mahsulot OPTOM narxda" else "Hamma mahsulot DONA narxda")
     }
@@ -1383,7 +1543,8 @@ class MainActivity : Activity() {
         val total = cart.values.sumOf { it.p.unitPrice(optomMode) * it.count }
         val mode = if (optomMode) "OPTOM" else "DONA"
         kassaBar.text = "🧮 Hisob: ${group(pieces)} ta  ·  ${fmt(total)}  ›"
-        kassaBar.visibility = if (cart.isEmpty()) View.GONE else View.VISIBLE
+        kassaBar.visibility = if (cart.isEmpty() || homeHost.visibility == View.VISIBLE) View.GONE else View.VISIBLE
+        navKod()
         totalSub.text = "JAMI ($mode narxda) · ${cart.size} xil, ${group(pieces)} ta"
         totalText.text = if (total > 0) fmt(total) else "0 so'm"
         emptyCart.visibility = if (cart.isEmpty()) View.VISIBLE else View.GONE
@@ -1394,8 +1555,7 @@ class MainActivity : Activity() {
         hideKb(search)
         kassaScreen.visibility = if (show) View.VISIBLE else View.GONE
         searchScreen.visibility = if (show) View.GONE else View.VISIBLE
-        navMark(show)
-        if (!show) adapter.notifyDataSetChanged()
+        if (!show) { adapter.notifyDataSetChanged(); navKod() }
     }
 
     // ---------------------------------------------------------------- Billz'ga qoralama
@@ -1672,7 +1832,7 @@ class MainActivity : Activity() {
             background = box(LINE, 10); clipToOutline = true; contentDescription = "${o.n}-buyum"
         }, LinearLayout.LayoutParams(dp(64), dp(64)).apply { rightMargin = dp(12) })
         row.addView(TextView(this).apply {
-            text = "${o.n}-buyum — mos tovarlar:"; textSize = 15f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+            text = "${o.n}-buyum — mos tovarlar:"; textSize = 15f; setTextColor(INK); typeface = BOLD
         })
         return row
     }
@@ -1810,86 +1970,96 @@ class MainActivity : Activity() {
     private fun kodThumbs(id: String): List<File> =
         kodDir(id).listFiles()?.filter { it.name.endsWith(".jpg") }?.sortedBy { it.name }.orEmpty()
 
-    private var kodDlg: AlertDialog? = null
+    private var kodDlg: android.app.Dialog? = null
 
     /** 🏷 ro'yxati rasmlari bilan: kod yopishtirishda tovarni ko'rib topish uchun. */
     private fun kodList() {
         val list = kodLoad()
         kodSave(list)   // eski yozuvlarga id beriladi
         val byCode = all.filter { it.code.isNotBlank() }.associateBy { it.code }
-        val total = list.sumOf { it.qty }
-        val ad = object : BaseAdapter() {
-            override fun getCount() = list.size
-            override fun getItem(i: Int) = list[i]
-            override fun getItemId(i: Int) = i.toLong()
-            override fun getView(i: Int, cv: View?, parent: ViewGroup?): View {
-                val k = list[i]
-                val row = LinearLayout(this@MainActivity).apply {
-                    orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-                    background = box(Color.WHITE, 12); setPadding(dp(8), dp(8), dp(10), dp(8))
-                    setOnClickListener { kodDlg?.dismiss(); kodItemMenu(list, i) }
-                }
-                val iv = ImageView(this@MainActivity).apply {
-                    scaleType = ImageView.ScaleType.CENTER_CROP; background = box(Color.parseColor("#EEEEEE"), 10); clipToOutline = true
-                }
-                val local = kodThumbs(k.id)
-                val url = byCode[k.sku]?.photo.orEmpty()
-                when {
-                    local.isNotEmpty() -> iv.setImageBitmap(BitmapFactory.decodeFile(local.last().path, BitmapFactory.Options().apply { inSampleSize = 2 }))
-                    url.isNotBlank() -> Img.load(this@MainActivity, url, iv)
-                    else -> { iv.setImageDrawable(null) }
-                }
-                iv.setOnClickListener { kodPhotos(k, url) }
-                row.addView(iv, LinearLayout.LayoutParams(dp(84), dp(84)).apply { rightMargin = dp(12) })
-                val col = LinearLayout(this@MainActivity).apply { orientation = LinearLayout.VERTICAL }
-                col.addView(TextView(this@MainActivity).apply {
-                    text = k.code; textSize = 22f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
-                })
-                col.addView(TextView(this@MainActivity).apply {
-                    text = "${group(k.qty)} ta" + (if (local.isNotEmpty()) "   📷 ${local.size}" else if (url.isBlank()) "   📷 rasm yo'q" else "")
-                    textSize = 16f; setTextColor(GREEN); typeface = Typeface.DEFAULT_BOLD
-                })
-                col.addView(TextView(this@MainActivity).apply {
-                    text = k.name.ifBlank { "bazada yo'q" }; textSize = 13f; setTextColor(Color.GRAY); maxLines = 2
-                })
-                row.addView(col, LinearLayout.LayoutParams(0, -2, 1f))
-                return LinearLayout(this@MainActivity).apply { setPadding(0, dp(4), 0, dp(4)); addView(row, -1, -2) }
+        kodDlg?.dismiss()
+        lateinit var d: android.app.Dialog
+        val jami = TextView(this).apply { textSize = 58f; setTextColor(DARK); typeface = DISPX; includeFontPadding = false; maxLines = 1 }
+        val jamiSub = TextView(this).apply { textSize = 14f; setTextColor(DARK); typeface = BOLD }
+        fun hisob() { val t = list.sumOf { it.qty }; jami.text = group(t); jamiSub.text = "${list.size} xil tovar, jami ${group(t)} ta kod" }
+        val col = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        list.forEachIndexed { i, k ->
+            val row = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(CARD, 13); setPadding(dp(8), dp(8), dp(12), dp(8))
+                setOnClickListener { d.dismiss(); kodItemMenu(list, i) }
             }
-        }
-        val lv = ListView(this).apply { adapter = ad; divider = null; setPadding(dp(8), dp(4), dp(8), dp(4)) }
-        val empty = TextView(this).apply {
-            text = "Ro'yxat bo'sh.\n\n\"➕ Qo'shish\" yoki tovar kartasidagi 🏷 tugmasi bilan qo'shing."
-            textSize = 16f; gravity = Gravity.CENTER; setTextColor(Color.GRAY); setPadding(dp(24), dp(32), dp(24), dp(32))
-        }
-        kodDlg = AlertDialog.Builder(this).setTitle("🏷 Kod chiqarish: ${list.size} ta kod, ${group(total)} ta")
-            .setView(if (list.isEmpty()) empty else lv)
-            .setPositiveButton("➕ Qo'shish") { _, _ -> kodAdd() }
-            .setNeutralButton("📤 Yuborish") { _, _ ->
-                if (list.isEmpty()) { toast("Ro'yxat bo'sh"); kodList() } else kodSend(list)
+            val local = kodThumbs(k.id)
+            val prod = byCode[k.sku]
+            val url = prod?.let { allPhotos(it).firstOrNull() }.orEmpty()
+            val iv = CutImage(this, dp(10).toFloat()).apply { scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CHIP); contentDescription = "Tovar rasmi" }
+            when {
+                local.isNotEmpty() -> iv.setImageBitmap(BitmapFactory.decodeFile(local.last().path, BitmapFactory.Options().apply { inSampleSize = 2 }))
+                url.isNotBlank() -> Img.load(this, url, iv)
+                else -> { iv.setPadding(dp(14), dp(8), dp(14), dp(8)); iv.setImageDrawable(Holo.Belgi("vaza")) }
             }
-            .setNegativeButton("⋯ Boshqa") { _, _ ->
-                val ownerItems = if (isOwner()) arrayOf("📥 Kelgan ro'yxatlar (sotuvchilardan)") else arrayOf("ℹ️ Kirgan: ${myName()}")
-                AlertDialog.Builder(this).setItems(ownerItems + arrayOf("📋 Ro'yxatni nusxalash (matn)",
-                    "🗑 Ro'yxatni tozalash", "👤 Ismni o'zgartirish (${myName().ifBlank { "kiritilmagan" }})")) { _, w ->
-                    when (w) {
-                        0 -> if (isOwner()) royxatlar() else kodList()
-                        1 -> {
-                            val text = list.joinToString("\n") { "${it.code} — ${it.qty} ta" + if (it.name.isNotBlank()) " (${it.name})" else "" }
-                            (getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager)
-                                .setPrimaryClip(android.content.ClipData.newPlainText("kodlar", text))
-                            toast("📋 Nusxalandi: ${list.size} ta kod"); kodList()
-                        }
-                        2 -> if (list.isEmpty()) kodList() else AlertDialog.Builder(this)
-                            .setMessage("Ro'yxat tozalansinmi? (${list.size} ta kod)\nYuklangan rasmlar umumiy bazada qoladi.")
-                            .setPositiveButton("Tozalash") { _, _ ->
-                                kodSave(emptyList()); File(filesDir, "kod").deleteRecursively(); toast("🗑 Tozalandi")
-                            }
-                            .setNegativeButton("Yo'q") { _, _ -> kodList() }.show()
-                        else -> askName { kodList() }
+            iv.setOnClickListener { kodPhotos(k, url) }
+            row.addView(iv, LinearLayout.LayoutParams(dp(70), dp(70)).apply { rightMargin = dp(12) })
+            val c = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+            c.addView(TextView(this).apply { text = k.code; textSize = 20f; setTextColor(GREEN); typeface = DISP; maxLines = 1; ellipsize = android.text.TextUtils.TruncateAt.END })
+            c.addView(TextView(this).apply {
+                text = k.name.ifBlank { "bazada yo'q" } + if (local.isNotEmpty()) "  📷 ${local.size}" else if (url.isBlank()) "  · rasm yo'q" else ""
+                textSize = 12f; setTextColor(MUTED); maxLines = 2; ellipsize = android.text.TextUtils.TruncateAt.END
+            })
+            row.addView(c, LinearLayout.LayoutParams(0, -2, 1f).apply { rightMargin = dp(8) })
+            // − soni +
+            val st = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; background = box(CHIP, 10) }
+            val q = TextView(this).apply { text = group(k.qty); textSize = 18f; setTextColor(INK); typeface = DISP; gravity = Gravity.CENTER; minWidth = dp(34) }
+            fun bosh(t: String, desc: String, act: () -> Unit) = TextView(this).apply { text = t; textSize = 24f; setTextColor(INK); gravity = Gravity.CENTER; contentDescription = desc; setOnClickListener { act() } }
+            st.addView(bosh("−", "${k.code}: kamaytirish") { if (k.qty > 1) { k.qty -= 1; kodSave(list); q.text = group(k.qty); hisob() } else toast("O'chirish uchun tovarni bosing") }, LinearLayout.LayoutParams(dp(42), dp(48)))
+            st.addView(q)
+            st.addView(bosh("+", "${k.code}: ko'paytirish") { k.qty += 1; kodSave(list); q.text = group(k.qty); hisob() }, LinearLayout.LayoutParams(dp(42), dp(48)))
+            row.addView(st)
+            col.addView(row, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = dp(8) })
+        }
+        if (list.isEmpty()) col.addView(TextView(this).apply {
+            text = "Ro'yxat bo'sh.\nTovardagi \"Kodga\" tugmasi yoki pastdagi tugma bilan qo'shing."
+            textSize = 16f; gravity = Gravity.CENTER; setTextColor(MUTED); setPadding(dp(24), dp(40), dp(24), dp(32))
+        })
+        col.addView(ikonBtn(Holo.QOSH, "Yana tovar qo'shish", INK, CHIP, 16f) { d.dismiss(); kodAdd() }, LinearLayout.LayoutParams(-1, dp(56)))
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(16), dp(14), dp(16), dp(16)) }
+        val bar = ekranBar("Kod chiqarish") { d.dismiss() }
+        bar.addView(ikonKv(Holo.NUQTA, "Ro'yxat amallari", w = 3.4f) { d.dismiss(); kodBoshqa(list) }, LinearLayout.LayoutParams(dp(48), dp(48)))
+        root.addView(bar)
+        root.addView(android.widget.ScrollView(this).apply { isVerticalScrollBarEnabled = false; addView(col) }, LinearLayout.LayoutParams(-1, 0, 1f).apply { topMargin = dp(14) })
+        if (list.isNotEmpty()) {
+            val foot = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; background = CutDrawable(RED, dp(20).toFloat()); setPadding(dp(20), dp(14), dp(20), dp(16)) }
+            val t = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+            t.addView(jami, LinearLayout.LayoutParams(0, -2, 1f)); t.addView(ImageView(this).apply { background = Holo.Shtrix(DARK) }, LinearLayout.LayoutParams(dp(130), dp(54)))
+            foot.addView(t); foot.addView(jamiSub, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(4) })
+            foot.addView(ikonBtn(Holo.YUBOR, "Rahbarga yuborish", INK, DARK, 16f) { d.dismiss(); kodSend(list) }, LinearLayout.LayoutParams(-1, dp(56)).apply { topMargin = dp(12) })
+            root.addView(foot, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(10) })
+        }
+        hisob()
+        d = ekran(root); kodDlg = d; d.show()
+    }
+
+    /** Ro'yxat amallari: kelganlar, nusxalash, tozalash, ism. */
+    private fun kodBoshqa(list: MutableList<KodItem>) {
+        val ownerItems = if (isOwner()) arrayOf("📥 Kelgan ro'yxatlar (sotuvchilardan)") else arrayOf("ℹ️ Kirgan: ${myName()}")
+        AlertDialog.Builder(this).setItems(ownerItems + arrayOf("📋 Ro'yxatni nusxalash (matn)",
+            "🗑 Ro'yxatni tozalash", "👤 Ismni o'zgartirish (${myName().ifBlank { "kiritilmagan" }})")) { _, w ->
+            when (w) {
+                0 -> if (isOwner()) royxatlar() else kodList()
+                1 -> {
+                    val text = list.joinToString("\n") { "${it.code} — ${it.qty} ta" + if (it.name.isNotBlank()) " (${it.name})" else "" }
+                    (getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager)
+                        .setPrimaryClip(android.content.ClipData.newPlainText("kodlar", text))
+                    toast("📋 Nusxalandi: ${list.size} ta kod"); kodList()
+                }
+                2 -> if (list.isEmpty()) kodList() else AlertDialog.Builder(this)
+                    .setMessage("Ro'yxat tozalansinmi? (${list.size} ta kod)\nYuklangan rasmlar umumiy bazada qoladi.")
+                    .setPositiveButton("Tozalash") { _, _ ->
+                        kodSave(emptyList()); File(filesDir, "kod").deleteRecursively(); toast("🗑 Tozalandi")
                     }
-                }.show()
+                    .setNegativeButton("Yo'q") { _, _ -> kodList() }.show()
+                else -> askName { kodList() }
             }
-            .show()
+        }.show()
     }
 
     // ---------------------------------------------------------------- xodimlar: shaxsiy kirish kodi
@@ -2166,18 +2336,18 @@ class MainActivity : Activity() {
                 val p = bySku[it.optString("sku")]
                 val row = LinearLayout(this@MainActivity).apply {
                     orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-                    background = box(Color.WHITE, 12); setPadding(dp(8), dp(8), dp(10), dp(8))
+                    background = box(CARD, 12); setPadding(dp(8), dp(8), dp(10), dp(8))
                 }
                 val iv = ImageView(this@MainActivity).apply {
-                    scaleType = ImageView.ScaleType.CENTER_CROP; background = box(Color.parseColor("#EEEEEE"), 10); clipToOutline = true
+                    scaleType = ImageView.ScaleType.CENTER_CROP; background = box(CHIP, 10); clipToOutline = true
                 }
                 val url = p?.let { myPhoto(it) ?: it.photo }.orEmpty()
                 if (url.isNotBlank()) { Img.load(this@MainActivity, url, iv); iv.setOnClickListener { p?.let { showPhoto(it) } } }
                 row.addView(iv, LinearLayout.LayoutParams(dp(76), dp(76)).apply { rightMargin = dp(12) })
                 val col = LinearLayout(this@MainActivity).apply { orientation = LinearLayout.VERTICAL }
-                col.addView(TextView(this@MainActivity).apply { text = it.optString("code"); textSize = 20f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD })
-                col.addView(TextView(this@MainActivity).apply { text = "${group(it.optLong("qty"))} ta"; textSize = 16f; setTextColor(GREEN); typeface = Typeface.DEFAULT_BOLD })
-                col.addView(TextView(this@MainActivity).apply { text = it.optString("name").ifBlank { "bazada yo'q" }; textSize = 13f; setTextColor(Color.GRAY); maxLines = 2 })
+                col.addView(TextView(this@MainActivity).apply { text = it.optString("code"); textSize = 20f; setTextColor(INK); typeface = BOLD })
+                col.addView(TextView(this@MainActivity).apply { text = "${group(it.optLong("qty"))} ta"; textSize = 16f; setTextColor(GREEN); typeface = BOLD })
+                col.addView(TextView(this@MainActivity).apply { text = it.optString("name").ifBlank { "bazada yo'q" }; textSize = 13f; setTextColor(MUTED); maxLines = 2 })
                 row.addView(col, LinearLayout.LayoutParams(0, -2, 1f))
                 return LinearLayout(this@MainActivity).apply { setPadding(0, dp(4), 0, dp(4)); addView(row, -1, -2) }
             }
@@ -2706,6 +2876,10 @@ class MainActivity : Activity() {
         }
         labels += "🏷 Kod chiqarish ro'yxatiga qo'shish"
         actions += { kodAddProduct(p) }
+        if (Katalog.post(p) != null) {
+            labels += "📖 Katalogda ko'rish"
+            actions += { openKatalog(p) }
+        }
         labels += "📸 Rasmini o'rgatish (hamma telefonga)"
         actions += { uploadFor(p) }
         val cur = Cats.of(p)
@@ -2837,12 +3011,12 @@ class MainActivity : Activity() {
         val (icon, color) = when {
             l.chosen == null && l.candidates.size > 1 -> "⚠️" to ORANGE
             l.chosen == null -> "❓" to RED
-            !l.include -> "⛔" to Color.GRAY
+            !l.include -> "⛔" to MUTED
             else -> "✅" to GREEN
         }
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL
-            background = box(if (ok) Color.WHITE else tint(color, 20), 12)
+            background = box(if (ok) CARD else tint(color, 40), 12)
             setPadding(dp(10), dp(8), dp(10), dp(8))
             setOnClickListener { reviewOptions(l, changed) }
         }
@@ -2851,14 +3025,14 @@ class MainActivity : Activity() {
         mid.addView(TextView(this).apply {
             text = l.chosen?.name ?: if (l.candidates.size > 1) "${l.code}: ${l.candidates.size} xil tovar — tanlang"
                 else "Bazada yo'q: ${l.code}"
-            textSize = 15f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+            textSize = 15f; setTextColor(INK); typeface = BOLD
         })
         mid.addView(TextView(this).apply {
-            text = "Rasmda: ${l.raw}"; textSize = 12f; setTextColor(Color.GRAY); maxLines = 2
+            text = "Rasmda: ${l.raw}"; textSize = 12f; setTextColor(MUTED); maxLines = 2
         })
         row.addView(mid, LinearLayout.LayoutParams(0, -2, 1f))
         row.addView(TextView(this).apply {
-            text = "${group(l.count)} ta"; textSize = 16f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+            text = "${group(l.count)} ta"; textSize = 16f; setTextColor(INK); typeface = BOLD
             setPadding(dp(8), 0, 0, 0)
         })
         val wrap = LinearLayout(this).apply { setPadding(0, dp(3), 0, dp(3)) }
@@ -2925,11 +3099,11 @@ class MainActivity : Activity() {
         val pics = allPhotos(p)
         if (pics.isEmpty()) return
         var i = start.coerceIn(0, pics.lastIndex)
-        val frame = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(Color.WHITE) }
-        val iv = ImageView(this).apply { adjustViewBounds = true; setBackgroundColor(Color.WHITE); contentDescription = "Tovar rasmi" }
+        val frame = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(BG) }
+        val iv = ImageView(this).apply { adjustViewBounds = true; setBackgroundColor(BG); contentDescription = "Tovar rasmi" }
         frame.addView(iv, LinearLayout.LayoutParams(-1, -2))
         val nav = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL; setPadding(dp(12), dp(8), dp(12), dp(4)) }
-        val counter = TextView(this).apply { textSize = 16f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER }
+        val counter = TextView(this).apply { textSize = 16f; setTextColor(INK); typeface = BOLD; gravity = Gravity.CENTER }
         fun show() { Img.load(this, pics[i], iv, big = true); counter.text = "${i + 1} / ${pics.size}" }
         if (pics.size > 1) {
             nav.addView(pill("◀", INK, CHIP, 20f) { i = (i - 1 + pics.size) % pics.size; show() }.apply { contentDescription = "Oldingi rasm" },
@@ -2951,7 +3125,9 @@ class MainActivity : Activity() {
 
     private fun refresh() {
         val q = search.text.toString()
-        if (q != lastQuery) { similarOpen = false; lastQuery = q }
+        if (q != lastQuery) { similarOpen = false; typeSel = null; typeScroll.scrollTo(0, 0); lastQuery = q }
+        sortRow.visibility = View.GONE
+        typeScroll.visibility = View.GONE   // faqat oddiy qidiruv natijasida chiqadi (byType)
         // Bo'lim o'zgarsa (bosh ekran, kategoriya, rasm natijasi…) ro'yxat tepadan boshlanadi
         val modeKey = listOf(photoHits != null, shelfRows != null, polkaAdd, polkaView, special, priceRange, altFor?.key, catSel, favMode, noPhotoMode, q.isBlank()).toString()
         if (modeKey != lastModeKey) {
@@ -3114,7 +3290,7 @@ class MainActivity : Activity() {
             val res = if (q.isBlank()) list else Search.run(list, q)
             shown = listOf<Any>("⭐ Sevimlilar: ${res.size} ta   ✕ yopish") + res
             info.text = when {
-                list.isEmpty() -> "Sevimli tovar yo'q. Tovar yonidagi ☆ belgisini bosing."
+                list.isEmpty() -> "Sevimli tovar yo'q. Tovarni ochib, tepadagi yurakchani bosing."
                 q.isBlank() -> "Sevimlilar ichidan qidirish uchun yozing"
                 res.isEmpty() -> "Sevimlilar ichida topilmadi: \"${q.trim()}\""
                 else -> "Sevimlilar ichida topildi: ${res.size} ta"
@@ -3129,11 +3305,16 @@ class MainActivity : Activity() {
             adapter.notifyDataSetChanged()
             return
         }
-        val exact = Search.run(all, q)
-        val (ser, sim) = if (q.isBlank()) "" to emptyList<Product>() else Search.similar(all, Search.canonical(all, q), exact)
+        val found = Search.run(all, q)
+        var exact = byType(found)
+        if (found.size > 1) sortChips()
+        if (faqatBor) exact = exact.filter { Search.stockRank(it) != 2 }
+        if (arzonOldin) exact = exact.sortedBy { p -> p.unitPrice(false).let { if (it > 0) it else Long.MAX_VALUE } }
+        val foundKeys = found.map { it.key }.toHashSet()
+        val (ser, simAll) = if (q.isBlank()) "" to emptyList<Product>() else Search.similar(all, Search.canonical(all, q), exact)
+        val sim = simAll.filter { it.key !in foundKeys }   // boshqa turdagi topilganlar "seriya"ga tushib qolmasin
         val open = similarOpen || exact.isEmpty()
         val rows = ArrayList<Any>()
-        if (exact.isNotEmpty() && sim.isNotEmpty()) rows += "🎯 Topildi: ${exact.size} ta"
         rows.addAll(exact)
         if (sim.isNotEmpty()) {
             rows += "🔍 Shu seriyadan ($ser): ${sim.size} ta  " + if (open) "▴" else "▾ ochish"
@@ -3143,8 +3324,10 @@ class MainActivity : Activity() {
         info.text = when {
             all.isEmpty() -> "Baza bo'sh. Internetni yoqib 🔄 Yangilash ni bosing."
             q.isBlank() -> "Baza yangilangan: ${baseDate()}"
+            exact.isEmpty() && found.isNotEmpty() -> "${found.size} ta topildi, lekin hammasi tugagan"
             exact.isEmpty() && sim.isEmpty() -> "Topilmadi: \"${q.trim()}\""
             exact.isEmpty() -> "Aniq \"${q.trim()}\" topilmadi. Shu seriyadan:"
+            typeSel != null -> "Topildi: ${found.size} tadan ${exact.size} ta — $typeSel"
             else -> "Topildi: ${exact.size} ta"
         }
         adapter.notifyDataSetChanged()
@@ -3166,7 +3349,8 @@ class MainActivity : Activity() {
             try { Cats.downloadOverrides(applicationContext, appKey()) } catch (_: Exception) {}
             try { Polka.download(applicationContext, appKey()) } catch (_: Exception) {}
             try { Hot.download(applicationContext) } catch (_: Exception) {}
-            try { if (Fon.download(applicationContext)) main.post { Fon.bitmap(this)?.let { bannerImg.setImageBitmap(it) } } } catch (_: Exception) {}
+            try { Katalog.download(applicationContext) } catch (_: Exception) {}
+            try { if (Fon.download(applicationContext)) { } } catch (_: Exception) {}
             main.post {
                 busy = false
                 refreshBtn.text = "🔄"; refreshBtn.isEnabled = true
@@ -3396,6 +3580,7 @@ class MainActivity : Activity() {
     private fun allPhotos(p: Product): List<String> {
         val hidden = hiddenPhotos()
         return (myPhotos(p) + p.photos + listOf(p.photo)).filter { it.isNotBlank() && it !in hidden }.distinct()
+            .ifEmpty { listOfNotNull(Katalog.photo(p)?.takeIf { it !in hidden }) }   // rasmi yo'q bo'lsa — katalogdagi rasmi
     }
 
     /** O'chirilgan rasmlar: baza yangilanguncha (30 daqiqa) ham darrov ko'rinmasin. */
@@ -3419,6 +3604,10 @@ class MainActivity : Activity() {
         when {
             url.startsWith("file:") -> AlertDialog.Builder(this).setMessage("Bu rasm faqat shu telefonda turibdi. O'chirilsinmi?")
                 .setPositiveButton("🗑 O'chirish") { _, _ -> hideLocal(); toast("🗑 O'chirildi") }.setNegativeButton("Yo'q", null).show()
+            Katalog.isPhoto(url) -> AlertDialog.Builder(this).setTitle("Bu rasm katalogdan olingan")
+                .setMessage("Kanaldagi post rasmi. Boshqa tovarniki bo'lsa, ilovada yashirib qo'yish mumkin (katalogda qoladi).")
+                .setPositiveButton("🙈 Yashirish") { _, _ -> hideLocal(); toast("Yashirildi (shu telefonda)") }
+                .setNegativeButton("Yo'q", null).show()
             isBillzPhoto(url) -> AlertDialog.Builder(this).setTitle("Bu rasm Billz'da turibdi")
                 .setMessage("Uni Billz'ning o'zidan o'chirish kerak: Billz → Tovarlar → ${p.name} → rasm → o'chirish. Keyin 30 daqiqada ilovadan ham yo'qoladi.\n\nHozircha ilovada yashirib turaymi?")
                 .setPositiveButton("🙈 Yashirish") { _, _ -> hideLocal(); toast("Yashirildi (shu telefonda)") }
@@ -3486,7 +3675,7 @@ class MainActivity : Activity() {
                 val (sku, rs) = groups[i]
                 val p = byCode[sku]?.firstOrNull()
                 val row = LinearLayout(this@MainActivity).apply {
-                    orientation = LinearLayout.VERTICAL; background = box(Color.WHITE, 12)
+                    orientation = LinearLayout.VERTICAL; background = box(CARD, 12)
                     setPadding(dp(10), dp(8), dp(10), dp(8))
                     setOnClickListener {
                         rasmMenu(sku, p, rs) { done ->
@@ -3497,11 +3686,11 @@ class MainActivity : Activity() {
                 }
                 row.addView(TextView(this@MainActivity).apply {
                     text = (p?.name ?: "Bazada yo'q") + "\n" + sku + " · ${rs.size} ta rasm"
-                    textSize = 15f; setTextColor(INK); typeface = Typeface.DEFAULT_BOLD
+                    textSize = 15f; setTextColor(INK); typeface = BOLD
                 })
                 val strip = LinearLayout(this@MainActivity).apply { orientation = LinearLayout.HORIZONTAL }
                 for (r in rs.take(4)) {
-                    val iv = ImageView(this@MainActivity).apply { scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(Color.parseColor("#EEEEEE")) }
+                    val iv = ImageView(this@MainActivity).apply { scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CHIP) }
                     Img.load(this@MainActivity, r.url, iv)
                     strip.addView(iv, LinearLayout.LayoutParams(dp(64), dp(64)).apply { rightMargin = dp(6); topMargin = dp(6) })
                 }
