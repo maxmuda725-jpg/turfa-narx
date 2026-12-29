@@ -3,7 +3,7 @@ name: Virtual telefonda sinov
 on:
   workflow_dispatch:
   push:
-    branches: ['dizayn']
+    branches: ['dizayn', 'qidiruv-turlari']
 permissions:
   contents: write
 jobs:

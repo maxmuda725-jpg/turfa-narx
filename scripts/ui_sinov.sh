@@ -158,6 +158,24 @@ adb shell input text "tugagan"; sleep 1
 adb shell input keyevent 111
 end
 
+step "11c. Bir kodli tovarlarni turi bo'yicha ajratish"
+adb shell am force-stop $PKG
+adb shell am start -n $PKG/.MainActivity; sleep 6; dismiss
+check $U tap "Kod yoki nom"; sleep 1
+adb shell input text "31-10"; sleep 2; adb shell input keyevent 111
+$U shot 22-kod-turlari
+check $U has "Turi: Hammasi"
+check $U has "Turi: 🥂 Bakal"
+check $U tap "Turi: 🥂 Bakal"
+$U shot 23-kod-faqat-bakal
+check $U has "Turi: 🥂 Bakal, 1 ta, tanlangan"
+check $U has "bakal 25-7-31-10"
+if $U has "Iplar 31-10" >/dev/null 2>&1; then echo "::error::Bakal tanlangan, lekin boshqa tur ham ko'rinyapti"; FAIL=1; fi
+check $U tap "Turi: Hammasi"
+$U shot 24-kod-yana-hammasi
+check $U has "Turi: Hammasi, 7 ta, tanlangan"
+end
+
 step "12. Oddiy xodim: kategoriya/polka o'zgartirish yashirin"
 sed -i 's/<boolean name="owner" value="true" \/>/<boolean name="owner" value="false" \/>/' /tmp/xodim.xml
 adb shell am force-stop $PKG

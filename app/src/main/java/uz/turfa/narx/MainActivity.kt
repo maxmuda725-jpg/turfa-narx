@@ -418,6 +418,7 @@ class MainActivity : Activity() {
     private var all: List<Product> = emptyList()
     private var shown: List<Any> = emptyList()   // Product yoki String (bo'lim sarlavhasi)
     private var similarOpen = false
+    private var typeSel: String? = null         // qidiruv natijasidan tanlangan tur ("🥂 Bakal"); null = hammasi
     private var lastQuery = ""
 
     // Kassa (faqat hisob-kitob, Billz'ga hech narsa yuborilmaydi)
@@ -471,6 +472,8 @@ class MainActivity : Activity() {
     private lateinit var titleRow: View
     private lateinit var headView: View
     private lateinit var chipScroll: View
+    private lateinit var typeRow: LinearLayout  // qidiruv natijasidagi turlar: Hammasi 10 · Bakal 2 · Tarelka 1…
+    private lateinit var typeScroll: android.widget.HorizontalScrollView
     private var searchOpen = false
     private var homeAnimated = false
     private val emblem: Bitmap? by lazy { try { assets.open("emblema.png").use { BitmapFactory.decodeStream(it) } } catch (_: Exception) { null } }
@@ -526,6 +529,7 @@ class MainActivity : Activity() {
             polkaAdd != null -> polkaAddMenu()
             polkaView != null -> { polkaView = null; refresh() }
             special != null || priceRange != null || altFor != null -> { clearSpecial(); refresh() }
+            typeSel != null && typeScroll.visibility == View.VISIBLE -> { typeSel = null; refresh() }
             searchOpen && search.text.isBlank() -> { searchOpen = false; hideKb(search); refresh() }
             favMode -> { favMode = false; refresh() }
             catSel != null -> { catSel = null; refresh() }
@@ -642,6 +646,11 @@ class MainActivity : Activity() {
             isHorizontalScrollBarEnabled = false; addView(chipRow)
         }
         screen.addView(chipScroll)
+        typeRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; setPadding(dp(12), dp(4), dp(12), dp(4)) }
+        typeScroll = android.widget.HorizontalScrollView(this).apply {
+            isHorizontalScrollBarEnabled = false; visibility = View.GONE; addView(typeRow)
+        }
+        screen.addView(typeScroll)
 
         info = TextView(this).apply { textSize = 13f; setTextColor(MUTED); setPadding(dp(16), dp(4), dp(16), dp(2)) }
         screen.addView(info)
@@ -781,6 +790,41 @@ class MainActivity : Activity() {
                 setOnClickListener { if (on) { catSel = null; refresh() } else openCat(c, null) }
             }, LinearLayout.LayoutParams(-2, dp(38)).apply { rightMargin = dp(8) })
         }
+    }
+
+    /** Tovar turi: bo'lim aniq bo'lsa o'sha ("🥂 Bakal"), bo'lmasa kategoriya nomi ("💐 Gullar"). */
+    private fun typeOf(p: Product): String {
+        val (c, sub) = Cats.of(p)
+        return if (sub == null || sub == Cats.OTHER_SUB) c else c.substringBefore(' ') + " " + sub
+    }
+
+    /**
+     * Bir kod ko'p tovarda bo'lsa (31-10 — bakal, soat, lampa…) natijani turi bo'yicha qisqartirish tugmalari.
+     * Tanlangan tur bo'yicha qisqartirilgan ro'yxatni qaytaradi. Bitta tur bo'lsa — tugmalar chiqmaydi.
+     */
+    private fun byType(found: List<Product>): List<Product> {
+        val groups = found.groupBy { typeOf(it) }.toList().sortedByDescending { it.second.size }
+        if (groups.size < 2) { typeSel = null; return found }
+        if (groups.none { it.first == typeSel }) typeSel = null
+        typeRow.removeAllViews()
+        fun chip(label: String, n: Int, value: String?) {
+            val on = typeSel == value
+            typeRow.addView(TextView(this).apply {
+                text = "$label  $n"; textSize = 15f; typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER
+                setTextColor(if (on) Color.WHITE else BLUE)
+                background = box(if (on) BLUE else tint(BLUE, 26), 20)
+                setPadding(dp(14), 0, dp(14), 0)
+                contentDescription = "Turi: $label, $n ta" + if (on) ", tanlangan" else ""
+                setOnClickListener {
+                    typeSel = if (on) null else value
+                    hideKb(search); refresh(); listView.setSelection(0)
+                }
+            }, LinearLayout.LayoutParams(-2, dp(42)).apply { rightMargin = dp(8) })
+        }
+        chip("Hammasi", found.size, null)
+        for ((t, l) in groups) chip(t, l.size, t)
+        typeScroll.visibility = View.VISIBLE
+        return typeSel?.let { t -> found.filter { typeOf(it) == t } } ?: found
     }
 
     /** Bosh ekran — "profil": do'kon rasmi muqova, emblema avatar, raqamlar, katta tugmalar ro'yxati. */
@@ -2951,7 +2995,8 @@ class MainActivity : Activity() {
 
     private fun refresh() {
         val q = search.text.toString()
-        if (q != lastQuery) { similarOpen = false; lastQuery = q }
+        if (q != lastQuery) { similarOpen = false; typeSel = null; typeScroll.scrollTo(0, 0); lastQuery = q }
+        typeScroll.visibility = View.GONE   // faqat oddiy qidiruv natijasida chiqadi (byType)
         // Bo'lim o'zgarsa (bosh ekran, kategoriya, rasm natijasi…) ro'yxat tepadan boshlanadi
         val modeKey = listOf(photoHits != null, shelfRows != null, polkaAdd, polkaView, special, priceRange, altFor?.key, catSel, favMode, noPhotoMode, q.isBlank()).toString()
         if (modeKey != lastModeKey) {
@@ -3129,8 +3174,11 @@ class MainActivity : Activity() {
             adapter.notifyDataSetChanged()
             return
         }
-        val exact = Search.run(all, q)
-        val (ser, sim) = if (q.isBlank()) "" to emptyList<Product>() else Search.similar(all, Search.canonical(all, q), exact)
+        val found = Search.run(all, q)
+        val exact = byType(found)
+        val foundKeys = found.map { it.key }.toHashSet()
+        val (ser, simAll) = if (q.isBlank()) "" to emptyList<Product>() else Search.similar(all, Search.canonical(all, q), exact)
+        val sim = simAll.filter { it.key !in foundKeys }   // boshqa turdagi topilganlar "seriya"ga tushib qolmasin
         val open = similarOpen || exact.isEmpty()
         val rows = ArrayList<Any>()
         if (exact.isNotEmpty() && sim.isNotEmpty()) rows += "🎯 Topildi: ${exact.size} ta"
@@ -3145,6 +3193,7 @@ class MainActivity : Activity() {
             q.isBlank() -> "Baza yangilangan: ${baseDate()}"
             exact.isEmpty() && sim.isEmpty() -> "Topilmadi: \"${q.trim()}\""
             exact.isEmpty() -> "Aniq \"${q.trim()}\" topilmadi. Shu seriyadan:"
+            typeSel != null -> "Topildi: ${found.size} tadan ${exact.size} ta — $typeSel"
             else -> "Topildi: ${exact.size} ta"
         }
         adapter.notifyDataSetChanged()
