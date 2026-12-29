@@ -178,6 +178,10 @@ end
 
 step "11d. Telegram katalogi"
 adb shell am force-stop $PKG
+# Google xizmatlari internet yonganda o'zini yangilab, ochiq ilovalarni ham yopib yuboradi — avval ilovasiz yangilanib olsin
+adb shell pm disable-user --user 0 com.android.vending >/dev/null
+adb shell svc wifi enable; adb shell svc data enable; sleep 100
+adb shell svc wifi disable; adb shell svc data disable; sleep 4
 adb shell am start -n $PKG/.MainActivity; sleep 6; dismiss
 check $U tap "Katalog"; sleep 4
 $U shot 25-katalog-internetsiz
