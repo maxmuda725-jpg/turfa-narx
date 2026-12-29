@@ -2284,7 +2284,6 @@ gul new 43-18;HYB-51774;2000000020204;27500;25000;;24;;2000-01-01;💐 Gullar|Bo
 gul new 43-18;VUZ-24325;2000000006390;13200;12000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/881d8d33-cf23-4848-803a-1c979ea9437c.jpg;50;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-21;PHI-86614;2000000006451;19000;17000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a3952453-891c-42f1-9fda-86ec85101438.jpg;426;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-24;WHB-19173;2000000020136;16500;15000;;931;;2000-01-01;💐 Gullar|Boshqalar
-gul new 43-24;IUH-41013;2000000013886;37400;34000;;80;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-24;FVV-90634;2000000005911;16500;15000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c818f0e8-a22b-43a5-8bcd-e5a39b572970.jpg;53;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-30;YEG-16193;2000000013893;26400;24000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/aee85668-9907-4760-940a-df2badccf53e.jpg;34;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-30;STQ-32487;2000000005928;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/2cb8a926-23d3-4d0f-b9bc-6f8737a7b5bd.jpg;10;;2000-01-01;💐 Gullar|Boshqalar
@@ -2303,6 +2302,7 @@ gul new 43-55;MUY-59400;2000000020174;36300;33000;https://fra1.digitaloceanspace
 gul new 43-55;WOQ-12101;2000000006246;22000;20000;;177;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-57;YFR-17259;2000000019659;23100;;;0;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-59 KARMEK GULI;LRJ-12358;2000000006307;17600;16000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/c6351462-c99d-445f-8f79-cb56a039372b.jpg;1052;;2000-01-01;💐 Gullar|Boshqalar
+gul new 43-60;UIA-59001;2000000013916;25300;23000;;50;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-60;UIA-59001;2000000013916;25300;23000;;50;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-60;TTZ-82379;2000000006192;11000;10000;https://fra1.digitaloceanspaces.com/billz2-minio-billz/a61b05e8-2f60-488f-aa92-6a96d2ad205e.jpg;199;;2000-01-01;💐 Gullar|Boshqalar
 gul new 43-61;QWC-71652;2000000004198;12100;;https://fra1.digitaloceanspaces.com/billz2-minio-billz/3bfaf479-f55d-4ac4-845d-445ec64b7f12.jpg;0;https://fra1.digitaloceanspaces.com/billz2-minio-billz/656398e3-3fdc-41bb-9df5-5ceb2c6aa34d.jpg;2000-01-01;💐 Gullar|Boshqalar
@@ -3723,8 +3723,8 @@ Organayzer 4-4 30X30;CUA-37194;2000000037011;65000;58000;https://github.com/maxm
 Organayzer 4-5 30X30;VIL-24853;2000000037035;65000;58000;https://github.com/maxmuda725-jpg/turfa-narx/releases/download/rasmlar-2/tg_VIL-24853_55797_1.jpg;14;;2000-01-01;🗄 Organayzerlar|Ayollar organayzer
 Organayzer 5-34;HNT-99684;2000000015484;240000;200000;;2;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 5-35;PUS-17185;2000000015491;240000;;;0;;2000-01-01;🗄 Organayzerlar|Boshqalar
-Organayzer 5-36;HXO-74640;2000000015507;384000;320000;;1;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 5-36;FMG-22467;2000000015514;132000;110000;;3;;2000-01-01;🗄 Organayzerlar|Boshqalar
+Organayzer 5-36;HXO-74640;2000000015507;384000;320000;;1;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 5-38;JML-19508;2000000015545;312000;260000;;1;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 5-39;CHF-95098;2000000015569;210000;180000;;1;;2000-01-01;🗄 Organayzerlar|Boshqalar
 Organayzer 5-40;GRD-58360;2000000015576;246000;205000;;1;;2000-01-01;🗄 Organayzerlar|Boshqalar
