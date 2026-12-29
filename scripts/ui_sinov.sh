@@ -80,10 +80,9 @@ check $U tap "Kassaga"
 check $U has "Kassada 1"
 check $U tap "Kod chiqarishga"; sleep 1
 $U shot 04-kodga-nechta
-check $U tap "Qo'shish"; sleep 1
-adb shell input keyevent 4; sleep 1
-if ! $U has "Mijozga" >/dev/null 2>&1; then echo "kod oynasi yopildi"; else check $U tap "Orqaga"; fi
-sleep 1
+check $U tap "Qo'shish"; sleep 2
+$U has "Mijozga" >/dev/null 2>&1 || adb shell input keyevent 4; sleep 1   # rasmga olish taklifi chiqqan bo'lsa yopiladi
+check $U tap "Orqaga"; sleep 1
 check $U has "🧮 Hisob:"
 end
 

@@ -706,6 +706,11 @@ class MainActivity : Activity() {
         screen.addView(kassaBar, LinearLayout.LayoutParams(-1, -2).apply { setMargins(dp(16), dp(4), dp(16), dp(8)) })
         screen.addView(padView)
 
+        // Harfli klaviatura baribir ochilsa — raqamlisi yashirinadi
+        screen.viewTreeObserver.addOnGlobalLayoutListener {
+            val f = android.graphics.Rect(); screen.getWindowVisibleDisplayFrame(f)
+            if (padView.visibility == View.VISIBLE && screen.rootView.height - f.bottom > screen.rootView.height / 5) padView.visibility = View.GONE
+        }
         search.addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
             override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
@@ -746,8 +751,11 @@ class MainActivity : Activity() {
 
     private fun padShow(on: Boolean) {
         if (!::padView.isInitialized) return
-        if (on) (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(search.windowToken, 0)
         padView.visibility = if (on) View.VISIBLE else View.GONE
+        if (!on) return
+        // Harfli klaviatura kechikib chiqib, ikkalasi birga turib qolmasin
+        fun ime() { if (padView.visibility == View.VISIBLE) (getSystemService(INPUT_METHOD_SERVICE) as InputMethodManager).hideSoftInputFromWindow(search.windowToken, 0) }
+        ime(); for (t in longArrayOf(120, 350, 700)) padView.postDelayed({ ime() }, t)
     }
 
     /** Kassa yoki kod soni o'zgarsa, bosh ekrandagi raqamlar yangilanadi. */
@@ -899,7 +907,7 @@ class MainActivity : Activity() {
 
     /** Bosh ekran — "profil": do'kon rasmi muqova, emblema avatar, raqamlar, katta tugmalar ro'yxati. */
     private fun homeView(): View {
-        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), dp(14), dp(18), dp(16)) }
+        val root = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(18), dp(14), dp(18), dp(16)); clipToPadding = false; clipChildren = false }
         val kodN = try { kodLoad().size } catch (_: Exception) { 0 }
 
         // Emblema va nom · Kassa · Yana
@@ -1007,7 +1015,7 @@ class MainActivity : Activity() {
         if (pics.isNotEmpty()) stage.addView(CutImage(this, dp(20).toFloat()).apply {
             scaleType = ImageView.ScaleType.CENTER_CROP; setBackgroundColor(CARD); contentDescription = if (pics.size > 1) "Tovar rasmi, ${pics.size} ta" else "Tovar rasmi"
             Img.load(this@MainActivity, pics[0], this, big = true); setOnClickListener { showPhoto(p, 0) }
-        }, FrameLayout.LayoutParams(dp(236), dp(236), Gravity.CENTER_HORIZONTAL or Gravity.TOP).apply { topMargin = dp(42) })
+        }, FrameLayout.LayoutParams(dp(212), dp(212), Gravity.CENTER_HORIZONTAL or Gravity.TOP).apply { topMargin = dp(70) })
         if (pics.size > 1) stage.addView(badge("${pics.size} ta rasm", DARK, GREEN), FrameLayout.LayoutParams(-2, -2, Gravity.CENTER_HORIZONTAL or Gravity.BOTTOM).apply { bottomMargin = dp(6) })
         val bar = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         bar.addView(ikonKv(Holo.ORQA, "Orqaga") { d.dismiss() }, LinearLayout.LayoutParams(dp(48), dp(48)))
@@ -3282,7 +3290,7 @@ class MainActivity : Activity() {
             val res = if (q.isBlank()) list else Search.run(list, q)
             shown = listOf<Any>("⭐ Sevimlilar: ${res.size} ta   ✕ yopish") + res
             info.text = when {
-                list.isEmpty() -> "Sevimli tovar yo'q. Tovar yonidagi ☆ belgisini bosing."
+                list.isEmpty() -> "Sevimli tovar yo'q. Tovarni ochib, tepadagi yurakchani bosing."
                 q.isBlank() -> "Sevimlilar ichidan qidirish uchun yozing"
                 res.isEmpty() -> "Sevimlilar ichida topilmadi: \"${q.trim()}\""
                 else -> "Sevimlilar ichida topildi: ${res.size} ta"
@@ -3307,7 +3315,6 @@ class MainActivity : Activity() {
         val sim = simAll.filter { it.key !in foundKeys }   // boshqa turdagi topilganlar "seriya"ga tushib qolmasin
         val open = similarOpen || exact.isEmpty()
         val rows = ArrayList<Any>()
-        if (exact.isNotEmpty() && sim.isNotEmpty()) rows += "🎯 Topildi: ${exact.size} ta"
         rows.addAll(exact)
         if (sim.isNotEmpty()) {
             rows += "🔍 Shu seriyadan ($ser): ${sim.size} ta  " + if (open) "▴" else "▾ ochish"

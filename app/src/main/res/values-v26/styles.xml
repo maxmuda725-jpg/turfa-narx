@@ -15,7 +15,15 @@
         <item name="android:alertDialogTheme">@style/GologrammaOyna</item>
         <item name="android:fontFamily">@font/manrope_semi</item>
     </style>
+    <style name="OynaTugma" parent="@android:style/Widget.Material.Button.Borderless.Colored">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+    </style>
     <style name="GologrammaOyna" parent="@android:style/Theme.Material.Dialog.Alert">
+        <item name="android:buttonBarButtonStyle">@style/OynaTugma</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/OynaTugma</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/OynaTugma</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/OynaTugma</item>
         <item name="android:colorAccent">#FF5A1F</item>
         <item name="android:colorBackgroundFloating">@color/karta</item>
         <item name="android:colorBackground">@color/karta</item>
